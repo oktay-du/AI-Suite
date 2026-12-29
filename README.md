@@ -6,7 +6,9 @@ Chat with local models, move from an idea to an image or audio task, and find ea
 
 [Project website](https://oktay-du.github.io/AI-Suite/) · [Releases](https://github.com/oktay-du/AI-Suite/releases) · [Security policy](SECURITY.md)
 
-**Interface preview.** This repository currently contains the product guide and gallery. The application source and verified Windows installer are pending release checks.
+[**Download for Windows x64 · v1.5.5**](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5/AI-Suite-1.5.5-x64.exe) · [SHA-256 checksums](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5/SHA256SUMS.txt)
+
+**Windows 1.5.5.** Use the desktop and command-line tools for local model routing, task review and archive search. Model weights, credentials and optional GPU services are supplied separately. The installer is unsigned. Verify its SHA-256 before running it. The public source snapshot and the packaged Windows build are versioned separately.
 
 ## Explore the workspaces
 
@@ -24,7 +26,7 @@ Interface preview from version 1.5.0. The gallery uses a demonstration session w
 
 ## Downloads and privacy
 
-Use the Releases tab of this repository for future downloads and their SHA-256 checksums. Keep profiles, credentials, personal files and diagnostic logs private. Use synthetic examples in issue reports.
+Run the EXE for a new installation or an update. Back up profiles first. If setup cannot verify an old installation, use a separate empty folder. Keep profiles, credentials, personal files and diagnostic logs private. Use synthetic examples in issue reports.
 
 ## License
 
