@@ -1,8 +1,8 @@
 # AI Suite
 
-[![AI Suite · Give each task a workspace.](docs/images/suite-cover.png)](https://oktay-du.github.io/AI-Suite/)
+[![AI Suite · Run local AI with Jarvis](docs/images/suite-cover.png)](https://oktay-du.github.io/AI-Suite/)
 
-Chat with local models, move from an idea to an image or audio task, and find earlier work in a local archive.
+**Run local AI with Jarvis.** Chat with Jarvis, search your archive and choose a local model for each task. Switch to image or audio tools in the same desktop app.
 
 [Project website](https://oktay-du.github.io/AI-Suite/) · [Releases](https://github.com/oktay-du/AI-Suite/releases) · [Security policy](SECURITY.md)
 
