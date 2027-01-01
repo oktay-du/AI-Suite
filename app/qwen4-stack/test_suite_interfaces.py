@@ -34,7 +34,8 @@ class Interfaces(unittest.TestCase):
             "suite-openapi.json",
             "program-registry.json",
         ):
-            shutil.copyfile(BASE / name, self.folder / name)
+            source = "suite-settings.example.json" if name == "suite-settings.json" else name
+            shutil.copyfile(BASE / source, self.folder / name)
         self.settings = self.folder / "suite-settings.json"
         self.lock = self.folder / "gpu-lock.json"
         self.enterContext(

@@ -8,7 +8,8 @@ from pathlib import Path
 
 import suite_cpu
 import test_suite_interfaces
-from suite_commands import Commands
+from suite_commands import Commands, nvunlock_bridge
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -55,7 +56,16 @@ class Contract(unittest.TestCase):
             self.assertEqual((item["mcp"], item["cli"]), (key, key))
             self.assertEqual(bool(item["http"]), key in self.api.STATIC_ACTIONS)
 
-    def test_contract_names(self):
+    def test_optional_tools_are_additive(self):
+        external = {"name": "nvunlock__studio_status", "inputSchema": {"type": "object"}}
+        with patch.object(nvunlock_bridge.MCP, "tools", return_value=[external]):
+            tools = Commands(self.mcp).tools()
+        self.assertEqual(len(tools), 104)
+        self.assertEqual(tools[-1], external)
+        self.assertEqual(len({row["name"] for row in tools}), 104)
+
+    @patch.object(nvunlock_bridge.MCP, "tools", return_value=[])
+    def test_contract_names(self, _optional):
         commands = Commands(self.mcp)
         rows = commands.tools()
         self.assertEqual(len(rows), 103)
