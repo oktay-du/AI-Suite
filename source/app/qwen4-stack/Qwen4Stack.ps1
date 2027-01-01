@@ -47,6 +47,17 @@ try {
 foreach ($entry in $savedPython) { Remove-Item -LiteralPath ("Env:" + $entry.Name) }
 $env:PYTHON_JIT = if ($env:SUITE_JIT -eq '0') { '0' } else { '1' }
 # Verify both identities before any controller, download or process action.
+# The Python launcher and PowerShell must agree on both the binary and its owner.
+# Only executable selection may fall back. Keep presets, logs and updates local.
+if ($Action -ne 'Status' -or $env:SUITE_LLAMA_SERVER) {
+    $choice = & $Runtime -I -B (Join-Path $StackDir 'suite_paths.py') --backend
+    if ($LASTEXITCODE -ne 0 -or $choice -notin @('local','approved')) {
+        throw 'Install llama.cpp next to AI Suite or approve your trusted existing binary with SUITE_LLAMA_SERVER.'
+    }
+    if ($choice -eq 'approved') {
+        $Exe = 'C:\AI\llama.cpp-cuda-vulkan\llama-server.exe'
+    }
+}
 $routerPresent = Test-SuiteOwner 8080
 $null = Test-SuiteOwner 8091
 if ($Action -eq 'Status') {
@@ -62,7 +73,7 @@ if ($Action -eq 'Stop') {
 # One stable router and one orchestrator. Never recycle a live service to change policy.
 if (-not (Test-SuiteListener 8080)) {
     $updater=Join-Path $StackDir 'Update-LlamaRuntime.py'
-    if(Test-Path -LiteralPath $updater){
+    if($choice -eq 'local' -and (Test-Path -LiteralPath $updater)){
         & $Runtime -s -B $updater --boot
         if($LASTEXITCODE -ne 0){Write-Warning 'Runtime update failed; using the last verified installation.'}
     }
@@ -74,7 +85,8 @@ if (-not (Test-SuiteListener 8080)) {
     $LogDir=Join-Path $StackDir 'logs'
     New-Item -ItemType Directory -Path $LogDir -Force | Out-Null
     $arguments=@('--models-preset',('"' + $ModelsIni + '"'),'--models-max','10','--models-memory-margin','0','--host','127.0.0.1','--port','8080')
-    Start-Process -FilePath $Exe -ArgumentList $arguments -WindowStyle Hidden -WorkingDirectory (Split-Path $Exe) -RedirectStandardOutput "$LogDir\router-live.log" -RedirectStandardError "$LogDir\router-live.err"
+    $workDir = if ($choice -eq "approved") { $Root } else { Split-Path $Exe }
+    Start-Process -FilePath $Exe -ArgumentList $arguments -WindowStyle Hidden -WorkingDirectory $workDir -RedirectStandardOutput "$LogDir\router-live.log" -RedirectStandardError "$LogDir\router-live.err"
     Wait-SuiteListener 8080
     }
 }

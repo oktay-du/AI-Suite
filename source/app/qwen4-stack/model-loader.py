@@ -8,14 +8,15 @@ import socket
 import subprocess
 import sys
 import time
+from pathlib import Path
 
-LLAMA = r"C:\AI\llama.cpp-cuda-vulkan\llama-server.exe"
-WHISPER = r"C:\AI\whisper.cpp\whisper-cli.exe"
-PARAKEET = r"C:\AI\whisper.cpp\parakeet-cli.exe"
+from suite_paths import APP, llama_server, model_path, plain, tool
+
+WHISPER = Path("whisper.cpp/whisper-cli.exe")
+PARAKEET = Path("whisper.cpp/parakeet-cli.exe")
 MODELS = r"C:\AI\models"
 SERVERS = {
     "embed": [
-        LLAMA,
         "-m",
         MODELS + r"\embed\Qwen3-Embedding-0.6B-Q8_0.gguf",
         "--embedding",
@@ -31,7 +32,6 @@ SERVERS = {
         "8192",
     ],
     "rerank": [
-        LLAMA,
         "-m",
         MODELS + r"\embed\qwen3-reranker-0.6b-q8_0.gguf",
         "--embedding",
@@ -45,7 +45,6 @@ SERVERS = {
         "8082",
     ],
     "vision-igpu": [
-        LLAMA,
         "-m",
         MODELS + r"\vision\Qwen3.5-2B-heretic-Q4_K_M.gguf",
         "--mmproj",
@@ -60,7 +59,6 @@ SERVERS = {
         "8192",
     ],
     "vision-nvidia": [
-        LLAMA,
         "-m",
         MODELS + r"\vision\Qwen3.5-2B-heretic-Q4_K_M.gguf",
         "--mmproj",
@@ -125,7 +123,8 @@ def ensure(name):
     if up(PORTS[name]):
         print(f"{name} already running:{PORTS[name]}")
         return
-    subprocess.Popen(SERVERS[name], creationflags=0x00000008)
+    args = [model_path(value) for value in SERVERS[name]]
+    subprocess.Popen([str(llama_server()), *args], creationflags=0x00000008)
     for _ in range(60):
         if up(PORTS[name]):
             print(f"{name} started:{PORTS[name]}")
@@ -139,22 +138,26 @@ def stt(path, lang="auto"):
         model, exe = MODELS + r"\stt\ggml-parakeet-ultra-q8_0.bin", PARAKEET
     else:
         model, exe = MODELS + r"\stt\ggml-large-v3-turbo-q5_0.bin", WHISPER
+    model = model_path(model)
+    exe = tool(exe, "SUITE_PARAKEET_CLI" if exe == PARAKEET else "SUITE_WHISPER_CLI")
     print("STT model:", model)
     subprocess.run([exe, "-m", model, "-f", path, "-l", lang, "-otxt"], check=False)
 
 
 def tts(lang, text):
     if lang == "en":  # Kokoro natural English
-        subprocess.run([sys.executable, r"C:\AI\qwen4-stack\kokoro-tts.py", text])
+        script = tool(Path("qwen4-stack/kokoro-tts.py"), "SUITE_KOKORO_SCRIPT")
+        subprocess.run([sys.executable, str(script), text])
     else:
         voice = PIPER_VOICES.get(lang, PIPER_VOICES["de"])
+        plain(APP / "archiv").mkdir(exist_ok=True)
         subprocess.run(
             [
                 "piper",
                 "--model",
                 MODELS + rf"\tts\piper\{voice}.onnx",
                 "--output_file",
-                r"C:\AI\archiv\tts-out.wav",
+                str(plain(APP / "archiv" / "tts-out.wav")),
             ],
             input=text.encode(),
             check=False,

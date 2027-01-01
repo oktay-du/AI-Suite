@@ -69,6 +69,7 @@ qwen4-stack/model-loader.py
 qwen4-stack/model-maintenance.py
 qwen4-stack/model-registry.py
 qwen4-stack/moe-bench.py
+qwen4-stack/nvunlock_bridge.py
 qwen4-stack/objects-catalog-2026-12-22.py
 qwen4-stack/orchestrator-spec.yml
 qwen4-stack/orchestrator.py
@@ -155,6 +156,7 @@ qwen4-stack/suite_lora_classifier.py
 qwen4-stack/suite_modes.py
 qwen4-stack/suite_neuralsplice.py
 qwen4-stack/suite_operations.py
+qwen4-stack/suite_paths.py
 qwen4-stack/suite_profiles.py
 qwen4-stack/suite_prompt_router.py
 qwen4-stack/suite_qwen_tasks.py
@@ -172,6 +174,7 @@ qwen4-stack/test_suite_interfaces.py
 qwen4-stack/test_suite_native.py
 qwen4-stack/test_suite_offline.py
 qwen4-stack/test_suite_operations.py
+qwen4-stack/test_suite_paths.py
 qwen4-stack/test_suite_profiles.py
 qwen4-stack/test_suite_release.py
 qwen4-stack/test_suite_stability.py

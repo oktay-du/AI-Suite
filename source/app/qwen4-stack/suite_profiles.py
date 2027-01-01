@@ -6,6 +6,7 @@ import tempfile
 from pathlib import Path
 
 import suite_resources as resources
+import suite_paths
 
 BASE = Path(__file__).resolve().parents[1] / "models/llm/qwen4-35b-a3b"
 LIVE = BASE / "models.ini"
@@ -41,7 +42,8 @@ def canonical(data):
 
 
 def template(mode):
-    text = resources.resolve(TEMPLATES[mode].read_text("utf-8-sig"))
+    source = suite_paths.plain(TEMPLATES[mode]).read_text("utf-8-sig")
+    text = resources.resolve(suite_paths.render_models(source))
     rows = parse(text)
     if set(rows) != STANDARD:
         raise ValueError("Expected the 14 production profiles in " + mode)
@@ -76,6 +78,8 @@ def differences(items, text):
 
 
 def write_live(text):
+    suite_paths.plain(BASE)
+    suite_paths.plain(LIVE)
     with tempfile.NamedTemporaryFile(
         mode="w", dir=BASE, encoding="utf-8", newline="\n", delete=False
     ) as out:

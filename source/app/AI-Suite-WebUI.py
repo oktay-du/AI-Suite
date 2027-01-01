@@ -47,6 +47,7 @@ SEED_DEFAULT = 42
 STACK = Path(__file__).resolve().parent / "qwen4-stack"
 sys.path.insert(0, str(STACK))
 from suite_guard import read_gpu_lock
+from suite_paths import legacy_image
 
 OBSIDIAN_VAULT = Path(
     os.environ.get("OBSIDIAN_VAULT", Path.home() / "Obsidian" / "QwenArchiv")
@@ -1792,7 +1793,7 @@ def _model_file(folder, name):
         if base.exists():
             for found in base.rglob(name):
                 return found
-    return None
+    return legacy_image(folder, name)
 
 
 def _missing_files(pairs):

@@ -15,11 +15,11 @@ from pathlib import Path
 import psutil
 import suite_modes as modes
 import suite_profiles as profiles
+import suite_paths
 from suite_prompt_router import size
 
 HOME = Path(__file__).resolve().parent
 CONFIG = HOME / "bench-only.json"
-EXE = HOME.parent / "llama.cpp-cuda-vulkan/llama-server.exe"
 MAIN = modes.MAIN
 VISION = "qwen4-vision"
 PROMPT = "Name the largest planet in the solar system. Answer in one word."
@@ -247,8 +247,9 @@ def worker(name, row):
     with socket.socket() as sock:
         sock.bind(("127.0.0.1", 0))
         port = sock.getsockname()[1]
+    exe = suite_paths.llama_server()
     args = [
-        str(EXE),
+        str(exe),
         "--host",
         "127.0.0.1",
         "--port",
@@ -260,7 +261,7 @@ def worker(name, row):
         started = time.monotonic()
         proc = subprocess.Popen(
             args,
-            cwd=EXE.parent,
+            cwd=exe.parent if exe.is_relative_to(suite_paths.APP) else suite_paths.APP,
             stdin=subprocess.DEVNULL,
             stdout=log,
             stderr=subprocess.STDOUT,

@@ -1,6 +1,6 @@
 # AI Suite 1.5.5 für Windows x64 bauen
 
-Dieser private Quellstand enthält die unveröffentlichten Änderungen für die SharedSetup-v3-Laufzeitprüfung. Der App-Ordner lässt sich unabhängig vom Installer erstellen. Das vorhandene Werkzeug zum Verpacken eines Installers ist auf **SharedSetup v2** festgelegt. Die App-Version ist in beiden Fällen **1.5.5**. Für eine Veröffentlichung mit geändertem Inhalt muss eine neue App-Version vergeben werden.
+Für den aktuellen Build gilt das [SharedSetup-Profil](../release-build/profile.json). Der [Buildnachweis](../release-build/build.json) listet die App-Dateien, die auf die geprüfte vorherige Installation angewendet werden. Verwende zum Verpacken SharedSetup v5. Ältere v2- und v3-Beispiele dienen nur zur Reproduktion früherer Builds.
 
 ## Voraussetzungen
 

@@ -2,34 +2,78 @@
 
 [![Latest release](https://img.shields.io/github/v/release/oktay-du/AI-Suite)](https://github.com/oktay-du/AI-Suite/releases/latest) [![Downloads](https://img.shields.io/github/downloads/oktay-du/AI-Suite/total)](https://github.com/oktay-du/AI-Suite/releases) [![Windows installer](https://github.com/oktay-du/AI-Suite/actions/workflows/sharedsetup.yml/badge.svg?branch=main)](https://github.com/oktay-du/AI-Suite/actions/workflows/sharedsetup.yml) [![Security policy](https://img.shields.io/badge/security-policy-475569)](https://github.com/oktay-du/AI-Suite/security/policy)
 
-[![AI Suite · Run local AI with Jarvis](docs/images/suite-cover.png)](https://oktay-du.github.io/AI-Suite/)
+**Choose a model for each task in Jarvis**
 
-**Run local AI with Jarvis.** Chat with Jarvis, search your archive and choose a local model for each task. Switch to image or audio tools in the same desktop app.
+Search your archive, transcribe a recording and generate images from one desktop. Pick local models or configure an external service.
 
-[Project website](https://oktay-du.github.io/AI-Suite/) · [Releases](https://github.com/oktay-du/AI-Suite/releases) · [Security policy](SECURITY.md) · [Source](source/) · [Build guide](source/BUILD.md)
+[Windows x64 · EXE](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5-build.4/AI-Suite-1.5.5-x64.exe) · [Debian · DEB](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5-build.4/ai-suite_1.5.5-4_all.deb)
 
-[**Download for Windows x64 · v1.5.5**](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5/AI-Suite-1.5.5-x64.exe) · [SHA-256 checksums](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5/SHA256SUMS.txt)
+[Website](https://oktay-du.github.io/AI-Suite/) · [Release v1.5.5-build.4](https://github.com/oktay-du/AI-Suite/releases/tag/v1.5.5-build.4) · [SHA-256](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5-build.4/SHA256SUMS.txt) · [Deutsch](https://oktay-du.github.io/AI-Suite/)
 
-**Windows 1.5.5.** Use the desktop and command-line tools for local model routing, task review and archive search. Model weights, credentials and optional GPU services are supplied separately. The installer is unsigned. Verify its SHA-256 before running it. The public source snapshot and the packaged Windows build are versioned separately.
+[![AI Suite · Windows](docs/images/suite-view-1.png)](https://oktay-du.github.io/AI-Suite/#tour)
 
-## Explore the workspaces
+## Windows
 
-1. **Choose a workspace.** Open Jarvis for a conversation or select the image and audio tools from the overview. Check which local services are available first.
-2. **Choose how to review.** Use a direct answer for a short request. For work that needs another pass, select a review mode and compare the responses.
-3. **Find related work.** Use History to search an attached archive. Review model routes and connected programs in their own panels before sharing any content.
+Run the EXE and review the destination and licenses in SharedSetup. The installer includes the desktop, CLI and MCP server. To update, back up your settings, close the app and run the new EXE. Clear **SharedSetup Network** if you do not want its optional per-user startup component.
 
-## Desktop tour
+Choose a text model in Jarvis before configuring tools for images or audio. Check which folders and services may receive your data.
 
-Interface preview from version 1.5.0. The gallery uses a demonstration session with no models running. Model files, external programs and service credentials are separate.
+### Previous installations
 
-![AI Suite · workspace overview, jarvis and review modes, feature directory](docs/images/suite-walkthrough.gif)
+Windows installs the program in `%LOCALAPPDATA%\Programs\AI-Suite`. Select `C:\AI` as the profile source in the wizard. The installer imports compatible settings and matching measured profiles, leaves model files in place and writes exact paths to `%LOCALAPPDATA%\SharedSetup\v1\suite\Manuelle-Pfade.txt`. For CLI migration, put `--from-legacy C:\AI` immediately after the destination argument in both setup steps. The previous test registration switches to the dedicated app directory on install. MCP setup uses the default destination without importing external profiles.
 
-[Workspace overview](docs/images/suite-view-1.png) · [Jarvis and review modes](docs/images/suite-view-2.png) · [Feature directory](docs/images/suite-view-3.png)
+To reuse a trusted existing llama.cpp installation, set `SUITE_LLAMA_SERVER` to `C:\AI\llama.cpp-cuda-vulkan\llama-server.exe` before starting the app. Models can stay under `C:\AI\models`. Keep legacy tasks and tools available until their references have been checked.
 
-## Downloads and privacy
 
-Run the EXE for a new installation or an update. Back up profiles first. If setup cannot verify an old installation, use a separate empty folder. Keep profiles, credentials, personal files and diagnostic logs private. Use synthetic examples in issue reports.
+Run these separately in PowerShell from the installation folder. The second command starts the app’s stdio MCP server.
 
-## License
+```powershell
+& ".\AI-Suite-CLI.exe" --cli actions.list
+& ".\AI-Suite-CLI.exe" --mcp
+```
 
-Original material in this repository is available under [PolyForm Noncommercial 1.0.0](LICENSE). Third-party software retains its own terms.
+## Debian
+
+Use the CLI to inspect system requirements and llama.cpp profiles. Supply your own models and runtime tools.
+
+```sh
+sudo apt install ./ai-suite_1.5.5-4_all.deb
+ai-suite commands
+ai-suite mcp
+```
+
+[Debian · CLI & MCP](packaging-deb/HOWTO.md)
+
+<details>
+<summary>Install or update from the CLI or an MCP client</summary>
+
+From the download folder, review the plan for an empty destination.
+
+```powershell
+$setup = ".\AI-Suite-1.5.5-x64.exe"
+$ziel = "$env:LOCALAPPDATA\Programs\AI-Suite"
+$env:SHAREDSETUP_REPORT = "$env:TEMP\suite-plan.txt"
+Start-Process $setup -Wait -ArgumentList "--plan install `"$ziel`" --no-network"
+Get-Content $env:SHAREDSETUP_REPORT
+```
+
+Run the next command only after reviewing the plan and accepting the licenses shown in the wizard.
+
+```powershell
+Start-Process $setup -Wait -PassThru -ArgumentList "--apply install `"$ziel`" --confirm --accept --no-network"
+```
+
+To update, use the registered directory and replace `install` with `update` in both commands. For MCP, launch the downloaded installer with `--setup-mcp`. `setup_plan` identifies the operation. `setup_install` / `setup_update` apply it after local review and confirmation.
+
+</details>
+
+<details>
+<summary>Source and packaging</summary>
+
+Every Windows release must be an installable SharedSetup EXE. Validate the desktop, CLI, MCP and runtime files against the pinned [SharedSetup catalog](https://github.com/oktay-du/SharedSetup/tree/fa5fb37b516e22ccc8295265cbfc7be0e0c46109/catalog). The Debian builder reads the same repository using `SHAREDSETUP_COMMIT=fa5fb37b516e22ccc8295265cbfc7be0e0c46109`.
+
+[Source build](source/BUILD.md)
+
+</details>
+
+[License](LICENSE) · [Issues](https://github.com/oktay-du/AI-Suite/issues) · [Security](https://github.com/oktay-du/AI-Suite/security/policy)

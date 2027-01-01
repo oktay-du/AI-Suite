@@ -18,6 +18,8 @@ from pathlib import Path
 
 import psutil
 
+import suite_paths
+
 HOME = Path(__file__).resolve().parent
 EXE = (
     HOME.parent
@@ -74,12 +76,12 @@ def devices(refresh=False):
             # Failed rediscovery must not leave a previously valid device available.
             _cached = None
             _expires = 0
-            exe = Path(os.environ.get("SUITE_LLAMA_SERVER") or EXE)
+            exe = suite_paths.llama_server()
             if not exe.is_absolute():
                 raise ValueError("An absolute backend path is required")
             raw = subprocess.check_output(
                 [str(exe), "--list-devices"],
-                cwd=exe.parent,
+                cwd=exe.parent if exe.is_relative_to(suite_paths.APP) else suite_paths.APP,
                 creationflags=0x08000000 if os.name == "nt" else 0,
                 stderr=subprocess.STDOUT,
                 timeout=12,

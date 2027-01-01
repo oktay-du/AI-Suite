@@ -1,0 +1,7 @@
+AI-Suite 1.5.5
+
+PowerShell · from the installation folder
+& ".\AI-Suite-CLI.exe" --cli actions.list
+& ".\AI-Suite-CLI.exe" --mcp
+
+https://github.com/oktay-du/AI-Suite

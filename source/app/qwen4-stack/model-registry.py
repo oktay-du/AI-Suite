@@ -5,8 +5,8 @@ import time
 import urllib.request
 
 from suite_transport import local_open
+from suite_paths import llama_server, model_path
 
-LLAMA = r"C:\AI\llama.cpp-cuda-vulkan\llama-server.exe"
 BASE = [
     "-ngl",
     "99",
@@ -370,7 +370,8 @@ def start(name):
     if alive(m["port"]):
         print(name, "already up", m["port"])
         return
-    cmd = [LLAMA] + BASE + m["args"] + ["--port", str(m["port"]), "--alias", name]
+    args = [model_path(value) for value in m["args"]]
+    cmd = [str(llama_server())] + BASE + args + ["--port", str(m["port"]), "--alias", name]
     subprocess.Popen(cmd, creationflags=0x00000008)
     for _ in range(120):
         if alive(m["port"]):

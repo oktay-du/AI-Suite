@@ -16,15 +16,15 @@ import zipfile
 
 from suite_transport import public_open
 
-ROOT = pathlib.Path(r"C:\AI\qwen4-stack")
+ROOT = pathlib.Path(__file__).resolve().parent
 COMFY = pathlib.Path(
     str(__import__("pathlib").Path.home()) + "\\ComfyUI-Installs\\Default\\ComfyUI"
 )
 COMFY_PY = COMFY / ".venv" / "Scripts" / "python.exe"
 LLAMA = pathlib.Path(r"C:\AI\llama.cpp-cuda-vulkan\llama-server.exe")
 LLAMA_BENCH = pathlib.Path(r"C:\AI\llama.cpp-cuda-vulkan\llama-bench.exe")
-MODELS_INI = pathlib.Path(r"C:\AI\models\llm\qwen4-35b-a3b\models.ini")
-MODELS_LU_INI = pathlib.Path(r"C:\AI\models\llm\qwen4-35b-a3b\models-lu.ini")
+MODELS_INI = ROOT.parent / "models/llm/qwen4-35b-a3b/models.ini"
+MODELS_LU_INI = MODELS_INI.with_name("models-lu.ini")
 TOKEN_FILE = ROOT / "civitai-token.txt"
 
 PRESETS = {
@@ -83,7 +83,7 @@ PRESETS = {
         "license": "Apache-2.0",
         "recommended": "Q4_K_M + BF16 mmproj",
         "provider_claim": "Q4_K_M 3.58 GiB disk / 6.41 GiB peak VRAM at 8K on RTX PRO 6000; verify on RTX 4060 Laptop",
-        "target_dir": r"C:\AI\models\vision\Open-Skydive-Reflex-4B-v5.0-GGUF",
+        "target_dir": str(ROOT.parent / "models/vision/Open-Skydive-Reflex-4B-v5.0-GGUF"),
         "source": "https://huggingface.co/zachreichert2000/Open-Skydive-Reflex-4B-v5.0-GGUF",
     },
     "speculation_presets": {
@@ -157,12 +157,12 @@ PRESETS = {
             {
                 "file_id": 3446864,
                 "name": "Qwen3.5-2B-Uncensored-MOSS-TE-int-quality.safetensors",
-                "dest": r"C:\AI\models\comfyui\text_encoders\Qwen3.5-2B-Uncensored-MOSS-TE-int-quality.safetensors",
+                "dest": str(ROOT.parent / "models/comfyui/text_encoders/Qwen3.5-2B-Uncensored-MOSS-TE-int-quality.safetensors"),
             },
             {
                 "file_id": 3447752,
                 "name": "ComfyUI-MOSS-Qwen35-2B-v1.2.zip",
-                "dest": r"C:\AI\qwen4-stack\ComfyUI-MOSS-Qwen35-2B-v1.2.zip",
+                "dest": str(ROOT / "ComfyUI-MOSS-Qwen35-2B-v1.2.zip"),
             },
         ],
         "node": "Load MOSS Qwen3.5-2B Text Encoder (B2 Bridge)",
@@ -274,13 +274,13 @@ def main() -> int:
     if args.download_skydive:
         hf_download(
             "zachreichert2000/Open-Skydive-Reflex-4B-v5.0-GGUF",
-            pathlib.Path(r"C:\AI\models\vision\Open-Skydive-Reflex-4B-v5.0-GGUF"),
+            pathlib.Path(str(ROOT.parent / "models/vision/Open-Skydive-Reflex-4B-v5.0-GGUF")),
             ["*Q4_K_M*.gguf", "*mmproj*.gguf", "README.md", "config*.json"],
         )
     if args.download_amafloat_flux2:
         hf_download(
             "AmaLS367/FLUX.2-klein-4B-AmaFloat",
-            pathlib.Path(r"C:\AI\models\archive\FLUX.2-klein-4B-AmaFloat"),
+            ROOT.parent / "models/archive/FLUX.2-klein-4B-AmaFloat",
             ["*"],
         )
     return 0

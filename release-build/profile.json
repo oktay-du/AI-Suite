@@ -2,7 +2,7 @@
   "Id": "suite",
   "Name": "AI Suite",
   "Version": "1.5.5",
-  "Folder": "C:\\AI",
+  "Folder": "AI-Suite",
   "Entry": "AI-Suite.exe",
   "Licenses": [
     "LICENSE",
@@ -36,5 +36,5 @@
   ],
   "AllowMove": false,
   "Components": null,
-  "BuildRevision": 3
+  "BuildRevision": 4
 }

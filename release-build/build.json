@@ -1,14 +1,26 @@
 {
-  "engine": "SharedSetup 4.5.1",
-  "engineSHA256": "456b80bf8c5e718077549bcbf745e2370cd5aaa1cf5dcdd43ff3631505b83fd4",
   "app": "suite",
   "version": "1.5.5",
-  "revision": 3,
-  "base": "v1.5.5",
-  "sourceChanges": [
-    "app/AI-Suite-WebUI.py",
-    "app/qwen4-stack/suite_commands.py",
-    "app/qwen4-stack/nvunlock_bridge.py"
+  "revision": 4,
+  "base": "v1.5.5-build.3",
+  "installer": "AI-Suite-1.5.5-x64.exe",
+  "engine": "SharedSetup 4.6.0",
+  "engineSHA256": "420b94e7f6e7b6cc375b1f53335b1eb13a5089c3cebd5cb325bd35d1d285cd9b",
+  "source": "Previous verified payload with the application files listed below from source/app, plus release-build metadata",
+  "inputSHA256": "c067b880de1cf2568ef4e7a00736bff344dd894a81ebc7ecd1537c7669fd3faf",
+  "additionalFiles": [
+    "CLI-MCP.txt",
+    "SharedSetup-dependencies.json"
   ],
-  "notes": "Windows installer revision. The application version remains the same. Earlier build guides describe the base distribution. Use release-build/profile.json with the matching engine and baseline. No signing credentials included."
+  "overlay": {
+    "AI-Suite-WebUI.py": "0d5848deed4e8e78bd351cab16a080eb3f49d83ffc73954413ddcb3056ec933d",
+    "qwen4-stack/feed-prep-2026-12-22.py": "6511087e0c097b1e4376ef65157ee44fdd2b6827bbc291c96fac2efbf53b1eb6",
+    "qwen4-stack/model-loader.py": "ced42bbf5a485073727f3bc463c25be50a8be06fe97bad95b5fbef607837fdc2",
+    "qwen4-stack/model-registry.py": "be35927b2e348221d4d2ae28561f0762dd2c794d889e830fb39b328b04558071",
+    "qwen4-stack/Qwen4Stack.ps1": "c23a80eb0292ea6d42a00d3214a2eee0c2503f807f72d842cd484d66ab61f22b",
+    "qwen4-stack/suite_bench.py": "b12764871aefee0096f83a639da722502eb0b0c23e5959e9eeeedc65126d0e09",
+    "qwen4-stack/suite_paths.py": "7e89dddac91615cd39300a484a5118f0c27ebee2f53eaf8d283aed2290158d0e",
+    "qwen4-stack/suite_profiles.py": "f5e4e8f015e0d0a245be612f1ac4e4040e1c00544cf5e3616fe618664cec3cd5",
+    "qwen4-stack/suite_resources.py": "e1750087fa922685b743c09cf4c062d9277757ede266a97fee079316227422dd"
+  }
 }
