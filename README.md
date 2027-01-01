@@ -1,10 +1,12 @@
 # AI Suite
 
+[![Latest release](https://img.shields.io/github/v/release/oktay-du/AI-Suite)](https://github.com/oktay-du/AI-Suite/releases/latest) [![Downloads](https://img.shields.io/github/downloads/oktay-du/AI-Suite/total)](https://github.com/oktay-du/AI-Suite/releases) [![Windows installer](https://github.com/oktay-du/AI-Suite/actions/workflows/sharedsetup.yml/badge.svg?branch=main)](https://github.com/oktay-du/AI-Suite/actions/workflows/sharedsetup.yml) [![Security policy](https://img.shields.io/badge/security-policy-475569)](https://github.com/oktay-du/AI-Suite/security/policy)
+
 [![AI Suite · Run local AI with Jarvis](docs/images/suite-cover.png)](https://oktay-du.github.io/AI-Suite/)
 
 **Run local AI with Jarvis.** Chat with Jarvis, search your archive and choose a local model for each task. Switch to image or audio tools in the same desktop app.
 
-[Project website](https://oktay-du.github.io/AI-Suite/) · [Releases](https://github.com/oktay-du/AI-Suite/releases) · [Security policy](SECURITY.md)
+[Project website](https://oktay-du.github.io/AI-Suite/) · [Releases](https://github.com/oktay-du/AI-Suite/releases) · [Security policy](SECURITY.md) · [Source](source/) · [Build guide](source/BUILD.md)
 
 [**Download for Windows x64 · v1.5.5**](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5/AI-Suite-1.5.5-x64.exe) · [SHA-256 checksums](https://github.com/oktay-du/AI-Suite/releases/download/v1.5.5/SHA256SUMS.txt)
 
