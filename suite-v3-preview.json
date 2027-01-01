@@ -1,0 +1,96 @@
+{
+  "sharedSetupV3": {
+    "schema": 3,
+    "appId": "suite",
+    "roles": [
+      "ai",
+      "training"
+    ],
+    "approval": "unsupported",
+    "verified": false
+  },
+  "systemDiscovery": {
+    "platform": "linux",
+    "python": "3.14.11",
+    "bits": 64,
+    "portableFiles": {
+      "comfy": false,
+      "unsloth": false,
+      "kiwix": false,
+      "omp": false,
+      "obsidian": false,
+      "omp-studio": false,
+      "lu": false,
+      "kiri": false,
+      "readest": false,
+      "kiwix-desktop": false
+    },
+    "gil": true,
+    "jit": true
+  },
+  "version": "1.5.5",
+  "appId": "suite",
+  "stage": "private-source-preview",
+  "published": false,
+  "installerBuilt": false,
+  "testedUnder": "linux-x86_64",
+  "tests": {
+    "groups": {
+      "guard": 24,
+      "scheduling": 10,
+      "migration153": 4,
+      "runtime314": 2,
+      "shared152": 7,
+      "desktop": 8,
+      "install": 16,
+      "legacy": 3,
+      "legacy_tools": 5,
+      "154": 4,
+      "155": 11,
+      "v3": 22,
+      "setup": 6,
+      "updater": 82,
+      "application": 110
+    },
+    "total": 314,
+    "skipped": 0
+  },
+  "wine": {
+    "version": "11",
+    "roleCases": 12,
+    "launcherCalls": 12,
+    "registryApproval": "simulated",
+    "gpuPackageMetadata": "synthetic",
+    "pythonRuntime": "real",
+    "nativeWindows": false
+  },
+  "linuxLauncherCalls": 8,
+  "actions": {
+    "cli": 103,
+    "mcp": 103,
+    "api": 103,
+    "openapi": 103,
+    "legacy_cli": 99
+  },
+  "security": {
+    "bandit": {
+      "HIGH": 0,
+      "MEDIUM": 7,
+      "LOW": 356
+    },
+    "scanErrors": 0
+  },
+  "payload": {
+    "files": 8710,
+    "uiLocked": 8526,
+    "testOnly": true
+  },
+  "pending": [
+    "native Windows HKLM ACLs",
+    "SharedSetup v3 installation, migration and rollback",
+    "CUDA and training",
+    "live companion apps",
+    "visible desktop",
+    "shared content contract"
+  ]
+}

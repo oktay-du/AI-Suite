@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "tree": {
+    "kind": "root",
+    "children": [
+      {
+        "id": "frontends",
+        "kind": "group",
+        "name": "Frontends and studios",
+        "children": [
+          {
+            "id": "ai-suite",
+            "kind": "gradio_webui",
+            "name": "AI Suite"
+          },
+          {
+            "id": "omp-studio",
+            "kind": "coding_agent_frontend",
+            "name": "OMP / OMP Studio"
+          },
+          {
+            "id": "locally-uncensored",
+            "kind": "chat_media_frontend",
+            "name": "Locally Uncensored"
+          },
+          {
+            "id": "unsloth-studio",
+            "kind": "training_and_media_studio",
+            "name": "Unsloth Studio"
+          },
+          {
+            "id": "comfyui",
+            "kind": "image_video_workflow_engine",
+            "name": "ComfyUI"
+          }
+        ]
+      },
+      {
+        "id": "routing",
+        "kind": "group",
+        "name": "Routing and memory",
+        "children": [
+          {
+            "id": "orchestrator",
+            "kind": "http_proxy",
+            "name": "Orchestrator proxy"
+          },
+          {
+            "id": "obsidian-archive",
+            "kind": "knowledge_and_memory",
+            "name": "Obsidian QwenArchiv and archive"
+          }
+        ]
+      },
+      {
+        "id": "llama-cpp",
+        "kind": "inference_runtime",
+        "name": "llama.cpp"
+      }
+    ],
+    "id": "user-local-ai"
+  },
+  "safety_classes": {
+    "gpu_heavy": "Chat, generation, training, model loading, ComfyUI execution and archive reranking. Blocked while gpu-lock.json is active.",
+    "manual_health": "HTTP health check only after an explicit user action and only when no GPU lock is active.",
+    "program_control": "Start, stop or restart a program. Never automatic from registry reads.",
+    "static_read": "Read files and paths only. Safe during quantization."
+  }
+}

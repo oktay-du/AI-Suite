@@ -1,0 +1,15 @@
+{
+  "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": "Realistic_Vision_V5.1_fp16-no-ema.safetensors"}},
+  "2": {"class_type": "ADE_LoadAnimateDiffModel", "inputs": {"model_name": "motion-adapter-v1-5-2-fp16.safetensors"}},
+  "3": {"class_type": "ADE_ApplyAnimateDiffModelSimple", "inputs": {"motion_model": ["2", 0]}},
+  "4": {"class_type": "ADE_UseEvolvedSampling", "inputs": {"model": ["1", 0], "beta_schedule": "autoselect", "m_models": ["3", 0], "context_options": ["14", 0]}},
+  "5": {"class_type": "CLIPTextEncode", "inputs": {"text": "A single subject moves gently, fixed camera, realistic lighting", "clip": ["1", 1]}},
+  "6": {"class_type": "CLIPTextEncode", "inputs": {"text": "static image, blurry, distorted, low quality, watermark, text", "clip": ["1", 1]}},
+  "7": {"class_type": "LoadImage", "inputs": {"image": "example.png"}},
+  "9": {"class_type": "VAEEncode", "inputs": {"pixels": ["7", 0], "vae": ["1", 2]}},
+  "10": {"class_type": "RepeatLatentBatch", "inputs": {"samples": ["9", 0], "amount": 17}},
+  "11": {"class_type": "KSampler", "inputs": {"seed": 77, "steps": 12, "cfg": 7.0, "sampler_name": "euler_ancestral", "scheduler": "normal", "denoise": 0.40, "model": ["4", 0], "positive": ["5", 0], "negative": ["6", 0], "latent_image": ["10", 0]}},
+  "12": {"class_type": "VAEDecode", "inputs": {"samples": ["11", 0], "vae": ["1", 2]}},
+  "13": {"class_type": "SaveWEBM", "inputs": {"images": ["12", 0], "filename_prefix": "AI-Suite-AnimateDiff", "codec": "vp9", "fps": 8, "crf": 32}},
+  "14": {"class_type": "ADE_StandardStaticContextOptions", "inputs": {"context_length": 16, "context_overlap": 4, "fuse_method": "pyramid"}}
+}

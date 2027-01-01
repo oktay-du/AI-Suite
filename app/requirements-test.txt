@@ -1,0 +1,8 @@
+# Python 3.14.11
+gradio==6.34.0
+numpy==2.5.5
+Pillow==13.0.0
+psutil==7.2.2
+# Optional browser test uses Playwright with locally installed Chromium.
+playwright==1.66.1
+cryptography==50.0.0

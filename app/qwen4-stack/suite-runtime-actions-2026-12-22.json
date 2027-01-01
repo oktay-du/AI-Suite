@@ -1,0 +1,4911 @@
+{
+  "seed": 42,
+  "count": 327,
+  "actions": {
+    "code-session:code-session.status": {
+      "id": "code-session.status",
+      "module": "code-session",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "jarvis-automation-workers:jarvis-automation-workers.status": {
+      "id": "jarvis-automation-workers.status",
+      "module": "jarvis-automation-workers",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.feedback_plan": {
+      "id": "automation.feedback_plan",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.examples_plan": {
+      "id": "automation.examples_plan",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.video_plan": {
+      "id": "automation.video_plan",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.selfconfig_plan": {
+      "id": "automation.selfconfig_plan",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.feedback_run": {
+      "id": "automation.feedback_run",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.examples_run": {
+      "id": "automation.examples_run",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.video_run": {
+      "id": "automation.video_run",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "planned-workers:automation.selfconfig_run": {
+      "id": "automation.selfconfig_run",
+      "module": "planned-workers",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:portable.discover": {
+      "id": "portable.discover",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:portable.install_missing": {
+      "id": "portable.install_missing",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:portable.check_updates": {
+      "id": "portable.check_updates",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:portable.apply_config": {
+      "id": "portable.apply_config",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:maintenance.plan": {
+      "id": "maintenance.plan",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:maintenance.add_model": {
+      "id": "maintenance.add_model",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:jarvis.snapshot": {
+      "id": "jarvis.snapshot",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:jarvis.intent": {
+      "id": "jarvis.intent",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:automation.plan_worker": {
+      "id": "automation.plan_worker",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:automation.run_worker": {
+      "id": "automation.run_worker",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:feed.presets": {
+      "id": "feed.presets",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:presets.choose": {
+      "id": "presets.choose",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-integration-next:presets.rollback": {
+      "id": "presets.rollback",
+      "module": "suite-integration-next",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-portable-installer:portable.discover": {
+      "id": "portable.discover",
+      "module": "suite-portable-installer",
+      "category": "core",
+      "safety": "read-only",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-portable-installer:portable.install_missing": {
+      "id": "portable.install_missing",
+      "module": "suite-portable-installer",
+      "category": "core",
+      "safety": "confirm, CPU/network, GPU-lock aware",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-portable-installer:portable.check_updates": {
+      "id": "portable.check_updates",
+      "module": "suite-portable-installer",
+      "category": "core",
+      "safety": "read-only",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-portable-installer:portable.apply_config": {
+      "id": "portable.apply_config",
+      "module": "suite-portable-installer",
+      "category": "core",
+      "safety": "confirm, backup first, never delete",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-portable-installer:portable.select_safetensors": {
+      "id": "portable.select_safetensors",
+      "module": "suite-portable-installer",
+      "category": "core",
+      "safety": "optional only",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-self-maintenance:suite-self-maintenance.status": {
+      "id": "suite-self-maintenance.status",
+      "module": "suite-self-maintenance",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.discover": {
+      "id": "system.discover",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.health": {
+      "id": "system.health",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.check_updates": {
+      "id": "system.check_updates",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.plan_update": {
+      "id": "system.plan_update",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.apply_update": {
+      "id": "system.apply_update",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.plan_migration": {
+      "id": "system.plan_migration",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.apply_migration": {
+      "id": "system.apply_migration",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.self_config_plan": {
+      "id": "system.self_config_plan",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.self_config_apply": {
+      "id": "system.self_config_apply",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.cleanup_inventory": {
+      "id": "system.cleanup_inventory",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.rollback_plan": {
+      "id": "system.rollback_plan",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "system-assistant:system.obsidian_note_plan": {
+      "id": "system.obsidian_note_plan",
+      "module": "system-assistant",
+      "category": "core",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "anime-character:anime-character.status": {
+      "id": "anime-character.status",
+      "module": "anime-character",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-anatomy-details:slider-anatomy-details.status": {
+      "id": "slider-anatomy-details.status",
+      "module": "slider-anatomy-details",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-body-fat:slider.body_fat_list": {
+      "id": "slider.body_fat_list",
+      "module": "slider-body-fat",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-body-fat:slider.body_fat_plan": {
+      "id": "slider.body_fat_plan",
+      "module": "slider-body-fat",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-body-fat:slider.body_fat_apply": {
+      "id": "slider.body_fat_apply",
+      "module": "slider-body-fat",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.state_read": {
+      "id": "editor.state_read",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.state_update": {
+      "id": "editor.state_update",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.characters_list": {
+      "id": "editor.characters_list",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.sliders_list": {
+      "id": "editor.sliders_list",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.plan_build": {
+      "id": "editor.plan_build",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.morph_export": {
+      "id": "editor.morph_export",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.generate_image": {
+      "id": "editor.generate_image",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.generate_video": {
+      "id": "editor.generate_video",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.export_3d": {
+      "id": "editor.export_3d",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-editor:editor.preset_save": {
+      "id": "editor.preset_save",
+      "module": "slider-character-editor",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.import_preset": {
+      "id": "slider_character.import_preset",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.prefill_from_images": {
+      "id": "slider_character.prefill_from_images",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.save_preset": {
+      "id": "slider_character.save_preset",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.list_presets": {
+      "id": "slider_character.list_presets",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.preset_detail": {
+      "id": "slider_character.preset_detail",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.fine_tune": {
+      "id": "slider_character.fine_tune",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.anime_functions": {
+      "id": "slider_character.anime_functions",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-presets:slider_character.real_functions": {
+      "id": "slider_character.real_functions",
+      "module": "slider-character-presets",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.sliders": {
+      "id": "state.sliders",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.wetness": {
+      "id": "state.wetness",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.hands_feet": {
+      "id": "state.hands_feet",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.nails": {
+      "id": "state.nails",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.signs": {
+      "id": "state.signs",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.healthbar": {
+      "id": "state.healthbar",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.awake": {
+      "id": "state.awake",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.prompt": {
+      "id": "state.prompt",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.preset_save": {
+      "id": "state.preset_save",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-character-state:state.preset_load": {
+      "id": "state.preset_load",
+      "module": "slider-character-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-expanded:slider.expanded_read": {
+      "id": "slider.expanded_read",
+      "module": "slider-expanded",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-expanded:slider.prefill": {
+      "id": "slider.prefill",
+      "module": "slider-expanded",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-expanded:slider.save_preset": {
+      "id": "slider.save_preset",
+      "module": "slider-expanded",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-expanded:slider.tag_search": {
+      "id": "slider.tag_search",
+      "module": "slider-expanded",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-face:slider.face_list": {
+      "id": "slider.face_list",
+      "module": "slider-face",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-face:slider.face_plan": {
+      "id": "slider.face_plan",
+      "module": "slider-face",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-face:slider.face_apply": {
+      "id": "slider.face_apply",
+      "module": "slider-face",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-face-details:slider.face_details_plan": {
+      "id": "slider.face_details_plan",
+      "module": "slider-face-details",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-face-details:slider.face_details_apply": {
+      "id": "slider.face_details_apply",
+      "module": "slider-face-details",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-face-details:slider.face_details_presets": {
+      "id": "slider.face_details_presets",
+      "module": "slider-face-details",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-gape-states:gape.orgasm_gape": {
+      "id": "gape.orgasm_gape",
+      "module": "slider-gape-states",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-gape-states:gape.unaroused_open_cervix": {
+      "id": "gape.unaroused_open_cervix",
+      "module": "slider-gape-states",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-gape-states:gape.swollen_deep_gape": {
+      "id": "gape.swollen_deep_gape",
+      "module": "slider-gape-states",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-gape-states:gape.list_states": {
+      "id": "gape.list_states",
+      "module": "slider-gape-states",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-gape-states:gape.build_prompt": {
+      "id": "gape.build_prompt",
+      "module": "slider-gape-states",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:health.set_dial": {
+      "id": "health.set_dial",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:health.toggle_effect": {
+      "id": "health.toggle_effect",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:health.snapshot": {
+      "id": "health.snapshot",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:swelling.set_dial": {
+      "id": "swelling.set_dial",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:swelling.set_color": {
+      "id": "swelling.set_color",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:insertion.set_depth": {
+      "id": "insertion.set_depth",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:insertion.set_gripping": {
+      "id": "insertion.set_gripping",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:insertion.set_belly_bulge": {
+      "id": "insertion.set_belly_bulge",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:anatomy.toggle": {
+      "id": "anatomy.toggle",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:anatomy.set_virgin": {
+      "id": "anatomy.set_virgin",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:prompt.build": {
+      "id": "prompt.build",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-health-effects:preset.save": {
+      "id": "preset.save",
+      "module": "slider-health-effects",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "integration_default",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.phases": {
+      "id": "orgasm.phases",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.sliders": {
+      "id": "orgasm.sliders",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.set_phase": {
+      "id": "orgasm.set_phase",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.set_slider": {
+      "id": "orgasm.set_slider",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.prompt": {
+      "id": "orgasm.prompt",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.preset_save": {
+      "id": "orgasm.preset_save",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.reference_categories": {
+      "id": "orgasm.reference_categories",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.sync_healthbar": {
+      "id": "orgasm.sync_healthbar",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.sync_intensity": {
+      "id": "orgasm.sync_intensity",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-orgasm-state:orgasm.reset_fresh_start": {
+      "id": "orgasm.reset_fresh_start",
+      "module": "slider-orgasm-state",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.set_fingers": {
+      "id": "practice.set_fingers",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.set_two_hands_gaping": {
+      "id": "practice.set_two_hands_gaping",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.set_combination": {
+      "id": "practice.set_combination",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.set_toy_hands": {
+      "id": "practice.set_toy_hands",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.set_intensity": {
+      "id": "practice.set_intensity",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.set_expressions": {
+      "id": "practice.set_expressions",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.build_prompt": {
+      "id": "practice.build_prompt",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.save_preset": {
+      "id": "practice.save_preset",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.bench_seed42": {
+      "id": "practice.bench_seed42",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-practice-hands:practice.obsidian_note": {
+      "id": "practice.obsidian_note",
+      "module": "slider-practice-hands",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-pussy-muscle:muscle.relaxed": {
+      "id": "muscle.relaxed",
+      "module": "slider-pussy-muscle",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-pussy-muscle:muscle.toned": {
+      "id": "muscle.toned",
+      "module": "slider-pussy-muscle",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-pussy-muscle:muscle.strong": {
+      "id": "muscle.strong",
+      "module": "slider-pussy-muscle",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-pussy-muscle:muscle.orgasmic_grip": {
+      "id": "muscle.orgasmic_grip",
+      "module": "slider-pussy-muscle",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-pussy-muscle:muscle.list_presets": {
+      "id": "muscle.list_presets",
+      "module": "slider-pussy-muscle",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-pussy-muscle:muscle.build_prompt": {
+      "id": "muscle.build_prompt",
+      "module": "slider-pussy-muscle",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.fresh_closed": {
+      "id": "reference_sequence.fresh_closed",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.toy_insertion": {
+      "id": "reference_sequence.toy_insertion",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.lube_application": {
+      "id": "reference_sequence.lube_application",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.open_deep_view": {
+      "id": "reference_sequence.open_deep_view",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.swollen_after": {
+      "id": "reference_sequence.swollen_after",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.muscle_bulge": {
+      "id": "reference_sequence.muscle_bulge",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.list_states": {
+      "id": "reference_sequence.list_states",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.build_prompt": {
+      "id": "reference_sequence.build_prompt",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-reference-sequence:reference_sequence.build_sequence": {
+      "id": "reference_sequence.build_sequence",
+      "module": "slider-reference-sequence",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-skin-hair:slider.skin_hair.list": {
+      "id": "slider.skin_hair.list",
+      "module": "slider-skin-hair",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-skin-hair:slider.skin_hair.plan": {
+      "id": "slider.skin_hair.plan",
+      "module": "slider-skin-hair",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-skin-hair:slider.skin_hair.preset": {
+      "id": "slider.skin_hair.preset",
+      "module": "slider-skin-hair",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-tag-prefill:slider.tags_click": {
+      "id": "slider.tags_click",
+      "module": "slider-tag-prefill",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-tag-prefill:slider.tag_search": {
+      "id": "slider.tag_search",
+      "module": "slider-tag-prefill",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-tag-prefill:slider.image_scan_prefill": {
+      "id": "slider.image_scan_prefill",
+      "module": "slider-tag-prefill",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-tag-prefill:slider.preset_save": {
+      "id": "slider.preset_save",
+      "module": "slider-tag-prefill",
+      "category": "slider",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-tag-prefill:slider.preset_list": {
+      "id": "slider.preset_list",
+      "module": "slider-tag-prefill",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-tag-prefill:slider.preset_load": {
+      "id": "slider.preset_load",
+      "module": "slider-tag-prefill",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-youth-skin:slider.youth_skin_list": {
+      "id": "slider.youth_skin_list",
+      "module": "slider-youth-skin",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-youth-skin:slider.youth_skin_plan": {
+      "id": "slider.youth_skin_plan",
+      "module": "slider-youth-skin",
+      "category": "slider",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "slider-youth-skin:slider.youth_skin_apply": {
+      "id": "slider.youth_skin_apply",
+      "module": "slider-youth-skin",
+      "category": "slider",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.catalog": {
+      "id": "character.catalog",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.tags": {
+      "id": "character.tags",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.sliders": {
+      "id": "character.sliders",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.countries": {
+      "id": "character.countries",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.plan": {
+      "id": "character.plan",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.prompt": {
+      "id": "character.prompt",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.morph_map": {
+      "id": "character.morph_map",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.generate": {
+      "id": "character.generate",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.train": {
+      "id": "character.train",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-creator:character.export_3d": {
+      "id": "character.export_3d",
+      "module": "character-creator",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.engines_list": {
+      "id": "training.engines_list",
+      "module": "character-training",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.dataset_check": {
+      "id": "training.dataset_check",
+      "module": "character-training",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.dataset_build": {
+      "id": "training.dataset_build",
+      "module": "character-training",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.plan_build": {
+      "id": "training.plan_build",
+      "module": "character-training",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.train_lu": {
+      "id": "training.train_lu",
+      "module": "character-training",
+      "category": "character",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.train_unsloth": {
+      "id": "training.train_unsloth",
+      "module": "character-training",
+      "category": "character",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.voice_clone": {
+      "id": "training.voice_clone",
+      "module": "character-training",
+      "category": "character",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.bench_seed42": {
+      "id": "training.bench_seed42",
+      "module": "character-training",
+      "category": "character",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.character_register": {
+      "id": "training.character_register",
+      "module": "character-training",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "character-training:training.character_versions": {
+      "id": "training.character_versions",
+      "module": "character-training",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.character.import_images": {
+      "id": "prefill.character.import_images",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.character.name_search": {
+      "id": "prefill.character.name_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.character.tag_search": {
+      "id": "prefill.character.tag_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.character.prompt_prefill": {
+      "id": "prefill.character.prompt_prefill",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.character.evaluate_details": {
+      "id": "prefill.character.evaluate_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.character.save_preset": {
+      "id": "prefill.character.save_preset",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.character.learn_new_details": {
+      "id": "prefill.character.learn_new_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.pose.import_images": {
+      "id": "prefill.pose.import_images",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.pose.name_search": {
+      "id": "prefill.pose.name_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.pose.tag_search": {
+      "id": "prefill.pose.tag_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.pose.prompt_prefill": {
+      "id": "prefill.pose.prompt_prefill",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.pose.evaluate_details": {
+      "id": "prefill.pose.evaluate_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.pose.save_preset": {
+      "id": "prefill.pose.save_preset",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.pose.learn_new_details": {
+      "id": "prefill.pose.learn_new_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.location_scene.import_images": {
+      "id": "prefill.location_scene.import_images",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.location_scene.name_search": {
+      "id": "prefill.location_scene.name_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.location_scene.tag_search": {
+      "id": "prefill.location_scene.tag_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.location_scene.prompt_prefill": {
+      "id": "prefill.location_scene.prompt_prefill",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.location_scene.evaluate_details": {
+      "id": "prefill.location_scene.evaluate_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.location_scene.save_preset": {
+      "id": "prefill.location_scene.save_preset",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.location_scene.learn_new_details": {
+      "id": "prefill.location_scene.learn_new_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.practice.import_images": {
+      "id": "prefill.practice.import_images",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.practice.name_search": {
+      "id": "prefill.practice.name_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.practice.tag_search": {
+      "id": "prefill.practice.tag_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.practice.prompt_prefill": {
+      "id": "prefill.practice.prompt_prefill",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.practice.evaluate_details": {
+      "id": "prefill.practice.evaluate_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.practice.save_preset": {
+      "id": "prefill.practice.save_preset",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.practice.learn_new_details": {
+      "id": "prefill.practice.learn_new_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.artstyle.import_images": {
+      "id": "prefill.artstyle.import_images",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.artstyle.name_search": {
+      "id": "prefill.artstyle.name_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.artstyle.tag_search": {
+      "id": "prefill.artstyle.tag_search",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.artstyle.prompt_prefill": {
+      "id": "prefill.artstyle.prompt_prefill",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.artstyle.evaluate_details": {
+      "id": "prefill.artstyle.evaluate_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.artstyle.save_preset": {
+      "id": "prefill.artstyle.save_preset",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-modules:prefill.artstyle.learn_new_details": {
+      "id": "prefill.artstyle.learn_new_details",
+      "module": "prefill-modules",
+      "category": "character",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-age-rules:prompt.age_rules_build": {
+      "id": "prompt.age_rules_build",
+      "module": "prompt-age-rules",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-age-rules:prompt.age_rules_filter_memory": {
+      "id": "prompt.age_rules_filter_memory",
+      "module": "prompt-age-rules",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-language-complex:prompt.build_complex": {
+      "id": "prompt.build_complex",
+      "module": "prompt-language-complex",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-language-complex:prompt.check_diluters": {
+      "id": "prompt.check_diluters",
+      "module": "prompt-language-complex",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-language-complex:prompt.standalone_tags": {
+      "id": "prompt.standalone_tags",
+      "module": "prompt-language-complex",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-synonym-reinforcement:prompt.synonym_reinforce": {
+      "id": "prompt.synonym_reinforce",
+      "module": "prompt-synonym-reinforcement",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-synonym-reinforcement:prompt.synonym_plan": {
+      "id": "prompt.synonym_plan",
+      "module": "prompt-synonym-reinforcement",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-synonym-reinforcement:prompt.strip_diluters": {
+      "id": "prompt.strip_diluters",
+      "module": "prompt-synonym-reinforcement",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-synonyms-expanded:prompt.synonyms_expanded": {
+      "id": "prompt.synonyms_expanded",
+      "module": "prompt-synonyms-expanded",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-synonyms-expanded:prompt.synonym_count": {
+      "id": "prompt.synonym_count",
+      "module": "prompt-synonyms-expanded",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prompt-synonyms-expanded:prompt.strip_diluters": {
+      "id": "prompt.strip_diluters",
+      "module": "prompt-synonyms-expanded",
+      "category": "prompt",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.categories": {
+      "id": "cutout.categories",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.parts": {
+      "id": "cutout.parts",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.plan": {
+      "id": "cutout.plan",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.score": {
+      "id": "cutout.score",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.verify_plan": {
+      "id": "cutout.verify_plan",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.compose": {
+      "id": "cutout.compose",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.save_preset": {
+      "id": "cutout.save_preset",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "image-cutout-compose:cutout.load_preset": {
+      "id": "cutout.load_preset",
+      "module": "image-cutout-compose",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.catalog": {
+      "id": "objects.catalog",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.search": {
+      "id": "objects.search",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.plan": {
+      "id": "objects.plan",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.import_image": {
+      "id": "objects.import_image",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.name_search": {
+      "id": "objects.name_search",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.tag_search": {
+      "id": "objects.tag_search",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.prefill_from_prompt": {
+      "id": "objects.prefill_from_prompt",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.save_preset": {
+      "id": "objects.save_preset",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.insert_composite": {
+      "id": "objects.insert_composite",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "objects-catalog:objects.verify_against_original": {
+      "id": "objects.verify_against_original",
+      "module": "objects-catalog",
+      "category": "objects",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.prefill_image": {
+      "id": "objects.prefill_image",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.prefill_name_search": {
+      "id": "objects.prefill_name_search",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.prefill_tag_search": {
+      "id": "objects.prefill_tag_search",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.prefill_prompt": {
+      "id": "objects.prefill_prompt",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.describe_exact": {
+      "id": "objects.describe_exact",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.plan_insertion": {
+      "id": "objects.plan_insertion",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.insert_composite": {
+      "id": "objects.insert_composite",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.insert_inpaint": {
+      "id": "objects.insert_inpaint",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.character_direct_plan": {
+      "id": "objects.character_direct_plan",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "prefill-objects:objects.save_preset": {
+      "id": "objects.save_preset",
+      "module": "prefill-objects",
+      "category": "objects",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.image_plan": {
+      "id": "media.image_plan",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.video_plan": {
+      "id": "media.video_plan",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.model_3d_plan": {
+      "id": "media.model_3d_plan",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.audio_plan": {
+      "id": "media.audio_plan",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.documents_plan": {
+      "id": "media.documents_plan",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.image_run": {
+      "id": "media.image_run",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.video_run": {
+      "id": "media.video_run",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.model_3d_run": {
+      "id": "media.model_3d_run",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.audio_run": {
+      "id": "media.audio_run",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "media-studio:media.documents_run": {
+      "id": "media.documents_run",
+      "module": "media-studio",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_start": {
+      "id": "ui.tab_start",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_jarvis": {
+      "id": "ui.tab_jarvis",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_tags": {
+      "id": "ui.tab_tags",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_slider_character": {
+      "id": "ui.tab_slider_character",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_character_training": {
+      "id": "ui.tab_character_training",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_prefill": {
+      "id": "ui.tab_prefill",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_objects": {
+      "id": "ui.tab_objects",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_image": {
+      "id": "ui.tab_image",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_media": {
+      "id": "ui.tab_media",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_automation": {
+      "id": "ui.tab_automation",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_presets": {
+      "id": "ui.tab_presets",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_programs": {
+      "id": "ui.tab_programs",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_system": {
+      "id": "ui.tab_system",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_archive": {
+      "id": "ui.tab_archive",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.tab_settings": {
+      "id": "ui.tab_settings",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.menu_file": {
+      "id": "ui.menu_file",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.menu_edit": {
+      "id": "ui.menu_edit",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.menu_view": {
+      "id": "ui.menu_view",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.menu_run": {
+      "id": "ui.menu_run",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:ui.menu_help": {
+      "id": "ui.menu_help",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:jarvis.snapshot": {
+      "id": "jarvis.snapshot",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:jarvis.intent": {
+      "id": "jarvis.intent",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:jarvis.cancel": {
+      "id": "jarvis.cancel",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:automation.plan": {
+      "id": "automation.plan",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:automation.start": {
+      "id": "automation.start",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:automation.enqueue": {
+      "id": "automation.enqueue",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:automation.dispatch": {
+      "id": "automation.dispatch",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:automation.stop": {
+      "id": "automation.stop",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:tags.toggle": {
+      "id": "tags.toggle",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:tags.details": {
+      "id": "tags.details",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:slider.prefill": {
+      "id": "slider.prefill",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:slider.save_preset": {
+      "id": "slider.save_preset",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:prefill.plan": {
+      "id": "prefill.plan",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:objects.plan": {
+      "id": "objects.plan",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:objects.insert": {
+      "id": "objects.insert",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:media.plan": {
+      "id": "media.plan",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:media.run": {
+      "id": "media.run",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:system.discover": {
+      "id": "system.discover",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:system.self_config": {
+      "id": "system.self_config",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:archive.search": {
+      "id": "archive.search",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-menus:settings.seed": {
+      "id": "settings.seed",
+      "module": "suite-ui-menus",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:palette.open": {
+      "id": "palette.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:jarvis.toggle": {
+      "id": "jarvis.toggle",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:jarvis.status": {
+      "id": "jarvis.status",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:jarvis.cancel": {
+      "id": "jarvis.cancel",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:search.global": {
+      "id": "search.global",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:notifications.open": {
+      "id": "notifications.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:notifications.clear_read": {
+      "id": "notifications.clear_read",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:settings.open": {
+      "id": "settings.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:theme.cycle": {
+      "id": "theme.cycle",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:theme.set": {
+      "id": "theme.set",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:layout.cycle": {
+      "id": "layout.cycle",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:layout.set": {
+      "id": "layout.set",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:density.cycle": {
+      "id": "density.cycle",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:panel.toggle": {
+      "id": "panel.toggle",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:panel.resize": {
+      "id": "panel.resize",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:tags.open": {
+      "id": "tags.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:character.open": {
+      "id": "character.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:prefill.open": {
+      "id": "prefill.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:objects.open": {
+      "id": "objects.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:image.open": {
+      "id": "image.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:generate.confirm": {
+      "id": "generate.confirm",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:preset.save": {
+      "id": "preset.save",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:automation.open": {
+      "id": "automation.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:automation.start": {
+      "id": "automation.start",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "confirm+gpu_lock",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:programs.open": {
+      "id": "programs.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:system.open": {
+      "id": "system.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:archive.open": {
+      "id": "archive.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:seed.show": {
+      "id": "seed.show",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:gpu_lock.status": {
+      "id": "gpu_lock.status",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:help.open": {
+      "id": "help.open",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:ui.snapshot": {
+      "id": "ui.snapshot",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:ui.badges": {
+      "id": "ui.badges",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:settings.get": {
+      "id": "settings.get",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "read",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    },
+    "suite-ui-next:settings.set": {
+      "id": "settings.set",
+      "module": "suite-ui-next",
+      "category": "ui",
+      "safety": "confirm",
+      "surfaces": {
+        "ui": true,
+        "cli": true,
+        "mcp": true,
+        "api": true
+      },
+      "surfaces_source": "module",
+      "parity_ok": true,
+      "seed_default": 42
+    }
+  }
+}

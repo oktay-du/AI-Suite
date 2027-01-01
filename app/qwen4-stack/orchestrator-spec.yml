@@ -1,0 +1,44 @@
+front_chat: qwen35-2b-vision-heretic # iGPU permanent, output stays here
+router: botpsy-0.8b # iGPU permanent
+intent_classifier: deberta-modernbert-80-300m # CPU ms, to install
+memory: [obsidian-qwenarchiv, mnemopi]
+archive_search: [bm25, qwen3-embedding, qwen3-reranker] # hybrid
+specialists:
+  ocr: [qwen4-vision, ornith-9b, ui-tars-7b, qwen35-0.8b-vision-heretic]
+  coding: [qwen4-35b-a3b-iq2s, ornith-9b, lfm25-1.2b-heretic]
+  vision: [ornith-9b, qwen4-vision, qwen35-0.8b-vision-heretic]
+  computer: [ui-tars-7b, qwen4-vision]
+  speech: [qwen3-asr, fluid-speech-pro, moss-tts-nano]
+  image: [comfyui]
+  summary: [lfm25-1.2b-heretic, qwen35-4b-abl]
+  memory_extract: [qwen35-4b-abl, qwen35-2b-abl]
+control:
+  nli_factcheck: deberta-nli-hhem # to install
+  judge_verifier: prometheus-lynx # to install, separate from generator
+  pii_entity: gliner # to install, before archive/web
+  prompt_guard: prompt-guard # to install, web content
+  code_verifier: [tests, linter]
+  layout_document: [docling, colpali] # to install
+  audio_events: [speaker-diarization, language-id] # to install
+  image_control: [nsfw, quality, similarity] # after comfyui
+orchestration:
+  query_decomposition: botpsy
+  parallel_subagents: true
+  answer_verification: nli+judge
+  scheduled_agents: [archive-import, index, nightly-summary]
+  learning_traces: store escalations, tune thresholds, propose rules
+  connectors: [files, browser, comfyui, asr, tts]
+  voice_wake: [fluid-speech, moss-tts, small-chat]
+fallback: best, next-best, igpu-emergency
+lu_proxy: orchestrator # openai proxy, LU sees one model
+no: [second-engine, docker-stack, cloud-routing, new-memory-system]
+quality_speed:
+  prompt_optimizer: [botpsy-0.8b, qwen35-2b-vision-heretic, dspy-gepa-offline]
+  prompt_compression: llmlingua-2
+  confidence_router: [modernbert, deberta]
+  loop_detection: [qwen3-embedding-similarity, deberta-nli, judge]
+  structured_output: [json-schema, gbnf-grammar, toolcall-validation-retry]
+  acceleration: [mtp-dflash-draft, semantic-cache, confidence-gating, parallel-igpu-cuda, batch-subagents, prompt-prefix-cache]
+  toolcall_models: [botpsy-0.8b, granite-1b, xlam-apigen-test]
+  prompt_profiles_per_model: true
+  successful_prompts_to_archive_templates: true

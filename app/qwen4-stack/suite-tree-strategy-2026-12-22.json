@@ -1,0 +1,19 @@
+{
+  "manager": "AI Suite",
+  "hub": "Jarvis Always-on Popup",
+  "omp_studio_role": "Suite tools for coding and workspaces",
+  "tree": {
+    "AI Suite Manager": {
+      "Jarvis iGPU/CPU BotPsy+Qwen3.5-2B-Vision": ["Status/ETA/Cancel", "Routing", "Tool suggestion"],
+      "Orchestrator auto 8091": ["Code Qwen4 MTP", "German/Turkish Qwen4", "Security/Tool-Use Qwen4", "Vision Qwen4-Vision"],
+      "OMP Studio": ["Coding", "Workspaces", "Subagents"],
+      "Locally Uncensored": ["Chat", "Trainer", "One-click model selection"],
+      "llama.cpp Router 8080": ["17 models", "Presets", "Sleep-30"],
+      "ComfyUI": ["MOSS B2", "Krea2", "Batch-Encoding", "Seed 42"],
+      "ArtCraft": ["20 Apps CLI/MCP"],
+      "Blender 5.3": ["MPFB bodies", "GLB Morphs", "Addons"],
+      "Unsloth": ["LoRA Training"],
+      "Obsidian QwenArchiv required": ["Long-term memory", "Archive", "Model knowledge"]
+    }
+  }
+}

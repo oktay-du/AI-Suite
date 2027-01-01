@@ -1,0 +1,50 @@
+name: Quality
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+env:
+  PYTHON_JIT: "1"
+  PYTHONUTF8: "1"
+  GRADIO_ANALYTICS_ENABLED: "False"
+jobs:
+  suite:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.14.11'
+      - run: python -B scripts/runtime_check.py
+      - run: python -B scripts/check_public.py
+      - run: python -B -m unittest scripts.test_setup
+      - run: python -m pip install --require-hashes -r requirements.lock
+      - run: python -m pip check
+      - run: python -m pip install ruff==0.17.8
+      - run: ruff check --select E9,F,I,B,UP .
+      - run: ruff format --check .
+      - name: Isolated control and resource tests
+        run: python -B scripts/check_offline.py
+      - name: Matrix keyboard and layout checks
+        if: runner.os == 'Linux'
+        run: python -B scripts/check_matrix_offline.py
+      - name: Build Windows launcher for package tests
+        env:
+          GOOS: windows
+          GOARCH: amd64
+          CGO_ENABLED: "0"
+        run: go build -trimpath -ldflags="-s -w -buildid= -H windowsgui" -o AI-Suite.exe update/desktop_windows.go
+      - working-directory: update
+        run: python -B -m unittest test_update test_updater test_windows_menu test_matrix
+      - if: runner.os == 'Linux'
+        run: python -B run_tests.py --browser
+      - if: runner.os == 'Windows'
+        run: python -B run_tests.py
+      - name: Require complete acceptance
+        run: python -c "import json,sys; sys.exit(json.load(open('test-report.json',encoding='utf8'))['status']!='passed')"

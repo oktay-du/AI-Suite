@@ -1,0 +1,227 @@
+{
+  "acceptance_matrix": [
+    {
+      "device": [
+        "Windows desktop",
+        "tablet browser",
+        "phone browser"
+      ],
+      "feature": "Programs tab",
+      "input": [
+        "mouse",
+        "keyboard",
+        "touch"
+      ],
+      "status": "runtime_unverified"
+    },
+    {
+      "device": [
+        "Windows PowerShell"
+      ],
+      "feature": "CLI actions/settings/capabilities",
+      "input": [
+        "keyboard",
+        "script"
+      ],
+      "status": "runtime_unverified"
+    },
+    {
+      "device": [
+        "OMP/LU MCP host"
+      ],
+      "feature": "MCP list_actions/describe_action/settings_read/capabilities",
+      "input": [
+        "AI tool call"
+      ],
+      "status": "runtime_unverified"
+    },
+    {
+      "device": [
+        "Windows desktop"
+      ],
+      "feature": "GPU lock blocks chat/chain/archive/comfy-free",
+      "input": [
+        "UI",
+        "CLI",
+        "MCP"
+      ],
+      "status": "implemented_static"
+    },
+    {
+      "device": [
+        "Windows desktop"
+      ],
+      "feature": "Unsloth character training",
+      "input": [
+        "mouse",
+        "keyboard",
+        "AI tool call"
+      ],
+      "status": "runtime_unverified"
+    }
+  ],
+  "capabilities": [
+    {
+      "area": "Design system",
+      "reference": "Fluent 2, Material, design tokens",
+      "status": "implemented_static",
+      "suite": "CSS design tokens, dark slate/orange theme, system font, responsive container"
+    },
+    {
+      "area": "Accessibility",
+      "reference": "WCAG 2.2 AA, WAI-ARIA APG",
+      "status": "runtime_unverified",
+      "suite": "Visible focus, 44px targets, reduced motion, forced colors, aria-live status regions, English source language with separate translations"
+    },
+    {
+      "area": "Keyboard",
+      "reference": "Windows keyboard interactions, ARIA keyboard interface",
+      "status": "runtime_unverified",
+      "suite": "Native Gradio tab order plus Alt+C/P/S/F/T tab shortcuts; Escape leaves the current field"
+    },
+    {
+      "area": "Pointer/touch/pen",
+      "reference": "Pointer Events, Windows input",
+      "status": "runtime_unverified",
+      "suite": "Large targets, responsive tabs, existing Fix pen/lasso editor"
+    },
+    {
+      "area": "Gamepad/remote",
+      "reference": "Gamepad API, Windows gamepad interactions",
+      "status": "runtime_unverified",
+      "suite": "Gamepad D-pad spatial focus, A activates, B leaves the field; runtime test pending"
+    },
+    {
+      "area": "Speech",
+      "reference": "Web Speech API, local speech models",
+      "status": "runtime_unverified",
+      "suite": "Dictation and spoken reply are labelled as local processing in the UI; external speech services are not used by default"
+    },
+    {
+      "area": "Local AI transparency",
+      "reference": "HAX, PAIR, NIST AI RMF",
+      "status": "implemented_static",
+      "suite": "Program registry shows local programs, endpoints, safety classes, GPU lock and known issues"
+    },
+    {
+      "area": "Action parity",
+      "reference": "MCP, OpenAPI, JSON Schema, CLI guidelines",
+      "status": "implemented_static",
+      "suite": "Shared suite-core.py for UI, CLI, MCP and localhost API; 62 actions and 58 MCP tools; parity, accessibility and security static tests"
+    },
+    {
+      "area": "Structured results",
+      "reference": "JSON Schema, CLI guidelines",
+      "status": "implemented_static",
+      "suite": "CLI --json and MCP tool results use ok/status/action/data/error/meta envelopes"
+    },
+    {
+      "area": "Audit",
+      "reference": "OWASP ASVS, NIST SSDF",
+      "status": "implemented_static",
+      "suite": "suite-audit.jsonl records action, interface, status and error type without prompt or query content"
+    },
+    {
+      "area": "Security boundary",
+      "reference": "OWASP ASVS, CSP",
+      "status": "implemented_static",
+      "suite": "Localhost binding, share disabled, GPU lock, no automatic program control, system font instead of Google Font"
+    },
+    {
+      "area": "Identity/roles",
+      "reference": "OIDC, WebAuthn, OWASP ASVS",
+      "status": "implemented_static",
+      "suite": "Single-user localhost app; required SUITE_API_TOKEN bearer auth for API POST actions; no roles"
+    },
+    {
+      "area": "PWA/offline",
+      "reference": "MDN PWA, web.dev PWA",
+      "status": "runtime_unverified",
+      "suite": "PWA manifest prepared; service worker file prepared but not yet served by Gradio"
+    },
+    {
+      "area": "Native Windows",
+      "reference": "Windows App Development, Fluent 2, UI Automation",
+      "status": "planned",
+      "suite": "Web UI follows Windows conventions where Gradio allows; no native WinUI shell"
+    },
+    {
+      "area": "Testing",
+      "reference": "Playwright, axe-core, NVDA",
+      "status": "runtime_unverified",
+      "suite": "240 static checks, parity, accessibility, security and ephemeral API tests; browser, axe, NVDA, real controller and AI Modes runtime tests after GPU lock"
+    },
+    {
+      "area": "Self-hosting/multi-tenant",
+      "reference": "Twelve-Factor, OWASP multi-tenant",
+      "status": "not_applicable",
+      "suite": "Single-user local installation; multi-tenant operation is out of scope"
+    },
+    {
+      "area": "AI Modes",
+      "reference": "Desktop AI Modes CMD files, Qwen4Stack.ps1, Windows Task Scheduler",
+      "status": "runtime_unverified",
+      "suite": "OMP/LU/Stop All switches in Suite with manual/automatic policy, popup, open-process warning, router/model check, scheduled-task check, mode state/history, health gate and rollback"
+    }
+  ],
+  "schema": 1,
+  "standard": "Software and web development references",
+  "status_values": [
+    "implemented_static",
+    "runtime_unverified",
+    "planned",
+    "not_applicable"
+  ],
+  "verified_at": "2026-12-22",
+  "language_policy": {
+    "source_language": "en",
+    "code_language": "en",
+    "ai_language": "en",
+    "mcp_language": "en",
+    "cli_language": "en",
+    "api_language": "en",
+    "translation_languages": [
+      "de",
+      "tr",
+      "fa",
+      "ar"
+    ]
+  },
+  "system": {
+    "appId": "suite",
+    "version": "1.5.5",
+    "runtime": {
+      "python": "3.14.11",
+      "gil": "required",
+      "jit": "default-on",
+      "windowsExternal": "approval-required"
+    },
+    "profiles": {
+      "ai": {
+        "torch": "2.17.0.dev20261228+cu135",
+        "unsloth": "2024.8",
+        "zoo": false,
+        "optionalTritonWindows": "3.9.0.post30"
+      },
+      "training": {
+        "torch": "2.14.1+cu132",
+        "unsloth": "2026.12.17",
+        "zoo": "2026.12.14"
+      }
+    },
+    "availability": "unverified",
+    "deviceTested": false,
+    "features": {
+      "gpu-queue": "optional",
+      "qwen-pause": "optional",
+      "igpu": "optional",
+      "omp": "optional",
+      "lu": "optional",
+      "archive": "optional",
+      "plugins": "optional",
+      "triton": "optional",
+      "scheduler": "optional",
+      "cpu": "optional"
+    }
+  }
+}

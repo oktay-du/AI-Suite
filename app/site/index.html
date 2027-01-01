@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>AI Suite · Local AI workspace</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="currentColor"/><path d="M5 19h7l3-11 5 20 3-12 2 3h6" stroke="#041611" stroke-width="2.6" fill="none" stroke-linejoin="round"/></svg>AI Suite</a>
+<nav><a href="#top">Overview</a><a href="#tours">Walkthroughs</a><a href="#setup">Setup</a></nav>
+<span class="stamp">Private preview</span></div>
+</header>
+<main id="top">
+<section class="wrap hero">
+<div class="intro">
+<div class="eyebrow"><i></i> Local workspace &nbsp; / &nbsp; v1.5.0 RC</div>
+<h1>Local AI.<br><span>Your machine.</span></h1>
+<p>Chat with local models, search your notes and manage training jobs. Use the desktop or connect your own tools through CLI, MCP and HTTP.</p>
+<div class="actions"><button class="primary" data-film="archive"><svg viewBox="0 0 18 18" width="17" aria-hidden="true"><path d="M3 2v14L16 9Z" fill="currentColor"/></svg>Watch demo</button><a class="secondary" href="#setup">Review setup <span aria-hidden="true">↓</span></a></div>
+<div class="spec">Windows x64 <b>·</b> Linux x86-64 <b>·</b> 103 actions</div>
+</div>
+<div class="showcase">
+<div class="frame">
+<div class="toolbar"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><span>Workspace preview</span>
+<button id="zoom" aria-label="Enlarge workspace screenshot"><svg viewBox="0 0 20 20" width="16" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5M3 12v5h5m4 0h5v-5" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></button></div>
+<img id="screen" src="media/home.png" width="1440" height="960" alt="AI Suite overview in English">
+</div>
+<div class="selector"><span>Preview language</span><div class="switch" role="group" aria-label="Screenshot language">
+<button aria-pressed="true" data-lang="home" aria-label="English">EN</button><button aria-pressed="false" data-lang="de" aria-label="German">DE</button><button aria-pressed="false" data-lang="tr" aria-label="Turkish">TR</button><button aria-pressed="false" data-lang="ar" aria-label="Arabic">AR</button></div></div>
+</div>
+</section>
+<section id="tours" class="wrap band">
+<div class="eyebrow">01 &nbsp; / &nbsp; Walkthroughs</div>
+<h2>Inside the suite</h2>
+<div class="cards">
+<article><button class="cover" data-film="archive" aria-label="Play local chat and search"><img src="media/archive.png" width="1440" height="960" alt="Local search results from an example weather station note"><span>▶ &nbsp; 0:08</span></button>
+<h3>Chat and search</h3><p>Ask Granite a question, then find the project name hidden in a sample note with Qwen search and reranking.</p></article>
+<article><button class="cover" data-film="languages" aria-label="Play settings and languages"><img src="media/accessibility.png" width="1440" height="960" alt="Accessibility options inside Settings"><span>▶ &nbsp; 0:10</span></button>
+<h3>Settings and languages</h3><p>Explore accessibility controls and switch the interface between English, German, Turkish and right-to-left Arabic.</p></article>
+<article><button class="cover" data-film="training" aria-label="Play training setup"><img src="media/training.png" width="1440" height="960" alt="Local training form with confirmation unchecked"><span>▶ &nbsp; 0:08</span></button>
+<h3>Choose a training backend</h3><p>Switch between Unsloth and Locally Uncensored. This tour stops before confirmation. Real jobs require a separate training environment.</p></article>
+</div>
+</section>
+<section class="wrap band contract">
+<div class="eyebrow">02 &nbsp; / &nbsp; Automation</div>
+<h2>One action, three ways to call it</h2>
+<div class="paths">
+<article><h3>Terminal</h3><code>--cli report.daily</code><p>Read the daily audit counts from a script or a shell.</p></article>
+<article><h3>MCP</h3><code>tools/call · report.daily</code><p>Start the desktop CLI with <code>--mcp</code> to use the same action over standard input and output.</p></article>
+<article><h3>HTTP</h3><code>POST /actions/report.daily</code><p>Start a loopback server with <code>--http</code>. Send an empty JSON object and a private bearer token.</p></article>
+</div>
+<p class="note">103 actions are registered. Available tools depend on your installed software, models and hardware.</p>
+</section>
+<section id="setup" class="wrap band setup">
+<div><div class="eyebrow">03 &nbsp; / &nbsp; Desktop setup</div><h2>Start with Windows</h2><p>Extract the private package into a fresh folder. Use Python 3.14.11 x64. Setup checks the files and installs pinned dependencies in a local environment. Models and companion apps are separate.</p>
+<p>To carry over compatible settings, add <code>--from-install</code> and the path to your previous Suite folder to both setup commands. Keep that folder for rollback.</p>
+<p class="note">Private test build. Windows hardware checks and a Pillow security fix are pending. Use synthetic data in an isolated environment.</p></div>
+<div class="console"><div class="tools"><div class="switch" role="group" aria-label="Platform"><button data-os="win" aria-pressed="true">Windows</button><button data-os="linux" aria-pressed="false">Linux</button></div><button id="copy" aria-live="polite">Copy</button></div>
+<pre><code id="commands"></code></pre></div>
+</section>
+</main>
+<footer><div class="wrap bar"><span>AI Suite &nbsp; / &nbsp; PolyForm Noncommercial 1.0.0</span><a href="#top">Back to top ↑</a></div></footer>
+<dialog aria-labelledby="title"><div class="tools"><strong id="title"></strong><button id="close" aria-label="Close">Close ×</button></div><img id="viewer" alt=""></dialog>
+</body>
+</html>

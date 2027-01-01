@@ -1,0 +1,5968 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Local AI Suite API",
+    "version": "1.5.5",
+    "description": "Loopback API. Runtime actions honor the GPU lock, explicit confirmations and local operator policy."
+  },
+  "servers": [
+    {
+      "url": "/",
+      "description": "Current loopback server, standalone port 7863 by default"
+    }
+  ],
+  "paths": {
+    "/actions/health.static": {
+      "post": {
+        "operationId": "health_static",
+        "summary": "Static health",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed_static_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/gpu.lock.read": {
+      "post": {
+        "operationId": "gpu_lock_read",
+        "summary": "Read GPU lock",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/programs.tree": {
+      "post": {
+        "operationId": "programs_tree",
+        "summary": "Read program tree",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/llama.profiles.read": {
+      "post": {
+        "operationId": "llama_profiles_read",
+        "summary": "Read llama.cpp profile",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "profile": {
+                    "default": "omp",
+                    "enum": [
+                      "omp",
+                      "lu"
+                    ],
+                    "type": "string"
+                  }
+                },
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/actions.list": {
+      "post": {
+        "operationId": "actions_list",
+        "summary": "List actions",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/actions.describe": {
+      "post": {
+        "operationId": "actions_describe",
+        "summary": "Describe one action",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/settings.read": {
+      "post": {
+        "operationId": "settings_read",
+        "summary": "Read Suite settings",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/capabilities.read": {
+      "post": {
+        "operationId": "capabilities_read",
+        "summary": "Read capability and acceptance matrix",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/chat.ask": {
+      "post": {
+        "operationId": "chat_ask",
+        "summary": "Ask orchestrator",
+        "description": "Safety: gpu_heavy. Confirmation: explicit_user_action. GPU lock: blocked. Calls only the local orchestrator on 8091.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "prompt": {
+                    "minLength": 1,
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "prompt"
+                ],
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/archive.search": {
+      "post": {
+        "operationId": "archive_search",
+        "summary": "Hybrid archive search",
+        "description": "Safety: gpu_heavy. Confirmation: explicit_user_action. GPU lock: blocked. Local prerequisites apply.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "query": {
+                    "minLength": 1,
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/image.presets.list": {
+      "post": {
+        "operationId": "image_presets_list",
+        "summary": "List image chain presets",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/image.models.list": {
+      "post": {
+        "operationId": "image_models_list",
+        "summary": "List core image bases",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/image.chain.run": {
+      "post": {
+        "operationId": "image_chain_run",
+        "summary": "Run image chain preset",
+        "description": "Safety: gpu_heavy. Confirmation: explicit_confirmation. GPU lock: blocked. Local prerequisites apply.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "preset": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "preset",
+                  "confirm"
+                ],
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/comfy.free": {
+      "post": {
+        "operationId": "comfy_free",
+        "summary": "Free ComfyUI VRAM",
+        "description": "Safety: gpu_heavy. Confirmation: explicit_user_action. GPU lock: blocked. HTTP requires SUITE_LOCAL_CONTROL=1 and an idle queue. Acknowledges a release request only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/lora.classify": {
+      "post": {
+        "operationId": "lora_classify",
+        "summary": "Classify LoRAs",
+        "description": "Safety: static_read. Confirmation: explicit_user_action. GPU lock: blocked_during_quantization. Local prerequisites apply.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/report.daily": {
+      "post": {
+        "operationId": "report_daily",
+        "summary": "Daily report",
+        "description": "Safety: static_read. Confirmation: explicit_user_action. GPU lock: blocked_during_quantization. Local prerequisites apply.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {},
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.build": {
+      "post": {
+        "operationId": "tags_build",
+        "summary": "Build tag chain configuration",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "characters": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "tags": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/character.train": {
+      "post": {
+        "operationId": "character_train",
+        "summary": "Train character LoRA",
+        "description": "Safety: gpu_heavy. Confirmation: explicit_confirmation. GPU lock: blocked. Local prerequisites apply.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "backend": {
+                    "enum": [
+                      "unsloth",
+                      "locally_uncensored"
+                    ],
+                    "type": "string"
+                  },
+                  "images": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "name",
+                  "images",
+                  "confirm"
+                ],
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/unsloth.api.verify": {
+      "post": {
+        "operationId": "unsloth_api_verify",
+        "summary": "Verify Unsloth API",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: blocked. Local prerequisites apply.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "confirm"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/program.start": {
+      "post": {
+        "operationId": "program_start",
+        "summary": "Start a registered program",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: blocked_for_gpu_programs. Local prerequisites apply.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "program_id": {
+                    "type": "string",
+                    "enum": [
+                      "omp-studio",
+                      "locally-uncensored",
+                      "comfyui",
+                      "unsloth-studio"
+                    ]
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "program_id",
+                  "confirm"
+                ],
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/program.stop": {
+      "post": {
+        "operationId": "program_stop",
+        "summary": "Stop a registered program",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: blocked_for_gpu_programs. Local prerequisites apply.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "program_id": {
+                    "type": "string",
+                    "enum": [
+                      "omp-studio",
+                      "locally-uncensored",
+                      "comfyui",
+                      "unsloth-studio"
+                    ]
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "program_id",
+                  "confirm"
+                ],
+                "type": "object",
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/translations.read": {
+      "post": {
+        "operationId": "translations_read",
+        "summary": "Read translation registry",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/openapi.read": {
+      "post": {
+        "operationId": "openapi_read",
+        "summary": "Read planned OpenAPI contract",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/settings.update": {
+      "post": {
+        "operationId": "settings_update",
+        "summary": "Update Suite settings",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "changes",
+                  "confirm"
+                ],
+                "properties": {
+                  "changes": {
+                    "type": "object"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/characters.list": {
+      "post": {
+        "operationId": "characters_list",
+        "summary": "List trained character files",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "country": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/image.presets.export": {
+      "post": {
+        "operationId": "image_presets_export",
+        "summary": "Export chain presets",
+        "description": "Safety: static_read. Confirmation: explicit_user_action. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "default": "chain-presets.json"
+                  },
+                  "presets": {
+                    "type": "object"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/image.presets.import": {
+      "post": {
+        "operationId": "image_presets_import",
+        "summary": "Import chain presets",
+        "description": "Safety: static_read. Confirmation: explicit_user_action. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "default": "chain-presets.json"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.catalog": {
+      "post": {
+        "operationId": "tags_catalog",
+        "summary": "List tag catalog",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/self_config.plan": {
+      "post": {
+        "operationId": "self_config_plan",
+        "summary": "Plan self-configuration from a link",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "url"
+                ],
+                "properties": {
+                  "url": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/trainer.dataset.check": {
+      "post": {
+        "operationId": "trainer_dataset_check",
+        "summary": "Check character trainer dataset",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "folder"
+                ],
+                "properties": {
+                  "folder": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/programs.control.plan": {
+      "post": {
+        "operationId": "programs_control_plan",
+        "summary": "Plan program control",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: plan_allowed_execution_blocked.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "program",
+                  "action",
+                  "confirm"
+                ],
+                "properties": {
+                  "program": {
+                    "type": "string"
+                  },
+                  "action": {
+                    "type": "string",
+                    "enum": [
+                      "start",
+                      "stop",
+                      "restart",
+                      "status"
+                    ]
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/runtime.acceptance.plan": {
+      "post": {
+        "operationId": "runtime_acceptance_plan",
+        "summary": "Runtime acceptance plan",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/audit.read": {
+      "post": {
+        "operationId": "audit_read",
+        "summary": "Read content-free audit log",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer",
+                    "default": 50
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/maintenance.plan": {
+      "post": {
+        "operationId": "maintenance_plan",
+        "summary": "Maintenance plan",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/lustify.bench.plan": {
+      "post": {
+        "operationId": "lustify_bench_plan",
+        "summary": "Lustify bench plan",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/backup.plan": {
+      "post": {
+        "operationId": "backup_plan",
+        "summary": "Backup and restore plan",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/diagnostics.read": {
+      "post": {
+        "operationId": "diagnostics_read",
+        "summary": "Read diagnostics inventory",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/settings.export": {
+      "post": {
+        "operationId": "settings_export",
+        "summary": "Export Suite settings",
+        "description": "Safety: static_read. Confirmation: explicit_user_action. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "default": "suite-settings-export.json"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/settings.import": {
+      "post": {
+        "operationId": "settings_import",
+        "summary": "Import Suite settings",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "confirm"
+                ],
+                "properties": {
+                  "filename": {
+                    "type": "string",
+                    "default": "suite-settings-export.json"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/version.read": {
+      "post": {
+        "operationId": "version_read",
+        "summary": "Read Suite version",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/system.summary": {
+      "post": {
+        "operationId": "system_summary",
+        "summary": "Read system summary",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/changelog.read": {
+      "post": {
+        "operationId": "changelog_read",
+        "summary": "Read Suite changelog",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/open.items.read": {
+      "post": {
+        "operationId": "open_items_read",
+        "summary": "Read open items",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/acceptance.checklist": {
+      "post": {
+        "operationId": "acceptance_checklist",
+        "summary": "Read acceptance checklist",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.switch.plan": {
+      "post": {
+        "operationId": "mode_switch_plan",
+        "summary": "Plan AI mode switch",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "omp",
+                      "lu",
+                      "stop"
+                    ]
+                  },
+                  "trigger": {
+                    "type": "string",
+                    "enum": [
+                      "manual",
+                      "automatic"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.switch": {
+      "post": {
+        "operationId": "mode_switch",
+        "summary": "Switch AI mode",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation_and_process_warning. GPU lock: blocked.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "mode",
+                  "confirm"
+                ],
+                "properties": {
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "omp",
+                      "lu",
+                      "stop"
+                    ]
+                  },
+                  "trigger": {
+                    "type": "string",
+                    "enum": [
+                      "manual",
+                      "automatic"
+                    ]
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/router.check": {
+      "post": {
+        "operationId": "router_check",
+        "summary": "Check router models and scheduled tasks",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "omp",
+                      "lu"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/processes.check": {
+      "post": {
+        "operationId": "processes_check",
+        "summary": "Check open AI processes",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.auto.recommend": {
+      "post": {
+        "operationId": "mode_auto_recommend",
+        "summary": "Recommend automatic AI mode",
+        "description": "Safety: static_read. Confirmation: none_for_recommendation. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "task": {
+                    "type": "string"
+                  },
+                  "app": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/scheduled.tasks.check": {
+      "post": {
+        "operationId": "scheduled_tasks_check",
+        "summary": "Check scheduled AI tasks",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/notification.plan": {
+      "post": {
+        "operationId": "notification_plan",
+        "summary": "Plan Suite notification popup",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "event": {
+                    "type": "string"
+                  },
+                  "detail": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.state.read": {
+      "post": {
+        "operationId": "mode_state_read",
+        "summary": "Read AI mode state",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.history.read": {
+      "post": {
+        "operationId": "mode_history_read",
+        "summary": "Read AI mode switch history",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer",
+                    "default": 20
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.health.gate": {
+      "post": {
+        "operationId": "mode_health_gate",
+        "summary": "Read AI mode health gate",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "omp",
+                      "lu",
+                      "stop"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.rollback.plan": {
+      "post": {
+        "operationId": "mode_rollback_plan",
+        "summary": "Plan AI mode rollback",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "previous_mode": {
+                    "type": "string"
+                  },
+                  "failed_mode": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/mode.preflight": {
+      "post": {
+        "operationId": "mode_preflight",
+        "summary": "Preflight AI mode switch",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "omp",
+                      "lu",
+                      "stop"
+                    ]
+                  },
+                  "trigger": {
+                    "type": "string",
+                    "enum": [
+                      "manual",
+                      "automatic"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.package.plan": {
+      "post": {
+        "operationId": "tags_package_plan",
+        "summary": "Plan tag package and modules",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tags": {
+                    "type": "array"
+                  },
+                  "characters": {
+                    "type": "array"
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "selected_modules": {
+                    "type": "array"
+                  },
+                  "deselected_modules": {
+                    "type": "array"
+                  },
+                  "override_conflicts": {
+                    "type": "boolean"
+                  },
+                  "sliders": {
+                    "type": "object"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "country_mix": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.obsidian.discover": {
+      "post": {
+        "operationId": "tags_obsidian_discover",
+        "summary": "Discover new tags from Obsidian models",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.learning.plan": {
+      "post": {
+        "operationId": "tags_learning_plan",
+        "summary": "Plan idle tag-chain learning",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tags": {
+                    "type": "array"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.memory.read": {
+      "post": {
+        "operationId": "tags_memory_read",
+        "summary": "Read learned tag-chain presets",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.interactions": {
+      "post": {
+        "operationId": "tags_interactions",
+        "summary": "Read tag/module interaction graph",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tags": {
+                    "type": "array"
+                  },
+                  "modules": {
+                    "type": "array"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/tags.publisher.notes": {
+      "post": {
+        "operationId": "tags_publisher_notes",
+        "summary": "Read publisher interaction notes from Obsidian",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.page.read": {
+      "post": {
+        "operationId": "automation_page_read",
+        "summary": "Read Automation page data",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.categories.list": {
+      "post": {
+        "operationId": "automation_categories_list",
+        "summary": "List automation categories and bots",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.console.read": {
+      "post": {
+        "operationId": "automation_console_read",
+        "summary": "Read automation console",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer"
+                  },
+                  "category": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.changelog.read": {
+      "post": {
+        "operationId": "automation_changelog_read",
+        "summary": "Read automation changelog",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer"
+                  },
+                  "category": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.notifications.read": {
+      "post": {
+        "operationId": "automation_notifications_read",
+        "summary": "Read automation notifications",
+        "description": "Safety: static_read. Confirmation: explicit_user_action. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer"
+                  },
+                  "mark_read": {
+                    "type": "boolean"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.bots.read": {
+      "post": {
+        "operationId": "automation_bots_read",
+        "summary": "Read automation bot states",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.queue.read": {
+      "post": {
+        "operationId": "automation_queue_read",
+        "summary": "Read automation queue",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.eta.read": {
+      "post": {
+        "operationId": "automation_eta_read",
+        "summary": "Read automation ETA",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.badge.read": {
+      "post": {
+        "operationId": "automation_badge_read",
+        "summary": "Read automation notification badge",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.policy.read": {
+      "post": {
+        "operationId": "automation_policy_read",
+        "summary": "Read automation manual-only policy",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.load.read": {
+      "post": {
+        "operationId": "automation_load_read",
+        "summary": "Read automation load distribution",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.enqueue": {
+      "post": {
+        "operationId": "automation_enqueue",
+        "summary": "Queue an automation category",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: allowed_queue_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string"
+                  },
+                  "priority": {
+                    "type": "integer"
+                  },
+                  "note": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "category",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.category.start": {
+      "post": {
+        "operationId": "automation_category_start",
+        "summary": "Start an automation category bot",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: blocked_for_nvidia_bots.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string"
+                  },
+                  "note": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "category",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.queue.dispatch": {
+      "post": {
+        "operationId": "automation_queue_dispatch",
+        "summary": "Dispatch queued automation bots",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: blocked_for_nvidia_bots.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.category.stop": {
+      "post": {
+        "operationId": "automation_category_stop",
+        "summary": "Stop an automation category bot",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "category",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.bot.update": {
+      "post": {
+        "operationId": "automation_bot_update",
+        "summary": "Report automation bot progress",
+        "description": "Safety: program_control. Confirmation: explicit_user_action. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "progress_percent": {
+                    "type": "number"
+                  },
+                  "eta_remaining_minutes": {
+                    "type": "number"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "image": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "category"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/automation.start": {
+      "post": {
+        "operationId": "automation_start",
+        "summary": "Start an automation task by name",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: blocked_for_nvidia_bots.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "task_name": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "task_name",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.plan.read": {
+      "post": {
+        "operationId": "pipeline_plan_read",
+        "summary": "Read unified image pipeline plan",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.bench.plan": {
+      "post": {
+        "operationId": "pipeline_bench_plan",
+        "summary": "Plan seed-42 pipeline ablation bench",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "prompt_spec": {
+                    "type": "object"
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "config": {
+                    "type": "object"
+                  },
+                  "include_combinations": {
+                    "type": "boolean"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.combinations.list": {
+      "post": {
+        "operationId": "pipeline_combinations_list",
+        "summary": "List pipeline ablation combinations",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "config": {
+                    "type": "object"
+                  },
+                  "include_combinations": {
+                    "type": "boolean"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.prompt.build": {
+      "post": {
+        "operationId": "pipeline_prompt_build",
+        "summary": "Build ordered pipeline prompt",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "prompt_spec": {
+                    "type": "object"
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.stage.plan": {
+      "post": {
+        "operationId": "pipeline_stage_plan",
+        "summary": "Plan pipeline stages for enabled toggles",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "enabled": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "config": {
+                    "type": "object"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.experiment.plan": {
+      "post": {
+        "operationId": "pipeline_experiment_plan",
+        "summary": "Plan pipeline preset experiment",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "preset_name": {
+                    "type": "string"
+                  },
+                  "variable": {
+                    "type": "string"
+                  },
+                  "candidate": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.feedback.analyze": {
+      "post": {
+        "operationId": "pipeline_feedback_analyze",
+        "summary": "Analyze pipeline feedback log",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.score": {
+      "post": {
+        "operationId": "pipeline_score",
+        "summary": "Score a pipeline combination",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "scores": {
+                    "type": "object"
+                  },
+                  "user_verdict": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "scores"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.rank": {
+      "post": {
+        "operationId": "pipeline_rank",
+        "summary": "Rank scored pipeline combinations",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "combinations": {
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "combinations"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.bench.read": {
+      "post": {
+        "operationId": "pipeline_bench_read",
+        "summary": "Read a written pipeline bench",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "bench": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "bench"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.install": {
+      "post": {
+        "operationId": "pipeline_install",
+        "summary": "Install pipeline node packs",
+        "description": "Safety: program_control. Confirmation: explicit_confirmation. GPU lock: blocked.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.run.create": {
+      "post": {
+        "operationId": "pipeline_run_create",
+        "summary": "Create pipeline run manifest",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "run_id": {
+                    "type": "string"
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "config": {
+                    "type": "object"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "run_id",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.stage.record": {
+      "post": {
+        "operationId": "pipeline_stage_record",
+        "summary": "Record a pipeline stage image",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "run": {
+                    "type": "string"
+                  },
+                  "stage_name": {
+                    "type": "string"
+                  },
+                  "image": {
+                    "type": "string"
+                  },
+                  "seconds": {
+                    "type": "number"
+                  },
+                  "notes": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "run",
+                  "stage_name",
+                  "image",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.feedback.bundle": {
+      "post": {
+        "operationId": "pipeline_feedback_bundle",
+        "summary": "Save pipeline feedback learning bundle",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "run": {
+                    "type": "string"
+                  },
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "good",
+                      "bad"
+                    ]
+                  },
+                  "good_text": {
+                    "type": "string"
+                  },
+                  "bad_text": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "run",
+                  "rating",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.preset.promote": {
+      "post": {
+        "operationId": "pipeline_preset_promote",
+        "summary": "Promote pipeline preset with evidence",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "config": {
+                    "type": "object"
+                  },
+                  "evidence": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "name",
+                  "evidence",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.preset.rollback": {
+      "post": {
+        "operationId": "pipeline_preset_rollback",
+        "summary": "Roll back pipeline preset",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "name",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.bench.write": {
+      "post": {
+        "operationId": "pipeline_bench_write",
+        "summary": "Write pipeline bench plan to disk",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "prompt_spec": {
+                    "type": "object"
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "config": {
+                    "type": "object"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.bench.mark": {
+      "post": {
+        "operationId": "pipeline_bench_mark",
+        "summary": "Mark pipeline bench combination result",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "bench": {
+                    "type": "string"
+                  },
+                  "combination_id": {
+                    "type": "string"
+                  },
+                  "stage_seconds": {
+                    "type": "object"
+                  },
+                  "scores": {
+                    "type": "object"
+                  },
+                  "user_verdict": {
+                    "type": "string"
+                  },
+                  "failed": {
+                    "type": "boolean"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  },
+                  "learning_bundle": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "bench",
+                  "combination_id",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/pipeline.bench.bundle": {
+      "post": {
+        "operationId": "pipeline_bench_bundle",
+        "summary": "Create bench learning bundle",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "bench": {
+                    "type": "string"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  }
+                },
+                "required": [
+                  "bench",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/image.feedback.record": {
+      "post": {
+        "operationId": "image_feedback_record",
+        "summary": "Record good/bad image feedback",
+        "description": "Safety: static_read. Confirmation: explicit_confirmation. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "rating": {
+                    "type": "string",
+                    "enum": [
+                      "good",
+                      "bad"
+                    ]
+                  },
+                  "good_text": {
+                    "type": "string"
+                  },
+                  "bad_text": {
+                    "type": "string"
+                  },
+                  "image": {
+                    "type": "string"
+                  },
+                  "stage_images": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "config": {
+                    "type": "object"
+                  },
+                  "confirm": {
+                    "type": "boolean",
+                    "const": true
+                  },
+                  "prompt_story": {
+                    "type": "object"
+                  },
+                  "stage_prompts": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "rating",
+                  "confirm"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/image.feedback.read": {
+      "post": {
+        "operationId": "image_feedback_read",
+        "summary": "Read image feedback records",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/prompt.learning.plan": {
+      "post": {
+        "operationId": "prompt_learning_plan",
+        "summary": "Plan prompt learning from feedback",
+        "description": "Safety: static_read. Confirmation: none_for_plan. GPU lock: allowed.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "limit": {
+                    "type": "integer"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/prompt.story.plan": {
+      "post": {
+        "operationId": "prompt_story_plan",
+        "summary": "Build ordered prompt story",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "country_mix": {
+                    "type": "string"
+                  },
+                  "characters": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    },
+    "/actions/prompt.stage.plan": {
+      "post": {
+        "operationId": "prompt_stage_plan",
+        "summary": "Build per-stage prompt plan",
+        "description": "Safety: static_read. Confirmation: none. GPU lock: allowed_config_only.",
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "tags": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "prompt": {
+                    "type": "string"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "country_mix": {
+                    "type": "string"
+                  },
+                  "characters": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured result envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Blocked by GPU lock or confirmation policy",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResultEnvelope"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API credentials"
+          }
+        },
+        "security": [
+          {
+            "localBearer": []
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ResultEnvelope": {
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "data": {},
+          "error": {
+            "properties": {
+              "message": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              }
+            },
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "meta": {
+            "properties": {
+              "gpu_lock_active": {
+                "type": "boolean"
+              },
+              "interface": {
+                "type": "string"
+              },
+              "timestamp": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "blocked",
+              "error"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "ok",
+          "status",
+          "action",
+          "data",
+          "error",
+          "meta"
+        ],
+        "type": "object"
+      }
+    },
+    "securitySchemes": {
+      "localBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "x-language-policy": {
+    "source_language": "en",
+    "code_language": "en",
+    "ai_language": "en",
+    "mcp_language": "en",
+    "cli_language": "en",
+    "api_language": "en",
+    "translation_languages": [
+      "de",
+      "tr",
+      "fa",
+      "ar"
+    ]
+  },
+  "x-safety": "Localhost only. GPU-heavy and program-control actions require explicit confirmation and respect the GPU lock."
+}

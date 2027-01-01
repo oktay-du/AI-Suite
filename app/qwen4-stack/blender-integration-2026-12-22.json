@@ -1,0 +1,37 @@
+{
+  "program": "Blender",
+  "install_root": "C:\\Program Files\\Blender Foundation",
+  "installed_versions": ["4.5", "5.1", "5.2", "5.3"],
+  "active_version": "5.3",
+  "active_exe": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "policy": "always newest installed version for work; older versions kept, never deleted",
+  "migration_rule": {
+    "trigger": "new Blender version folder appears under C:\\Program Files\\Blender Foundation",
+    "active_version": "always the newest installed version; update active_version/active_exe in this file, Suite and Orchestrator",
+    "migrate_from": "previous active version",
+    "migrate_what": ["user preferences (userpref.blend)", "startup file (startup.blend)", "keymaps", "installed addons and extensions", "presets", "scripts"],
+    "config_source": "%APPDATA%\\Blender Foundation\\Blender\\<previous>\\config and scripts",
+    "config_target": "%APPDATA%\\Blender Foundation\\Blender\\<newest>\\config and scripts",
+    "compatibility_check": "before switching work to the new version, verify each addon/extension loads in the new version (headless bpy enable test, CPU only); incompatible addons stay in the old version, are listed in Obsidian, and are updated/replaced only after source+license+compatibility check",
+    "old_versions": "kept installed, never deleted; rollback = point active_exe back to previous version",
+    "script": "C:\\AI\\qwen4-stack\\blender-migrate.py (dry-run default, --apply to copy)",
+    "record": "log migration (from/to version, migrated items, incompatible addons) in Obsidian Knowledge/Apps/Blender-Integration-2026-12-22.md"
+  },
+  "ai_addon_policy": "AI may add addons itself, download from internet, and manually import/install into Blender; verify source, license, version compatibility; record in Obsidian",
+  "automation": {
+    "cli": "blender.exe -b --python script.py",
+    "python": "bpy headless scripts",
+    "mcp": "suite action blender.run_script / blender.install_addon / blender.export_glb",
+    "gpu_lock": "rendering blocked while gpu-lock active; modeling/export CPU allowed"
+  },
+  "character_builder": {
+    "system": "MPFB / MakeHuman",
+    "purpose": "adult body morph builder for AI Suite character creator",
+    "export_glb": "C:\\AI\\qwen4-stack\\character-3d\\base_body.glb",
+    "morph_map": "C:\\AI\\qwen4-stack\\character-3d\\morph-map.json",
+    "shape_keys": "named morph targets matching suite sliders 0-30 / 15 steps"
+  },
+  "suite_actions": ["blender.list_versions", "blender.open", "blender.run_script", "blender.install_addon", "blender.export_glb", "blender.build_character", "blender.migrate_version"],
+  "orchestrator_tasks": ["3d-modeling", "character-morph", "glb-export", "texture-material-handoff-artcraft", "blender-version-migration"],
+  "presets": ["blender-character-mpfb", "blender-glb-export", "blender-addon-install", "blender-headless-script", "blender-migrate-newest"]
+}

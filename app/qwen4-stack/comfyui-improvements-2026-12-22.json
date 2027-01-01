@@ -1,0 +1,25 @@
+{
+  "comfyui_flags": ["--cache-classic", "--disable-pinned-memory", "--reserve-vram", "1.5"],
+  "batch_prompt_encoding": {"enabled": true, "method": "encode all prompts first, then images with identical inert encoder nodes"},
+  "moss_b2": {
+    "node_class": "MOSSQwen35_2B_CLIPLoader",
+    "node_title": "Load MOSS Qwen3.5-2B Text Encoder (B2 Bridge)",
+    "clip_name": "Qwen3.5-2B-Uncensored-MOSS-TE-int-quality.safetensors",
+    "bridge_name": "embedded (встроен в файл)",
+    "device": "default",
+    "device_cpu_fallback": "cpu",
+    "vae": "flux2-vae.safetensors",
+    "latent": "EmptyFlux2LatentImage",
+    "steps": 8, "cfg": 1.0, "sampler": "euler", "scheduler": "beta", "seed": 42,
+    "resolution": [1024, 1536],
+    "note": "bridge_name corrected from embedded (built-in); actual node value is Russian embedded string. Restart ComfyUI after quantization to register node."
+  },
+  "bases": {
+    "moss": {"encoder": "moss_b2", "vae": "flux2-vae.safetensors", "low_ram": true},
+    "krea2": {"encoder": "qwen3vl_4b", "type": "krea2", "vae": "qwen_image_vae.safetensors", "steps": 8, "cfg": 1.0},
+    "sdxl": {"vae": "ae.safetensors", "steps": 8, "cfg": 1.2},
+    "qwen_image": {"encoder": "qwen3vl_8b_int8_convrot.safetensors", "type": "qwen_image", "vae": "qwen_image_2.1_vae_bf16.safetensors", "steps": 8, "cfg": 1.0, "note": "2.1 needs own encoder+vae, do not mix with qwen_image_vae"},
+    "flux3": {"vae": "flux2-vae.safetensors", "cfg": 1.0}
+  },
+  "low_ram": {"disable_pinned_memory": true, "reserve_vram_gb": 1.5, "encoder_cpu_fallback": true, "unload_after_idle_s": 30}
+}

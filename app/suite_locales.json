@@ -1,0 +1,1787 @@
+{
+  "Overview": {
+    "de": "Übersicht",
+    "tr": "Genel bakış",
+    "ar": "نظرة عامة"
+  },
+  "Choose a workspace or check your local services.": {
+    "de": "Wähle einen Arbeitsbereich oder prüfe den Status deiner lokalen Dienste.",
+    "tr": "Bir çalışma alanı seç veya yerel hizmetlerini denetle.",
+    "ar": "اختر مساحة عمل أو تحقّق من حالة خدماتك المحلية."
+  },
+  "Chat with local models and delegate tasks to Astra.": {
+    "de": "Mit lokalen Modellen chatten und Aufgaben an Astra übergeben.",
+    "tr": "Yerel modellerle sohbet et ve görevleri Astra’ya aktar.",
+    "ar": "تحدّث مع النماذج المحلية وأسند المهام إلى Astra."
+  },
+  "Image studio": {
+    "de": "Bildstudio",
+    "tr": "Görsel stüdyosu",
+    "ar": "استوديو الصور"
+  },
+  "Plan, generate and edit images.": {
+    "de": "Bilder planen, erzeugen und gezielt nachbearbeiten.",
+    "tr": "Görselleri planla, oluştur ve düzenle.",
+    "ar": "خطط للصور وأنشئها وعدّلها."
+  },
+  "Video & audio": {
+    "de": "Video & Audio",
+    "tr": "Video ve ses",
+    "ar": "الفيديو والصوت"
+  },
+  "Prepare clips, create audio and transcribe recordings.": {
+    "de": "Clips vorbereiten, Ton erzeugen und Aufnahmen transkribieren.",
+    "tr": "Klip hazırla, ses üret ve kayıtları metne dönüştür.",
+    "ar": "جهّز المقاطع وأنشئ الصوت وحوّل التسجيلات إلى نص."
+  },
+  "Analysis": {
+    "de": "Analyse",
+    "tr": "Analiz",
+    "ar": "التحليل"
+  },
+  "Examine images, documents and other inputs.": {
+    "de": "Bilder, Dokumente und andere Eingaben untersuchen.",
+    "tr": "Görselleri, belgeleri ve diğer girdileri incele.",
+    "ar": "افحص الصور والمستندات والمدخلات الأخرى."
+  },
+  "Programs": {
+    "de": "Programme",
+    "tr": "Programlar",
+    "ar": "البرامج"
+  },
+  "Check and control connected applications.": {
+    "de": "Verbundene Anwendungen prüfen und steuern.",
+    "tr": "Bağlı uygulamaları denetle ve yönet.",
+    "ar": "تحقّق من التطبيقات المتصلة وتحكّم فيها."
+  },
+  "Models & routing": {
+    "de": "Modelle & Routing",
+    "tr": "Modeller ve yönlendirme",
+    "ar": "النماذج والتوجيه"
+  },
+  "Choose a mode, unload models and check resources.": {
+    "de": "Modus wählen, Modelle entladen und Ressourcen prüfen.",
+    "tr": "Mod seç, modelleri bellekten kaldır ve kaynakları denetle.",
+    "ar": "اختر وضعًا وأفرغ النماذج من الذاكرة وتحقّق من الموارد."
+  },
+  "Jobs": {
+    "de": "Aufträge",
+    "tr": "Görevler",
+    "ar": "المهام"
+  },
+  "Plan workflows and manage recurring jobs.": {
+    "de": "Abläufe planen und wiederkehrende Aufgaben verwalten.",
+    "tr": "İş akışlarını planla ve yinelenen görevleri yönet.",
+    "ar": "خطط لسير العمل وأدر المهام المتكررة."
+  },
+  "History": {
+    "de": "Verlauf",
+    "tr": "Geçmiş",
+    "ar": "السجل"
+  },
+  "Search the local archive and open entries.": {
+    "de": "Das lokale Archiv durchsuchen und Einträge öffnen.",
+    "tr": "Yerel arşivde ara ve kayıtları aç.",
+    "ar": "ابحث في الأرشيف المحلي وافتح السجلات."
+  },
+  "Diagnostics": {
+    "de": "Diagnose",
+    "tr": "Tanılama",
+    "ar": "التشخيص"
+  },
+  "Check system health and request support.": {
+    "de": "Systemzustand prüfen und Unterstützung anfordern.",
+    "tr": "Sistem durumunu kontrol et ve destek iste.",
+    "ar": "تحقّق من حالة النظام واطلب الدعم."
+  },
+  "Help": {
+    "de": "Hilfe",
+    "tr": "Yardım",
+    "ar": "المساعدة"
+  },
+  "Find features and keyboard shortcuts.": {
+    "de": "Funktionen finden und Tastenkürzel nachschlagen.",
+    "tr": "Özellikleri ve klavye kısayollarını bul.",
+    "ar": "ابحث عن الميزات واختصارات لوحة المفاتيح."
+  },
+  "Settings": {
+    "de": "Einstellungen",
+    "tr": "Ayarlar",
+    "ar": "الإعدادات"
+  },
+  "Manage appearance, local preferences and updates.": {
+    "de": "Darstellung, lokale Einstellungen und Updates verwalten.",
+    "tr": "Görünümü, yerel tercihleri ve güncellemeleri yönet.",
+    "ar": "أدر المظهر والتفضيلات المحلية والتحديثات."
+  },
+  "Chat with the local CPU model.": {
+    "de": "Mit dem lokalen CPU-Modell chatten.",
+    "tr": "Yerel CPU modeliyle sohbet et.",
+    "ar": "تحدّث مع نموذج المعالج المحلي."
+  },
+  "General": {
+    "de": "Allgemein",
+    "tr": "Genel",
+    "ar": "عام"
+  },
+  "Appearance": {
+    "de": "Darstellung",
+    "tr": "Görünüm",
+    "ar": "المظهر"
+  },
+  "Accessibility": {
+    "de": "Barrierefreiheit",
+    "tr": "Erişilebilirlik",
+    "ar": "إمكانية الوصول"
+  },
+  "AI & models": {
+    "de": "KI & Modelle",
+    "tr": "Yapay zekâ ve modeller",
+    "ar": "الذكاء الاصطناعي والنماذج"
+  },
+  "Interfaces": {
+    "de": "Schnittstellen",
+    "tr": "Arayüzler",
+    "ar": "الواجهات"
+  },
+  "Privacy": {
+    "de": "Datenschutz",
+    "tr": "Gizlilik",
+    "ar": "الخصوصية"
+  },
+  "Update": {
+    "de": "Update",
+    "tr": "Güncelleme",
+    "ar": "التحديث"
+  },
+  "About": {
+    "de": "Info",
+    "tr": "Hakkında",
+    "ar": "حول"
+  },
+  "Language & image catalog": {
+    "de": "Sprache & Bildkatalog",
+    "tr": "Dil ve görsel kataloğu",
+    "ar": "اللغة وكتالوج الصور"
+  },
+  "Close menu": {
+    "de": "Menü schließen",
+    "tr": "Menüyü kapat",
+    "ar": "إغلاق القائمة"
+  },
+  "Tools": {
+    "de": "Fachbereiche",
+    "tr": "Araçlar",
+    "ar": "الأدوات"
+  },
+  "Organization": {
+    "de": "Organisation",
+    "tr": "Düzen",
+    "ar": "التنظيم"
+  },
+  "System": {
+    "de": "System",
+    "tr": "Sistem",
+    "ar": "النظام"
+  },
+  "Local session": {
+    "de": "Lokale Sitzung",
+    "tr": "Yerel oturum",
+    "ar": "جلسة محلية"
+  },
+  "Menu": {
+    "de": "Menü",
+    "tr": "Menü",
+    "ar": "القائمة"
+  },
+  "Back": {
+    "de": "Zurück",
+    "tr": "Geri",
+    "ar": "رجوع"
+  },
+  "Exit": {
+    "de": "Beenden",
+    "tr": "Çıkış",
+    "ar": "خروج"
+  },
+  "Close the interface?": {
+    "de": "Oberfläche schließen?",
+    "tr": "Arayüz kapatılsın mı?",
+    "ar": "هل تريد إغلاق الواجهة؟"
+  },
+  "Save your work and finish running jobs first. Model servers will keep running.": {
+    "de": "Speichere offene Eingaben und schließe laufende Aufgaben zuerst ab. Modellserver bleiben unverändert.",
+    "tr": "Önce çalışmanı kaydet ve devam eden görevleri bitir. Model sunucuları çalışmaya devam eder.",
+    "ar": "احفظ عملك وأنهِ المهام الجارية أولًا. ستستمر خوادم النماذج في العمل."
+  },
+  "Cancel": {
+    "de": "Abbrechen",
+    "tr": "İptal",
+    "ar": "إلغاء"
+  },
+  "Start page": {
+    "de": "Startseite",
+    "tr": "Başlangıç sayfası",
+    "ar": "صفحة البداية"
+  },
+  "Applies the next time you open this profile.": {
+    "de": "Die Auswahl gilt ab dem nächsten Öffnen dieses Profils.",
+    "tr": "Bu profili bir sonraki açışında geçerli olur.",
+    "ar": "يسري التغيير عند فتح هذا الملف الشخصي في المرة القادمة."
+  },
+  "Matrix effect": {
+    "de": "Matrix-Effekt",
+    "tr": "Matrix efekti",
+    "ar": "تأثير ماتريكس"
+  },
+  "Green characters move vertically across the background.": {
+    "de": "Grüne Zeichen bewegen sich senkrecht über den Hintergrund.",
+    "tr": "Yeşil karakterler arka planda dikey hareket eder.",
+    "ar": "تتحرك الأحرف الخضراء عموديًا في الخلفية."
+  },
+  "Appearance is saved in this browser on this device.": {
+    "de": "Die Darstellung wird in diesem Browser auf diesem Gerät gespeichert.",
+    "tr": "Görünüm bu cihazdaki tarayıcıda saklanır.",
+    "ar": "يُحفظ المظهر في هذا المتصفح على هذا الجهاز."
+  },
+  "Reduce motion": {
+    "de": "Bewegung reduzieren",
+    "tr": "Hareketi azalt",
+    "ar": "تقليل الحركة"
+  },
+  "Pause the falling characters.": {
+    "de": "Der Zeichenregen bleibt stehen.",
+    "tr": "Karakter yağmurunu durdur.",
+    "ar": "أوقف حركة الأحرف المتساقطة."
+  },
+  "High contrast": {
+    "de": "Hoher Kontrast",
+    "tr": "Yüksek karşıtlık",
+    "ar": "تباين عالٍ"
+  },
+  "Opaque panels without falling characters.": {
+    "de": "Deckende Flächen ohne Zeichenregen.",
+    "tr": "Karakter yağmuru olmayan opak paneller.",
+    "ar": "لوحات معتمة بلا أحرف متساقطة."
+  },
+  "Text size": {
+    "de": "Textgröße",
+    "tr": "Metin boyutu",
+    "ar": "حجم النص"
+  },
+  "System settings for contrast and reduced motion take precedence.": {
+    "de": "Systemvorgaben für Kontrast und reduzierte Bewegung haben Vorrang.",
+    "tr": "Karşıtlık ve hareket azaltma için sistem ayarları önceliklidir.",
+    "ar": "تسري إعدادات النظام للتباين وتقليل الحركة أولًا."
+  },
+  "The CPU profile uses the local chat model.": {
+    "de": "Das CPU-Profil verwendet das lokale Chatmodell.",
+    "tr": "CPU profili yerel sohbet modelini kullanır.",
+    "ar": "يستخدم ملف المعالج نموذج المحادثة المحلي."
+  },
+  "System status": {
+    "de": "Systemstatus",
+    "tr": "Sistem durumu",
+    "ar": "حالة النظام"
+  },
+  "Manage the mode, active models and resources here.": {
+    "de": "Modus, aktive Modelle und Ressourcen direkt verwalten.",
+    "tr": "Modu, etkin modelleri ve kaynakları buradan yönet.",
+    "ar": "أدر الوضع والنماذج النشطة والموارد هنا."
+  },
+  "The interface runs locally. API and MCP have separate access rules. Programs only start on request.": {
+    "de": "Die Oberfläche läuft lokal. API und MCP haben eigene Zugriffsregeln. Programme starten nur auf ausdrücklichen Befehl.",
+    "tr": "Arayüz yerel çalışır. API ve MCP için ayrı erişim kuralları vardır. Programlar yalnızca istek üzerine başlar.",
+    "ar": "تعمل الواجهة محليًا. لكل من API وMCP قواعد وصول خاصة. تُشغّل البرامج عند الطلب فقط."
+  },
+  "Appearance and start page are stored in this browser. Resetting the Matrix effect, motion, contrast and text size preserves your start page and Suite settings.": {
+    "de": "Darstellung und Startseite liegen im lokalen Browserspeicher. Du kannst Matrix-Effekt, Bewegung, Kontrast und Textgröße zurücksetzen. Startseite und Suite-Einstellungen bleiben erhalten.",
+    "tr": "Görünüm ve başlangıç sayfası bu tarayıcıda saklanır. Matrix efektini, hareketi, karşıtlığı ve metin boyutunu sıfırlamak başlangıç sayfanı ve Suite ayarlarını korur.",
+    "ar": "يحفظ المتصفح المظهر وصفحة البداية. تبقى صفحة البداية وإعدادات التطبيق عند إعادة ضبط تأثير ماتريكس والحركة والتباين وحجم النص."
+  },
+  "Reset view": {
+    "de": "Ansicht zurücksetzen",
+    "tr": "Görünümü sıfırla",
+    "ar": "إعادة ضبط العرض"
+  },
+  "Reset these four display options?": {
+    "de": "Diese vier Anzeigeoptionen zurücksetzen?",
+    "tr": "Bu dört görünüm ayarı sıfırlansın mı?",
+    "ar": "هل تريد إعادة ضبط خيارات العرض الأربعة؟"
+  },
+  "Reset": {
+    "de": "Zurücksetzen",
+    "tr": "Sıfırla",
+    "ar": "إعادة الضبط"
+  },
+  "CPU profile": {
+    "de": "CPU-Profil",
+    "tr": "CPU profili",
+    "ar": "ملف المعالج"
+  },
+  "Local WebUI": {
+    "de": "Lokale WebUI",
+    "tr": "Yerel web arayüzü",
+    "ar": "واجهة ويب محلية"
+  },
+  "Private edition. The updater has its own version number.": {
+    "de": "Private Ausgabe für den App-Verbund. Die Versionsnummer des Updaters wird separat geführt.",
+    "tr": "Özel sürüm. Güncelleyicinin ayrı bir sürüm numarası vardır.",
+    "ar": "نسخة خاصة. لأداة التحديث رقم إصدار مستقل."
+  },
+  "Settings sections": {
+    "de": "Einstellungsbereiche",
+    "tr": "Ayar bölümleri",
+    "ar": "أقسام الإعدادات"
+  },
+  "Workspace": {
+    "de": "Arbeitsbereich",
+    "tr": "Çalışma alanı",
+    "ar": "مساحة العمل"
+  },
+  "Workspaces": {
+    "de": "Arbeitsbereiche",
+    "tr": "Çalışma alanları",
+    "ar": "مساحات العمل"
+  },
+  "Local CPU profile for chat, archives and system status.": {
+    "de": "Lokales CPU-Profil für Dialog, Archiv und Systemstatus.",
+    "tr": "Sohbet, arşiv ve sistem durumu için yerel CPU profili.",
+    "ar": "ملف معالج محلي للمحادثة والأرشيف وحالة النظام."
+  },
+  "Profile": {
+    "de": "Profil",
+    "tr": "Profil",
+    "ar": "الملف الشخصي"
+  },
+  "Runtime": {
+    "de": "Betrieb",
+    "tr": "Çalışma modu",
+    "ar": "التشغيل"
+  },
+  "Local": {
+    "de": "Lokal",
+    "tr": "Yerel",
+    "ar": "محلي"
+  },
+  "Version": {
+    "de": "Version",
+    "tr": "Sürüm",
+    "ar": "الإصدار"
+  },
+  "Assistant": {
+    "de": "Assistent",
+    "tr": "Asistan",
+    "ar": "المساعد"
+  },
+  "Model runtime": {
+    "de": "Modellbetrieb",
+    "tr": "Model çalışma ortamı",
+    "ar": "تشغيل النماذج"
+  },
+  "Connection": {
+    "de": "Verbindung",
+    "tr": "Bağlantı",
+    "ar": "الاتصال"
+  },
+  "Feature directory": {
+    "de": "Funktionsverzeichnis",
+    "tr": "Özellik dizini",
+    "ar": "دليل الميزات"
+  },
+  "Find a feature": {
+    "de": "Funktion suchen",
+    "tr": "Özellik ara",
+    "ar": "البحث عن ميزة"
+  },
+  "e.g. models": {
+    "de": "z. B. Modelle",
+    "tr": "ör. modeller",
+    "ar": "مثل النماذج"
+  },
+  "Keyboard": {
+    "de": "Tastatur",
+    "tr": "Klavye",
+    "ar": "لوحة المفاتيح"
+  },
+  "Escape closes the menu or dialog.": {
+    "de": "Escape schließt das Menü oder den offenen Dialog.",
+    "tr": "Escape menüyü veya iletişim kutusunu kapatır.",
+    "ar": "يغلق Escape القائمة أو مربع الحوار."
+  },
+  "Close tab": {
+    "de": "Tab schließen",
+    "tr": "Sekmeyi kapat",
+    "ar": "إغلاق علامة التبويب"
+  },
+  "Shutdown requested. Close this tab.": {
+    "de": "Das Ende der Oberfläche wurde angefordert. Schließe diesen Tab.",
+    "tr": "Kapatma istendi. Bu sekmeyi kapat.",
+    "ar": "طُلب إغلاق الواجهة. أغلق علامة التبويب هذه."
+  },
+  "Close this browser tab. The separate local server will keep running.": {
+    "de": "Schließe diesen Tab im Browser. Der separat gestartete lokale Server läuft weiter.",
+    "tr": "Bu tarayıcı sekmesini kapat. Ayrı başlatılan yerel sunucu çalışmaya devam eder.",
+    "ar": "أغلق علامة التبويب هذه. سيستمر الخادم المحلي المنفصل في العمل."
+  },
+  "Got it": {
+    "de": "Verstanden",
+    "tr": "Anladım",
+    "ar": "فهمت"
+  },
+  "Saved locally.": {
+    "de": "Lokal gespeichert.",
+    "tr": "Yerel olarak kaydedildi.",
+    "ar": "تم الحفظ محليًا."
+  },
+  "Browser storage unavailable. Applies to this session only.": {
+    "de": "Speichern im Browser nicht möglich. Gilt für diese Sitzung.",
+    "tr": "Tarayıcıya kaydedilemedi. Yalnızca bu oturumda geçerli.",
+    "ar": "تعذّر الحفظ في المتصفح. يسري على هذه الجلسة فقط."
+  },
+  "matches": {
+    "de": "Treffer",
+    "tr": "sonuç",
+    "ar": "نتيجة"
+  },
+  "Interface language": {
+    "de": "Oberflächensprache",
+    "tr": "Arayüz dili",
+    "ar": "لغة الواجهة"
+  },
+  "Language and image catalog changes take effect immediately.": {
+    "de": "Änderungen an Sprache und Bildkatalog gelten sofort.",
+    "tr": "Dil ve görsel kataloğu değişiklikleri hemen uygulanır.",
+    "ar": "تسري تغييرات اللغة وكتالوج الصور فورًا."
+  },
+  "Persian is saved as a preference. Missing translations use English.": {
+    "de": "Persisch bleibt als Präferenz erhalten. Fehlende Übersetzungen erscheinen auf Englisch.",
+    "tr": "Farsça tercih olarak saklanır. Eksik çeviriler İngilizce gösterilir.",
+    "ar": "تُحفظ الفارسية كتفضيل. تظهر النصوص غير المترجمة بالإنجليزية."
+  },
+  "Installed version": {
+    "de": "Installierte Version",
+    "tr": "Yüklü sürüm",
+    "ar": "الإصدار المثبت"
+  },
+  "Private · Offline package": {
+    "de": "Privat · Offline-Paket",
+    "tr": "Özel · Çevrimdışı paket",
+    "ar": "خاص · حزمة دون اتصال"
+  },
+  "Private edition. No GitHub channel is enabled yet. The offline EXE remains available.": {
+    "de": "Privater Stand. Noch kein GitHub-Kanal freigegeben. Die Offline-EXE bleibt verfügbar.",
+    "tr": "Özel sürüm. Henüz bir GitHub kanalı etkin değil. Çevrimdışı EXE kullanılabilir.",
+    "ar": "نسخة خاصة. لم تُفعّل قناة GitHub بعد. ملف EXE متاح دون اتصال."
+  },
+  "There is no online package for this system yet.": {
+    "de": "Für dieses System gibt es derzeit kein passendes Online-Paket.",
+    "tr": "Bu sistem için henüz çevrimiçi paket yok.",
+    "ar": "لا تتوفر حزمة عبر الإنترنت لهذا النظام حاليًا."
+  },
+  "No newer stable update is available.": {
+    "de": "Kein neueres stabiles Update verfügbar.",
+    "tr": "Daha yeni bir kararlı sürüm yok.",
+    "ar": "لا يوجد تحديث مستقر أحدث."
+  },
+  "No stable release is available yet.": {
+    "de": "Noch kein stabiles Release verfügbar.",
+    "tr": "Henüz kararlı bir sürüm yok.",
+    "ar": "لا يوجد إصدار مستقر بعد."
+  },
+  "Source unreachable. Try again.": {
+    "de": "Quelle nicht erreichbar. Erneut versuchen.",
+    "tr": "Kaynağa ulaşılamıyor. Tekrar dene.",
+    "ar": "تعذّر الوصول إلى المصدر. أعد المحاولة."
+  },
+  "Source unreachable. Try again later.": {
+    "de": "Quelle nicht erreichbar. Bitte später erneut versuchen.",
+    "tr": "Kaynağa ulaşılamıyor. Daha sonra tekrar dene.",
+    "ar": "تعذّر الوصول إلى المصدر. أعد المحاولة لاحقًا."
+  },
+  "Version check failed. Nothing changed.": {
+    "de": "Prüfung der Versionsdaten fehlgeschlagen. Keine Änderung.",
+    "tr": "Sürüm denetimi başarısız. Değişiklik yapılmadı.",
+    "ar": "فشل فحص الإصدار. لم يتغير شيء."
+  },
+  "No unique package for Windows x64 was found.": {
+    "de": "Kein eindeutiges Paket für Windows x64 verfügbar.",
+    "tr": "Windows x64 için tek bir uygun paket belirlenemedi.",
+    "ar": "تعذّر تحديد حزمة واحدة لنظام Windows x64."
+  },
+  "Check for updates first.": {
+    "de": "Bitte zuerst nach Updates suchen.",
+    "tr": "Önce güncellemeleri denetle.",
+    "ar": "تحقّق من التحديثات أولًا."
+  },
+  "Updater started. Close the interface before installing. Installation is still pending.": {
+    "de": "Updater gestartet. Schließe die Oberfläche vor der Installation. Die Installation ist noch offen.",
+    "tr": "Güncelleyici başladı. Yüklemeden önce arayüzü kapat. Yükleme bekliyor.",
+    "ar": "بدأت أداة التحديث. أغلق الواجهة قبل التثبيت. التثبيت لا يزال معلقًا."
+  },
+  "The offer changed or verification failed. Check again.": {
+    "de": "Angebot geändert oder Prüfung fehlgeschlagen. Bitte erneut nach Updates suchen.",
+    "tr": "Paket değişti veya doğrulama başarısız. Yeniden denetle.",
+    "ar": "تغيّرت الحزمة أو فشل التحقق. أعد الفحص."
+  },
+  "Close session": {
+    "de": "Sitzung schließen",
+    "tr": "Oturumu kapat",
+    "ar": "إغلاق الجلسة"
+  },
+  "Drop Image Here": {
+    "de": "Bild hier ablegen",
+    "tr": "Görseli buraya bırak",
+    "ar": "أفلت الصورة هنا"
+  },
+  "Click to Upload": {
+    "de": "Zum Hochladen klicken",
+    "tr": "Yüklemek için tıkla",
+    "ar": "انقر للرفع"
+  },
+  "Upload": {
+    "de": "Hochladen",
+    "tr": "Yükle",
+    "ar": "رفع"
+  },
+  "Paste": {
+    "de": "Einfügen",
+    "tr": "Yapıştır",
+    "ar": "لصق"
+  },
+  "Clear": {
+    "de": "Leeren",
+    "tr": "Temizle",
+    "ar": "مسح"
+  },
+  "Download": {
+    "de": "Herunterladen",
+    "tr": "İndir",
+    "ar": "تنزيل"
+  },
+  "or": {
+    "de": "oder",
+    "tr": "veya",
+    "ar": "أو"
+  },
+  "Automatic": {
+    "de": "Automatisch",
+    "tr": "Otomatik",
+    "ar": "تلقائي"
+  },
+  "Auto": {
+    "de": "Auto",
+    "tr": "Otomatik",
+    "ar": "تلقائي"
+  },
+  "Small chat": {
+    "de": "Kleiner Chat",
+    "tr": "Küçük sohbet",
+    "ar": "محادثة صغيرة"
+  },
+  "Qwen4 direct": {
+    "de": "Qwen4 direkt",
+    "tr": "Doğrudan Qwen4",
+    "ar": "Qwen4 مباشر"
+  },
+  "Thorough": {
+    "de": "Gründlich",
+    "tr": "Ayrıntılı",
+    "ar": "شامل"
+  },
+  "Direct": {
+    "de": "Direkt",
+    "tr": "Doğrudan",
+    "ar": "مباشر"
+  },
+  "Mark errors and correct them": {
+    "de": "Fehler markieren und korrigieren",
+    "tr": "Hataları işaretle ve düzelt",
+    "ar": "حدّد الأخطاء وصحّحها"
+  },
+  "Bring an idea to life": {
+    "de": "Eine Idee umsetzen",
+    "tr": "Fikrini hayata geçir",
+    "ar": "حوّل فكرتك إلى واقع"
+  },
+  "Audio": {
+    "de": "Audio",
+    "tr": "Ses",
+    "ar": "الصوت"
+  },
+  "Ask about a picture": {
+    "de": "Fragen zu einem Bild",
+    "tr": "Görsel hakkında soru sor",
+    "ar": "اسأل عن صورة"
+  },
+  "Automation requests": {
+    "de": "Automatisierungsanfragen",
+    "tr": "Otomasyon istekleri",
+    "ar": "طلبات الأتمتة"
+  },
+  "Studios and programs": {
+    "de": "Studios und Programme",
+    "tr": "Stüdyolar ve programlar",
+    "ar": "الاستوديوهات والبرامج"
+  },
+  "Stack": {
+    "de": "Komponenten",
+    "tr": "Bileşenler",
+    "ar": "المكونات"
+  },
+  "Inbox": {
+    "de": "Eingang",
+    "tr": "Gelen kutusu",
+    "ar": "الوارد"
+  },
+  "Draft": {
+    "de": "Entwurf",
+    "tr": "Taslak",
+    "ar": "مسودة"
+  },
+  "An image model is needed to select tags.": {
+    "de": "Für die Tag-Auswahl wird ein Bildmodell benötigt.",
+    "tr": "Etiket seçimi için görsel modeli gerekir.",
+    "ar": "يلزم نموذج صور لاختيار الوسوم."
+  },
+  "No compatible image model was found. Check the model folders and reopen the Suite.": {
+    "de": "Kein kompatibles Bildmodell gefunden. Modellordner prüfen und die Suite neu öffnen.",
+    "tr": "Uyumlu görsel modeli bulunamadı. Klasörleri denetle ve Suite’i yeniden aç.",
+    "ar": "لم يُعثر على نموذج صور متوافق. افحص المجلدات وأعد فتح التطبيق."
+  },
+  "Astra · automatic": {
+    "de": "Astra · automatisch",
+    "tr": "Astra · otomatik",
+    "ar": "Astra · تلقائي"
+  },
+  "Astra · thorough": {
+    "de": "Astra · gründlich",
+    "tr": "Astra · ayrıntılı",
+    "ar": "Astra · شامل"
+  },
+  "Use existing mode": {
+    "de": "Wie bisher",
+    "tr": "Mevcut modu kullan",
+    "ar": "استخدام الوضع الحالي"
+  },
+  "Qwen4 automatic": {
+    "de": "Qwen4 automatisch",
+    "tr": "Qwen4 otomatik",
+    "ar": "Qwen4 تلقائي"
+  },
+  "Ornith reads image → Qwen4 text": {
+    "de": "Ornith liest Bild → Qwen4 Text",
+    "tr": "Ornith görseli okur → Qwen4 metin",
+    "ar": "يقرأ Ornith الصورة ← نص Qwen4"
+  },
+  "Ornith reads image → Qwen4 text · 65k": {
+    "de": "Ornith liest Bild → Qwen4 Text · 65k",
+    "tr": "Ornith görseli okur → Qwen4 metin · 65k",
+    "ar": "يقرأ Ornith الصورة ← نص Qwen4 · 65k"
+  },
+  "Everyday · 60k + BotPsy": {
+    "de": "Alltag · 60k + BotPsy",
+    "tr": "Günlük · 60k + BotPsy",
+    "ar": "يومي · 60k + BotPsy"
+  },
+  "Long text · 65k": {
+    "de": "Langer Text · 65k",
+    "tr": "Uzun metin · 65k",
+    "ar": "نص طويل · 65k"
+  },
+  "Code and analysis · 49k": {
+    "de": "Code und Analyse · 49k",
+    "tr": "Kod ve analiz · 49k",
+    "ar": "برمجة وتحليل · 49k"
+  },
+  "Direct image · 49k": {
+    "de": "Bild direkt · 49k",
+    "tr": "Doğrudan görsel · 49k",
+    "ar": "صورة مباشرة · 49k"
+  },
+  "auto (orchestrator)": {
+    "de": "Automatisch (Orchestrator)",
+    "tr": "Otomatik (yönetici)",
+    "ar": "تلقائي (المنسّق)"
+  },
+  "Benchmark unavailable. Check bench-only.json.": {
+    "de": "Benchmark nicht verfügbar. bench-only.json prüfen.",
+    "tr": "Kıyaslama kullanılamıyor. bench-only.json dosyasını denetle.",
+    "ar": "الاختبار غير متاح. تحقّق من bench-only.json."
+  },
+  "Save your work and finish running jobs. After handoff, close the interface. The updater asks again before replacing files.": {
+    "de": "Speichere deine Eingaben und beende laufende Aufträge. Nach der Übergabe die Oberfläche schließen. Der Updater fragt vor dem Ersetzen erneut nach.",
+    "tr": "Çalışmanı kaydet ve görevleri bitir. Aktarımdan sonra arayüzü kapat. Dosyalar değişmeden önce tekrar onay istenir.",
+    "ar": "احفظ عملك وأنهِ المهام. بعد التسليم أغلق الواجهة. ستطلب أداة التحديث التأكيد مجددًا قبل استبدال الملفات."
+  },
+  "Start": {
+    "de": "Start",
+    "tr": "Başlangıç",
+    "ar": "البداية"
+  },
+  "Refresh status": {
+    "de": "Status aktualisieren",
+    "tr": "Durumu yenile",
+    "ar": "تحديث الحالة"
+  },
+  "Module details": {
+    "de": "Moduldetails",
+    "tr": "Modül ayrıntıları",
+    "ar": "تفاصيل الوحدات"
+  },
+  "Alt+C Jarvis · Alt+P Programs · Alt+S Start · Gamepad LB/RB switches tabs": {
+    "de": "Alt+C Jarvis · Alt+P Programme · Alt+S Start · Gamepad LB/RB wechselt die Tabs",
+    "tr": "Alt+C Jarvis · Alt+P Programlar · Alt+S Başlangıç · Kumandada LB/RB sekme değiştirir",
+    "ar": "Alt+C ‏Jarvis · Alt+P البرامج · Alt+S البداية · LB/RB للتبديل بين علامات التبويب"
+  },
+  "Automatic mode switching": {
+    "de": "Automatischer Moduswechsel",
+    "tr": "Otomatik mod değişimi",
+    "ar": "التبديل التلقائي للوضع"
+  },
+  "Active mode and loaded models": {
+    "de": "Aktiver Modus und geladene Modelle",
+    "tr": "Etkin mod ve yüklü modeller",
+    "ar": "الوضع النشط والنماذج المحمّلة"
+  },
+  "Astra · Resource manager": {
+    "de": "Astra · Ressourcenmanager",
+    "tr": "Astra · Kaynak yöneticisi",
+    "ar": "Astra · إدارة الموارد"
+  },
+  "Devices, job and memory": {
+    "de": "Geräte, Auftrag und Speicher",
+    "tr": "Cihazlar, görev ve bellek",
+    "ar": "الأجهزة والمهمة والذاكرة"
+  },
+  "Check resources": {
+    "de": "Ressourcen prüfen",
+    "tr": "Kaynakları denetle",
+    "ar": "فحص الموارد"
+  },
+  "OMP · Chat": {
+    "de": "OMP · Chat",
+    "tr": "OMP · Sohbet",
+    "ar": "OMP · محادثة"
+  },
+  "LU · Exclusive": {
+    "de": "LU · Exklusiv",
+    "tr": "LU · Özel kullanım",
+    "ar": "LU · تشغيل حصري"
+  },
+  "Unload models": {
+    "de": "Modelle entladen",
+    "tr": "Modelleri bellekten kaldır",
+    "ar": "إفراغ النماذج من الذاكرة"
+  },
+  "OMP keeps an RTX pipeline ready. LU releases the RTX after each job. BotPsy stays on Intel if RAM permits. Vision and small chat load on demand. Speed and 65k run alone.": {
+    "de": "OMP hält eine RTX-Kette bereit. LU gibt die RTX nach dem Auftrag frei. BotPsy bleibt bei ausreichendem RAM auf Intel. Vision und Kleinchat laden bei Bedarf. Speed und 65k laufen allein.",
+    "tr": "OMP bir RTX hattını hazır tutar. LU görev sonrası RTX’i serbest bırakır. RAM yeterliyse BotPsy Intel’de kalır. Vision ve küçük sohbet gerektiğinde yüklenir. Speed ve 65k tek başına çalışır.",
+    "ar": "يُبقي OMP مسار RTX جاهزًا ويُحرّر LU البطاقة بعد المهمة. يبقى BotPsy على Intel عند توفر الذاكرة. يُحمّل Vision والمحادثة الصغيرة عند الطلب. يعمل كل من Speed و65k منفردًا."
+  },
+  "Result": {
+    "de": "Ergebnis",
+    "tr": "Sonuç",
+    "ar": "النتيجة"
+  },
+  "Explicit content": {
+    "de": "Inhalte für Erwachsene",
+    "tr": "Yetişkin içeriği",
+    "ar": "محتوى للبالغين"
+  },
+  "Show Adult controls and the full image catalog. Saved automatically.": {
+    "de": "Optionen für Erwachsene und vollständigen Bildkatalog anzeigen. Wird automatisch gespeichert.",
+    "tr": "Yetişkin seçeneklerini ve tüm görsel kataloğunu göster. Otomatik kaydedilir.",
+    "ar": "عرض خيارات البالغين وكتالوج الصور الكامل. يُحفظ تلقائيًا."
+  },
+  "Jarvis plans and checks locally. When answers conflict, the Council provides independent assessments.": {
+    "de": "Jarvis plant und prüft lokal. Bei Widersprüchen holt das Council getrennte Urteile ein.",
+    "tr": "Jarvis yerel olarak planlar ve denetler. Çelişki durumunda Konsey bağımsız görüşler sunar.",
+    "ar": "يخطط Jarvis ويدقّق محليًا. عند التعارض يقدّم المجلس تقييمات مستقلة."
+  },
+  "Model": {
+    "de": "Modell",
+    "tr": "Model",
+    "ar": "النموذج"
+  },
+  "Mode": {
+    "de": "Modus",
+    "tr": "Mod",
+    "ar": "الوضع"
+  },
+  "Temperature": {
+    "de": "Temperatur",
+    "tr": "Sıcaklık",
+    "ar": "درجة الحرارة"
+  },
+  "Qwen4 task": {
+    "de": "Qwen4-Aufgabe",
+    "tr": "Qwen4 görevi",
+    "ar": "مهمة Qwen4"
+  },
+  "Daily tasks with BotPsy, 65k without Intel support or Speed with DFlash2. This overrides model selection. Speed is text only and unloads other models.": {
+    "de": "Alltag mit BotPsy, 65k ohne Intel-Helfer oder Speed mit DFlash2. Die Auswahl hat Vorrang vor der Modellauswahl. Speed ist für Text und gibt andere Modelle frei.",
+    "tr": "BotPsy ile günlük işler, Intel yardımı olmadan 65k veya DFlash2 ile Speed. Bu tercih model seçimini geçersiz kılar. Speed metin içindir ve diğer modelleri bellekten kaldırır.",
+    "ar": "مهام يومية مع BotPsy أو 65k دون مساعدة Intel أو Speed مع DFlash2. لهذا الاختيار الأولوية على اختيار النموذج. يعمل Speed للنص فقط ويفرغ النماذج الأخرى."
+  },
+  "Image for this question": {
+    "de": "Bild für diese Frage",
+    "tr": "Bu soru için görsel",
+    "ar": "صورة لهذا السؤال"
+  },
+  "Review": {
+    "de": "Prüfung",
+    "tr": "İnceleme",
+    "ar": "المراجعة"
+  },
+  "Thorough requests an independent review even for short answers. Calculations and solo profiles stay exclusive. Direct uses the original chat.": {
+    "de": "Gründlich fordert auch bei kurzen Antworten ein unabhängiges Urteil an. Rechenwege und Solo-Profile bleiben exklusiv. Direkt nutzt den bisherigen Chat.",
+    "tr": "Ayrıntılı, kısa yanıtlar için de bağımsız görüş ister. Hesaplamalar ve tekli profiller yalnız çalışır. Doğrudan, eski sohbeti kullanır.",
+    "ar": "تطلب المراجعة الشاملة رأيًا مستقلًا حتى للإجابات القصيرة. تبقى الحسابات والملفات الفردية حصرية. يستخدم الوضع المباشر المحادثة الأصلية."
+  },
+  "Sources and review criteria": {
+    "de": "Quellen und Prüfkriterien",
+    "tr": "Kaynaklar ve inceleme ölçütleri",
+    "ar": "المصادر ومعايير المراجعة"
+  },
+  "Source excerpt · optional": {
+    "de": "Quellenauszug · optional",
+    "tr": "Kaynak alıntısı · isteğe bağlı",
+    "ar": "مقتطف من المصدر · اختياري"
+  },
+  "One source per line, e.g. [A] Color = Blue": {
+    "de": "Bei mehreren Quellen je eine Zeile, etwa [A] Farbe = Blau",
+    "tr": "Her satıra bir kaynak, ör. [A] Renk = Mavi",
+    "ar": "مصدر واحد في كل سطر، مثل [A] اللون = أزرق"
+  },
+  "Required text · one exact phrase per line, up to four": {
+    "de": "Pflichttexte · eine wörtliche Vorgabe pro Zeile, höchstens vier",
+    "tr": "Zorunlu metin · satır başına bir ifade, en fazla dört",
+    "ar": "النص المطلوب · عبارة حرفية في كل سطر، حتى أربع عبارات"
+  },
+  "Search QwenArchiv locally and include up to two recent excerpts": {
+    "de": "QwenArchiv lokal durchsuchen und bis zu zwei aktuelle Textstellen einbeziehen",
+    "tr": "QwenArchiv içinde yerel ara ve en fazla iki güncel alıntı ekle",
+    "ar": "البحث محليًا في QwenArchiv وتضمين مقتطفين حديثين كحد أقصى"
+  },
+  "These instructions remain until you clear the fields. Jarvis does not run actions or generated code here.": {
+    "de": "Diese Vorgaben gelten bis zum Leeren der Felder. Jarvis führt hier keine Aktionen und keinen generierten Code aus.",
+    "tr": "Alanları temizleyene kadar bu yönergeler geçerlidir. Jarvis burada işlem veya üretilen kod çalıştırmaz.",
+    "ar": "تظل التعليمات سارية حتى مسح الحقول. لا ينفّذ Jarvis إجراءات أو تعليمات برمجية مولّدة هنا."
+  },
+  "Jarvis uses Qwen4 Vision for images by default. Ornith can inspect an image separately before extended text analysis.": {
+    "de": "Mit Bild nutzt Jarvis standardmäßig Qwen4 Vision. Ornith kann das Bild vor einer längeren Textanalyse separat auslesen.",
+    "tr": "Jarvis görseller için varsayılan olarak Qwen4 Vision kullanır. Ornith uzun metin analizinden önce görseli ayrı inceleyebilir.",
+    "ar": "يستخدم Jarvis نموذج Qwen4 Vision للصور افتراضيًا. يستطيع Ornith فحص الصورة منفصلة قبل تحليل نصي مطوّل."
+  },
+  "Review report · plan, devices, evidence and individual assessments": {
+    "de": "Prüfbericht · Plan, Geräte, Belege und Einzelurteile",
+    "tr": "İnceleme raporu · plan, cihazlar, kanıtlar ve görüşler",
+    "ar": "تقرير المراجعة · الخطة والأجهزة والأدلة والتقييمات الفردية"
+  },
+  "Last job": {
+    "de": "Letzter Auftrag",
+    "tr": "Son görev",
+    "ar": "آخر مهمة"
+  },
+  "Helpful": {
+    "de": "Hilfreich",
+    "tr": "Yararlı",
+    "ar": "مفيد"
+  },
+  "Improve": {
+    "de": "Verbessern",
+    "tr": "İyileştir",
+    "ar": "تحسين"
+  },
+  "Statistics for the last 24 hours": {
+    "de": "Statistik der letzten 24 Stunden",
+    "tr": "Son 24 saatin istatistikleri",
+    "ar": "إحصاءات آخر 24 ساعة"
+  },
+  "Refresh report": {
+    "de": "Bericht aktualisieren",
+    "tr": "Raporu yenile",
+    "ar": "تحديث التقرير"
+  },
+  "Save daily report to Obsidian": {
+    "de": "Tagesbericht in Obsidian speichern",
+    "tr": "Günlük raporu Obsidian’a kaydet",
+    "ar": "حفظ التقرير اليومي في Obsidian"
+  },
+  "NeuralSplice · HTTP connection": {
+    "de": "NeuralSplice · HTTP-Verbindung",
+    "tr": "NeuralSplice · HTTP bağlantısı",
+    "ar": "NeuralSplice · اتصال HTTP"
+  },
+  "Test NeuralSplice connection": {
+    "de": "NeuralSplice Verbindung testen",
+    "tr": "NeuralSplice bağlantısını sına",
+    "ar": "اختبار اتصال NeuralSplice"
+  },
+  "Check file": {
+    "de": "Datei prüfen",
+    "tr": "Dosyayı denetle",
+    "ar": "فحص الملف"
+  },
+  "Local file up to 100 MiB": {
+    "de": "Lokale Datei bis 100 MiB",
+    "tr": "En fazla 100 MiB yerel dosya",
+    "ar": "ملف محلي حتى 100 MiB"
+  },
+  "Format, checksum and technical details": {
+    "de": "Format, Prüfsumme und technische Merkmale",
+    "tr": "Biçim, sağlama toplamı ve teknik ayrıntılar",
+    "ar": "التنسيق والمجموع الاختباري والتفاصيل التقنية"
+  },
+  "Memory · mnemopi": {
+    "de": "Gedächtnis · mnemopi",
+    "tr": "Bellek · mnemopi",
+    "ar": "الذاكرة · mnemopi"
+  },
+  "Explicitly save a preference or search memory": {
+    "de": "Präferenz ausdrücklich speichern oder Erinnerung suchen",
+    "tr": "Tercihi kaydet veya bellekte ara",
+    "ar": "احفظ تفضيلًا صراحةً أو ابحث في الذاكرة"
+  },
+  "Memory": {
+    "de": "Gedächtnis",
+    "tr": "Bellek",
+    "ar": "الذاكرة"
+  },
+  "Remember preference": {
+    "de": "Präferenz merken",
+    "tr": "Tercihi hatırla",
+    "ar": "تذكّر التفضيل"
+  },
+  "Search": {
+    "de": "Suchen",
+    "tr": "Ara",
+    "ar": "بحث"
+  },
+  "Message": {
+    "de": "Nachricht",
+    "tr": "Mesaj",
+    "ar": "الرسالة"
+  },
+  "Enter to send · Shift+Enter for a new line": {
+    "de": "Enter zum Senden · Umschalt+Enter für eine neue Zeile",
+    "tr": "Göndermek için Enter · Yeni satır için Shift+Enter",
+    "ar": "Enter للإرسال · Shift+Enter لسطر جديد"
+  },
+  "Send": {
+    "de": "Senden",
+    "tr": "Gönder",
+    "ar": "إرسال"
+  },
+  "Stop current response": {
+    "de": "Laufende Antwort stoppen",
+    "tr": "Yanıtı durdur",
+    "ar": "إيقاف الرد الحالي"
+  },
+  "Image": {
+    "de": "Bild",
+    "tr": "Görsel",
+    "ar": "صورة"
+  },
+  "Prompt": {
+    "de": "Prompt",
+    "tr": "İstem",
+    "ar": "التوجيه"
+  },
+  "No compatible base model found. Image generation is unavailable. Check the model folders and restart the Suite.": {
+    "de": "Kein kompatibles Basismodell gefunden. Bilderzeugung nicht verfügbar. Modellordner prüfen und die Suite neu starten.",
+    "tr": "Uyumlu temel model bulunamadı. Görsel üretilemiyor. Model klasörlerini denetleyip Suite’i yeniden başlat.",
+    "ar": "لم يُعثر على نموذج أساسي متوافق. توليد الصور غير متاح. راجع مجلدات النماذج وأعد تشغيل التطبيق."
+  },
+  "Draft prompt": {
+    "de": "Prompt-Entwurf",
+    "tr": "İstem taslağı",
+    "ar": "مسودة التوجيه"
+  },
+  "Prefill": {
+    "de": "Vorbelegung",
+    "tr": "Ön doldurma",
+    "ar": "تعبئة مسبقة"
+  },
+  "Save a reference or append its description to the image prompt.": {
+    "de": "Referenz speichern oder ihre Beschreibung an den Bildprompt anhängen.",
+    "tr": "Referansı kaydet veya açıklamasını görsel istemine ekle.",
+    "ar": "احفظ المرجع أو أضف وصفه إلى توجيه الصورة."
+  },
+  "Prefill module": {
+    "de": "Modul zur Vorbelegung",
+    "tr": "Ön doldurma modülü",
+    "ar": "وحدة التعبئة المسبقة"
+  },
+  "Name / tags / prompt": {
+    "de": "Name / Tags / Prompt",
+    "tr": "Ad / etiketler / istem",
+    "ar": "الاسم / الوسوم / التوجيه"
+  },
+  "Example image": {
+    "de": "Beispielbild",
+    "tr": "Örnek görsel",
+    "ar": "صورة مثال"
+  },
+  "Prefill result": {
+    "de": "Ergebnis der Vorbelegung",
+    "tr": "Ön doldurma sonucu",
+    "ar": "نتيجة التعبئة"
+  },
+  "Save prefill": {
+    "de": "Vorbelegung speichern",
+    "tr": "Ön doldurmayı kaydet",
+    "ar": "حفظ التعبئة"
+  },
+  "Apply prefill to prompt": {
+    "de": "Auf Prompt anwenden",
+    "tr": "İsteme uygula",
+    "ar": "تطبيق على التوجيه"
+  },
+  "Slider": {
+    "de": "Regler",
+    "tr": "Kaydırıcı",
+    "ar": "شريط التمرير"
+  },
+  "239 controls. Save the values as a local character preset.": {
+    "de": "239 Regler. Werte als lokale Charaktervorlage speichern.",
+    "tr": "239 denetim. Değerleri yerel karakter önayarı olarak kaydet.",
+    "ar": "239 أداة تحكم. احفظ القيم كإعداد محلي للشخصية."
+  },
+  "Country": {
+    "de": "Land",
+    "tr": "Ülke",
+    "ar": "البلد"
+  },
+  "Mix (optional)": {
+    "de": "Mischung (optional)",
+    "tr": "Karışım (isteğe bağlı)",
+    "ar": "مزيج (اختياري)"
+  },
+  "Name / tag search for prefill (e.g. ebony singer 90s)": {
+    "de": "Name oder Tag zur Vorbelegung suchen",
+    "tr": "Ön doldurma için ad veya etiket ara",
+    "ar": "ابحث عن اسم أو وسم للتعبئة"
+  },
+  "Sliders": {
+    "de": "Regler",
+    "tr": "Kaydırıcılar",
+    "ar": "أشرطة التمرير"
+  },
+  "Reset sliders": {
+    "de": "Regler zurücksetzen",
+    "tr": "Kaydırıcıları sıfırla",
+    "ar": "إعادة ضبط أشرطة التمرير"
+  },
+  "Save character preset": {
+    "de": "Charaktervorlage speichern",
+    "tr": "Karakter önayarını kaydet",
+    "ar": "حفظ إعداد الشخصية"
+  },
+  "Objects": {
+    "de": "Objekte",
+    "tr": "Nesneler",
+    "ar": "العناصر"
+  },
+  "Save the reference and append the object description to the prompt.": {
+    "de": "Referenz speichern und Objektbeschreibung an den Prompt anhängen.",
+    "tr": "Referansı kaydet ve nesne açıklamasını isteme ekle.",
+    "ar": "احفظ المرجع وأضف وصف العنصر إلى التوجيه."
+  },
+  "Object category": {
+    "de": "Objektkategorie",
+    "tr": "Nesne kategorisi",
+    "ar": "فئة العنصر"
+  },
+  "Exact description (type, brand/model, color, material, form, size, markings, must-not-change)": {
+    "de": "Genaue Beschreibung mit Typ, Marke, Modell, Farbe, Material, Form, Größe, Markierungen und unveränderlichen Details",
+    "tr": "Tür, marka, model, renk, malzeme, biçim, boyut, işaretler ve korunacak ayrıntılar",
+    "ar": "وصف دقيق للنوع والعلامة والطراز واللون والمادة والشكل والحجم والعلامات والتفاصيل الثابتة"
+  },
+  "Object image": {
+    "de": "Objektbild",
+    "tr": "Nesne görseli",
+    "ar": "صورة العنصر"
+  },
+  "Insert object": {
+    "de": "Objekt einfügen",
+    "tr": "Nesne ekle",
+    "ar": "إدراج عنصر"
+  },
+  "Presets": {
+    "de": "Vorlagen",
+    "tr": "Önayarlar",
+    "ar": "الإعدادات المسبقة"
+  },
+  "Benchmark case": {
+    "de": "Benchmark-Fall",
+    "tr": "Kıyaslama durumu",
+    "ar": "حالة الاختبار"
+  },
+  "Source profiles": {
+    "de": "Quellprofile",
+    "tr": "Kaynak profiller",
+    "ar": "ملفات المصدر"
+  },
+  "Parameters": {
+    "de": "Parameter",
+    "tr": "Parametreler",
+    "ar": "المعلمات"
+  },
+  "Text task · seed 42": {
+    "de": "Textaufgabe · Seed 42",
+    "tr": "Metin görevi · seed 42",
+    "ar": "مهمة نصية · بذرة 42"
+  },
+  "Run selected benchmark": {
+    "de": "Gewählten Benchmark starten",
+    "tr": "Seçili kıyaslamayı başlat",
+    "ar": "تشغيل الاختبار المحدد"
+  },
+  "Cancel benchmark": {
+    "de": "Benchmark abbrechen",
+    "tr": "Kıyaslamayı iptal et",
+    "ar": "إلغاء الاختبار"
+  },
+  "Benchmark status": {
+    "de": "Benchmark-Status",
+    "tr": "Kıyaslama durumu",
+    "ar": "حالة الاختبار"
+  },
+  "Tags": {
+    "de": "Tags",
+    "tr": "Etiketler",
+    "ar": "الوسوم"
+  },
+  "The tag editor requires a compatible image model.": {
+    "de": "Für die Tag-Auswahl wird ein kompatibles Bildmodell benötigt.",
+    "tr": "Etiket düzenleyicisi uyumlu bir görsel modeli gerektirir.",
+    "ar": "يتطلب محرر الوسوم نموذج صور متوافقًا."
+  },
+  "Fix": {
+    "de": "Korrektur",
+    "tr": "Düzeltme",
+    "ar": "التصحيح"
+  },
+  "Picture + marking": {
+    "de": "Bild und Markierung",
+    "tr": "Görsel ve işaret",
+    "ar": "صورة وتحديد"
+  },
+  "Correction prompt": {
+    "de": "Korrektur-Prompt",
+    "tr": "Düzeltme istemi",
+    "ar": "توجيه التصحيح"
+  },
+  "Object description (mark the area manually)": {
+    "de": "Objektbeschreibung (Bereich manuell markieren)",
+    "tr": "Nesne açıklaması (alanı elle işaretle)",
+    "ar": "وصف العنصر (حدّد المنطقة يدويًا)"
+  },
+  "e.g. towel, extra finger": {
+    "de": "z. B. Handtuch, zusätzlicher Finger",
+    "tr": "ör. havlu, fazla parmak",
+    "ar": "مثل منشفة أو إصبع زائد"
+  },
+  "Marked picture": {
+    "de": "Markiertes Bild",
+    "tr": "İşaretli görsel",
+    "ar": "الصورة المحددة"
+  },
+  "Seed": {
+    "de": "Seed",
+    "tr": "Başlangıç değeri",
+    "ar": "البذرة"
+  },
+  "Default 42": {
+    "de": "Standard 42",
+    "tr": "Varsayılan 42",
+    "ar": "الافتراضي 42"
+  },
+  "Confirm fix (GPU)": {
+    "de": "Korrektur bestätigen (GPU)",
+    "tr": "Düzeltmeyi onayla (GPU)",
+    "ar": "تأكيد التصحيح (GPU)"
+  },
+  "Fix status / ETA": {
+    "de": "Korrekturstatus / Restzeit",
+    "tr": "Düzeltme durumu / kalan süre",
+    "ar": "حالة التصحيح والوقت المتبقي"
+  },
+  "Fix result": {
+    "de": "Korrekturergebnis",
+    "tr": "Düzeltme sonucu",
+    "ar": "نتيجة التصحيح"
+  },
+  "Fix marked area": {
+    "de": "Markierten Bereich korrigieren",
+    "tr": "İşaretli alanı düzelt",
+    "ar": "تصحيح المنطقة المحددة"
+  },
+  "Cancel fix": {
+    "de": "Korrektur abbrechen",
+    "tr": "Düzeltmeyi iptal et",
+    "ar": "إلغاء التصحيح"
+  },
+  "Video/Audio": {
+    "de": "Video/Audio",
+    "tr": "Video/Ses",
+    "ar": "فيديو وصوت"
+  },
+  "Choose a video method": {
+    "de": "Videomethode auswählen",
+    "tr": "Video yöntemini seç",
+    "ar": "اختيار طريقة الفيديو"
+  },
+  "Video prompt": {
+    "de": "Video-Prompt",
+    "tr": "Video istemi",
+    "ar": "توجيه الفيديو"
+  },
+  "Describe movement, camera motion, subject and scene.": {
+    "de": "Bewegung, Kameraführung, Motiv und Szene beschreiben.",
+    "tr": "Hareketi, kamera hareketini, konuyu ve sahneyi anlat.",
+    "ar": "صِف الحركة وحركة الكاميرا والموضوع والمشهد."
+  },
+  "Starting image (AnimateDiff, optional)": {
+    "de": "Startbild (AnimateDiff, optional)",
+    "tr": "Başlangıç görseli (AnimateDiff, isteğe bağlı)",
+    "ar": "الصورة الأولى (AnimateDiff، اختيارية)"
+  },
+  "Width": {
+    "de": "Breite",
+    "tr": "Genişlik",
+    "ar": "العرض"
+  },
+  "Height": {
+    "de": "Höhe",
+    "tr": "Yükseklik",
+    "ar": "الارتفاع"
+  },
+  "Frames": {
+    "de": "Einzelbilder",
+    "tr": "Kare sayısı",
+    "ar": "عدد الإطارات"
+  },
+  "Steps": {
+    "de": "Schritte",
+    "tr": "Adımlar",
+    "ar": "الخطوات"
+  },
+  "Rough estimate: about 1 min at 640x384, 17 frames, 20 steps on the RTX 4060. 640x384 / 17 frames is the low-VRAM default.": {
+    "de": "Schätzung für die RTX 4060 bei 640×384, 17 Bildern und 20 Schritten etwa 1 Minute. 640×384 und 17 Bilder sind der Standard bei wenig VRAM.",
+    "tr": "RTX 4060 ile 640×384, 17 kare ve 20 adım yaklaşık 1 dakika sürer. Düşük VRAM için 640×384 ve 17 kare varsayılandır.",
+    "ar": "يستغرق 640×384 مع 17 إطارًا و20 خطوة نحو دقيقة على RTX 4060. الإعداد الافتراضي للذاكرة المحدودة هو 640×384 و17 إطارًا."
+  },
+  "Confirm video generation (GPU)": {
+    "de": "Videoerzeugung bestätigen (GPU)",
+    "tr": "Video üretimini onayla (GPU)",
+    "ar": "تأكيد إنشاء الفيديو (GPU)"
+  },
+  "Worker status / ETA": {
+    "de": "Worker-Status / Restzeit",
+    "tr": "İşlem durumu / kalan süre",
+    "ar": "حالة المعالجة والوقت المتبقي"
+  },
+  "Result video": {
+    "de": "Erzeugtes Video",
+    "tr": "Oluşturulan video",
+    "ar": "الفيديو الناتج"
+  },
+  "Video result": {
+    "de": "Videoergebnis",
+    "tr": "Video sonucu",
+    "ar": "نتيجة الفيديو"
+  },
+  "Generate video": {
+    "de": "Video erzeugen",
+    "tr": "Video oluştur",
+    "ar": "إنشاء فيديو"
+  },
+  "Cancel video": {
+    "de": "Video abbrechen",
+    "tr": "Videoyu iptal et",
+    "ar": "إلغاء الفيديو"
+  },
+  "Audio task": {
+    "de": "Audioaufgabe",
+    "tr": "Ses görevi",
+    "ar": "مهمة الصوت"
+  },
+  "Text / lyrics / description": {
+    "de": "Text / Liedtext / Beschreibung",
+    "tr": "Metin / şarkı sözü / açıklama",
+    "ar": "النص / الكلمات / الوصف"
+  },
+  "What should be spoken, or describe the music.": {
+    "de": "Zu sprechender Text oder Musikbeschreibung.",
+    "tr": "Okunacak metin veya müzik açıklaması.",
+    "ar": "النص المطلوب نطقه أو وصف الموسيقى."
+  },
+  "Transcription language": {
+    "de": "Transkriptionssprache",
+    "tr": "Yazıya dökme dili",
+    "ar": "لغة التفريغ"
+  },
+  "Audio file (transcription)": {
+    "de": "Audiodatei (Transkription)",
+    "tr": "Ses dosyası (yazıya dökme)",
+    "ar": "ملف الصوت (للتفريغ)"
+  },
+  "Confirm audio job (GPU/CPU worker)": {
+    "de": "Audioauftrag bestätigen (GPU/CPU)",
+    "tr": "Ses görevini onayla (GPU/CPU)",
+    "ar": "تأكيد مهمة الصوت (GPU/CPU)"
+  },
+  "Worker status": {
+    "de": "Worker-Status",
+    "tr": "İşlem durumu",
+    "ar": "حالة المعالجة"
+  },
+  "Result audio": {
+    "de": "Erzeugtes Audio",
+    "tr": "Üretilen ses",
+    "ar": "الصوت الناتج"
+  },
+  "Audio result": {
+    "de": "Audioergebnis",
+    "tr": "Ses sonucu",
+    "ar": "نتيجة الصوت"
+  },
+  "Create audio": {
+    "de": "Audio erzeugen",
+    "tr": "Ses oluştur",
+    "ar": "إنشاء صوت"
+  },
+  "Understand": {
+    "de": "Verstehen",
+    "tr": "Anla",
+    "ar": "فهم"
+  },
+  "Your picture": {
+    "de": "Dein Bild",
+    "tr": "Görselin",
+    "ar": "صورتك"
+  },
+  "Your question": {
+    "de": "Deine Frage",
+    "tr": "Sorun",
+    "ar": "سؤالك"
+  },
+  "For example: What is happening in this picture?": {
+    "de": "Was passiert auf diesem Bild?",
+    "tr": "Bu görselde ne oluyor?",
+    "ar": "ماذا يحدث في هذه الصورة؟"
+  },
+  "What the assistant found": {
+    "de": "Ergebnis der Analyse",
+    "tr": "Analiz sonucu",
+    "ar": "نتيجة التحليل"
+  },
+  "Understand picture": {
+    "de": "Bild analysieren",
+    "tr": "Görseli incele",
+    "ar": "تحليل الصورة"
+  },
+  "Automation": {
+    "de": "Automatisierung",
+    "tr": "Otomasyon",
+    "ar": "الأتمتة"
+  },
+  "Automation category": {
+    "de": "Automatisierungskategorie",
+    "tr": "Otomasyon kategorisi",
+    "ar": "فئة الأتمتة"
+  },
+  "Confirm request": {
+    "de": "Anfrage bestätigen",
+    "tr": "İsteği onayla",
+    "ar": "تأكيد الطلب"
+  },
+  "Automation status": {
+    "de": "Automatisierungsstatus",
+    "tr": "Otomasyon durumu",
+    "ar": "حالة الأتمتة"
+  },
+  "Check status": {
+    "de": "Status prüfen",
+    "tr": "Durumu denetle",
+    "ar": "فحص الحالة"
+  },
+  "Request start": {
+    "de": "Start anfordern",
+    "tr": "Başlatma isteği gönder",
+    "ar": "طلب البدء"
+  },
+  "Add to queue": {
+    "de": "Zur Warteschlange hinzufügen",
+    "tr": "Kuyruğa ekle",
+    "ar": "إضافة إلى قائمة الانتظار"
+  },
+  "Request stop": {
+    "de": "Stopp anfordern",
+    "tr": "Durdurma isteği gönder",
+    "ar": "طلب الإيقاف"
+  },
+  "Program": {
+    "de": "Programm",
+    "tr": "Program",
+    "ar": "البرنامج"
+  },
+  "Confirm program action": {
+    "de": "Programmaktion bestätigen",
+    "tr": "Program işlemini onayla",
+    "ar": "تأكيد إجراء البرنامج"
+  },
+  "Program result": {
+    "de": "Programmergebnis",
+    "tr": "Program sonucu",
+    "ar": "نتيجة البرنامج"
+  },
+  "Open program": {
+    "de": "Programm öffnen",
+    "tr": "Programı aç",
+    "ar": "فتح البرنامج"
+  },
+  "Studio status": {
+    "de": "Studio-Status",
+    "tr": "Stüdyo durumu",
+    "ar": "حالة الاستوديو"
+  },
+  "Check Forge Neo": {
+    "de": "Forge Neo prüfen",
+    "tr": "Forge Neo’yu denetle",
+    "ar": "فحص Forge Neo"
+  },
+  "Task to route": {
+    "de": "Aufgabe zur Weiterleitung",
+    "tr": "Yönlendirilecek görev",
+    "ar": "مهمة للتوجيه"
+  },
+  "Von suggestion": {
+    "de": "Vons Vorschlag",
+    "tr": "Von’un önerisi",
+    "ar": "اقتراح Von"
+  },
+  "Ask Von which tool to use": {
+    "de": "Von nach dem passenden Werkzeug fragen",
+    "tr": "Von’a uygun aracı sor",
+    "ar": "اسأل Von عن الأداة المناسبة"
+  },
+  "Character Training": {
+    "de": "Charaktertraining",
+    "tr": "Karakter eğitimi",
+    "ar": "تدريب الشخصية"
+  },
+  "Open the LU mode launcher or Unsloth Studio. Choose the dataset in the trainer. The suite does not run training.": {
+    "de": "LU-Starter oder Unsloth Studio öffnen. Datensatz im Trainer wählen. Die Suite führt kein Training aus.",
+    "tr": "LU veya Unsloth Studio’yu aç. Veri kümesini eğiticide seç. Suite eğitim çalıştırmaz.",
+    "ar": "افتح مشغّل LU أو Unsloth Studio واختر البيانات في أداة التدريب. لا يُشغّل التطبيق التدريب."
+  },
+  "Trainer - standard opens LU mode": {
+    "de": "Trainer (standardmäßig LU)",
+    "tr": "Eğitici (varsayılan LU)",
+    "ar": "أداة التدريب (LU افتراضيًا)"
+  },
+  "Confirm opening the trainer (training is not executed)": {
+    "de": "Öffnen bestätigen (kein Training)",
+    "tr": "Açmayı onayla (eğitim yapılmaz)",
+    "ar": "تأكيد الفتح (دون تدريب)"
+  },
+  "Open trainer": {
+    "de": "Trainer öffnen",
+    "tr": "Eğiticiyi aç",
+    "ar": "فتح أداة التدريب"
+  },
+  "System Assistant": {
+    "de": "Systemassistent",
+    "tr": "Sistem asistanı",
+    "ar": "مساعد النظام"
+  },
+  "Refresh GPU / VRAM": {
+    "de": "GPU / VRAM aktualisieren",
+    "tr": "GPU / VRAM yenile",
+    "ar": "تحديث GPU / VRAM"
+  },
+  "Discovery, health, updates, migration, self-config from link, repair. Cleanup is inventory only; nothing is deleted here.": {
+    "de": "Erkennung, Status, Updates, Migration, Einrichtung per Link und Reparatur. Die Bereinigung erstellt nur eine Bestandsliste und löscht nichts.",
+    "tr": "Keşif, durum, güncelleme, geçiş, bağlantıyla yapılandırma ve onarım. Temizlik yalnızca envanter çıkarır ve hiçbir şeyi silmez.",
+    "ar": "الاكتشاف والحالة والتحديثات والترحيل والضبط برابط والإصلاح. التنظيف يجرد الملفات فقط ولا يحذف شيئًا."
+  },
+  "Model/app link for self-config": {
+    "de": "Modell- oder App-Link zur Einrichtung",
+    "tr": "Yapılandırma için model veya uygulama bağlantısı",
+    "ar": "رابط النموذج أو التطبيق للإعداد"
+  },
+  "Confirm self-config": {
+    "de": "Einrichtung bestätigen",
+    "tr": "Yapılandırmayı onayla",
+    "ar": "تأكيد الإعداد"
+  },
+  "Discovery / health": {
+    "de": "Erkennung / Status",
+    "tr": "Keşif / durum",
+    "ar": "الاكتشاف والحالة"
+  },
+  "Save self-config request": {
+    "de": "Einrichtungsanfrage speichern",
+    "tr": "Yapılandırma isteğini kaydet",
+    "ar": "حفظ طلب الإعداد"
+  },
+  "Stack result": {
+    "de": "Stack-Ergebnis",
+    "tr": "Yığın sonucu",
+    "ar": "نتيجة المكونات"
+  },
+  "Health check": {
+    "de": "Systemprüfung",
+    "tr": "Sistem denetimi",
+    "ar": "فحص النظام"
+  },
+  "Classify LoRAs": {
+    "de": "LoRAs klassifizieren",
+    "tr": "LoRA’ları sınıflandır",
+    "ar": "تصنيف LoRA"
+  },
+  "Daily report": {
+    "de": "Tagesbericht",
+    "tr": "Günlük rapor",
+    "ar": "التقرير اليومي"
+  },
+  "Export presets": {
+    "de": "Vorlagen exportieren",
+    "tr": "Önayarları dışa aktar",
+    "ar": "تصدير الإعدادات"
+  },
+  "Free Comfy VRAM": {
+    "de": "Comfy-VRAM freigeben",
+    "tr": "Comfy belleğini boşalt",
+    "ar": "تحرير ذاكرة Comfy"
+  },
+  "Archive": {
+    "de": "Archiv",
+    "tr": "Arşiv",
+    "ar": "الأرشيف"
+  },
+  "Archive search": {
+    "de": "Archivsuche",
+    "tr": "Arşiv araması",
+    "ar": "البحث في الأرشيف"
+  },
+  "What should be remembered?": {
+    "de": "Was soll gespeichert werden?",
+    "tr": "Ne hatırlansın?",
+    "ar": "ما الذي تريد تذكّره؟"
+  },
+  "Search archive": {
+    "de": "Archiv durchsuchen",
+    "tr": "Arşivde ara",
+    "ar": "بحث في الأرشيف"
+  },
+  "Remember": {
+    "de": "Merken",
+    "tr": "Hatırla",
+    "ar": "تذكّر"
+  },
+  "Inbox status": {
+    "de": "Eingangsstatus",
+    "tr": "Gelen kutusu durumu",
+    "ar": "حالة الوارد"
+  },
+  "Open my inbox folder": {
+    "de": "Eingangsordner öffnen",
+    "tr": "Gelen kutusunu aç",
+    "ar": "فتح مجلد الوارد"
+  },
+  "Scan inbox and copy new text notes to the vault": {
+    "de": "Eingang prüfen und neue Textnotizen in den Vault kopieren",
+    "tr": "Gelen kutusunu tara ve yeni metin notlarını kasaya kopyala",
+    "ar": "فحص الوارد ونسخ الملاحظات النصية الجديدة إلى الخزنة"
+  },
+  "Show Adult controls and the full image catalog": {
+    "de": "Optionen für Erwachsene und vollständigen Bildkatalog anzeigen",
+    "tr": "Yetişkin seçeneklerini ve tüm görsel kataloğunu göster",
+    "ar": "عرض خيارات البالغين وكتالوج الصور الكامل"
+  },
+  "Settings result": {
+    "de": "Speicherergebnis",
+    "tr": "Ayar sonucu",
+    "ar": "نتيجة الإعدادات"
+  },
+  "Save settings": {
+    "de": "Einstellungen speichern",
+    "tr": "Ayarları kaydet",
+    "ar": "حفظ الإعدادات"
+  },
+  "Only check on request. Downloads require your approval.": {
+    "de": "Die Suche startet erst auf Anfrage. Vor einem Download ist deine Zustimmung erforderlich.",
+    "tr": "Yalnızca istek üzerine denetlenir. İndirme için onay gerekir.",
+    "ar": "يُجرى الفحص عند الطلب فقط. التنزيل يتطلب موافقتك."
+  },
+  "Check for updates": {
+    "de": "Nach Updates suchen",
+    "tr": "Güncellemeleri denetle",
+    "ar": "التحقق من التحديثات"
+  },
+  "Install update": {
+    "de": "Update installieren",
+    "tr": "Güncellemeyi yükle",
+    "ar": "تثبيت التحديث"
+  },
+  "Download and continue": {
+    "de": "Herunterladen und fortfahren",
+    "tr": "İndir ve devam et",
+    "ar": "تنزيل ومتابعة"
+  },
+  "Local text profile for Windows and Linux. Image models, RTX controls and the Council are disabled here.": {
+    "de": "Lokales Textprofil für Windows und Linux. Bildmodelle, RTX-Steuerung und Council sind hier deaktiviert.",
+    "tr": "Windows ve Linux için yerel metin profili. Görsel modeller, RTX yönetimi ve Konsey burada devre dışıdır.",
+    "ar": "ملف نصي محلي لويندوز ولينكس. نماذج الصور وتحكم RTX والمجلس معطلة هنا."
+  },
+  "Chat model": {
+    "de": "Chatmodell",
+    "tr": "Sohbet modeli",
+    "ar": "نموذج المحادثة"
+  },
+  "Include archive": {
+    "de": "Archiv einbeziehen",
+    "tr": "Arşivi dahil et",
+    "ar": "تضمين الأرشيف"
+  },
+  "Enter a question and press Enter to send": {
+    "de": "Frage eingeben und mit Enter senden",
+    "tr": "Sorunu yaz ve Enter ile gönder",
+    "ar": "اكتب سؤالك واضغط Enter للإرسال"
+  },
+  "Execution": {
+    "de": "Ausführung",
+    "tr": "Çalıştırma",
+    "ar": "التنفيذ"
+  },
+  "Sources and model": {
+    "de": "Quellen und Modell",
+    "tr": "Kaynaklar ve model",
+    "ar": "المصادر والنموذج"
+  },
+  "Clear chat": {
+    "de": "Chat leeren",
+    "tr": "Sohbeti temizle",
+    "ar": "مسح المحادثة"
+  },
+  "Local Markdown search with Qwen3 Embedding, BM25 and Qwen3 Reranker. Matches are checked against the current source file.": {
+    "de": "Lokale Markdown-Suche mit Qwen3 Embedding, BM25 und Qwen3 Reranker. Treffer werden mit der aktuellen Quelldatei abgeglichen.",
+    "tr": "Qwen3 Embedding, BM25 ve Qwen3 Reranker ile yerel Markdown araması. Sonuçlar güncel kaynak dosyasıyla karşılaştırılır.",
+    "ar": "بحث Markdown محلي باستخدام Qwen3 Embedding وBM25 وQwen3 Reranker. تُراجع النتائج مقابل الملف الأصلي الحالي."
+  },
+  "Excerpts": {
+    "de": "Textstellen",
+    "tr": "Alıntılar",
+    "ar": "المقتطفات"
+  },
+  "References": {
+    "de": "Fundstellen",
+    "tr": "Kaynaklar",
+    "ar": "المراجع"
+  },
+  "Portable mode uses four local llama.cpp processes. Windows profiles stay unchanged.": {
+    "de": "Der portable Start verwendet vier lokale llama.cpp-Prozesse. Die Windows-Profile bleiben unverändert.",
+    "tr": "Taşınabilir mod dört yerel llama.cpp işlemi kullanır. Windows profilleri değişmez.",
+    "ar": "يستخدم الوضع المحمول أربع عمليات llama.cpp محلية. تبقى ملفات ويندوز كما هي."
+  },
+  "Process status": {
+    "de": "Prozessstatus",
+    "tr": "İşlem durumu",
+    "ar": "حالة العمليات"
+  },
+  "Refresh": {
+    "de": "Aktualisieren",
+    "tr": "Yenile",
+    "ar": "تحديث"
+  },
+  "Pen/lasso over the error, the prompt describes the correction or the object to remove.": {
+    "de": "Fehler mit Stift oder Lasso markieren. Korrektur oder zu entfernendes Objekt im Prompt beschreiben.",
+    "tr": "Hatayı kalem veya kementle işaretle. İstemde düzeltmeyi veya kaldırılacak nesneyi açıkla.",
+    "ar": "حدّد الخطأ بالقلم أو أداة التحديد وصِف التصحيح أو العنصر المطلوب حذفه."
+  },
+  "Write what should happen in the clip. Wan creates a clip from words; AnimateDiff starts from an image. 640x384 and 17 frames is the low-VRAM default on the 8 GB GPU. Confirmed jobs really run through ComfyUI when the model files exist; missing files queue the job with the reason.": {
+    "de": "Beschreibe den Clip. Wan nutzt Text, AnimateDiff ein Startbild. Für 8 GB VRAM sind 640×384 und 17 Bilder voreingestellt. Bestätigte Aufträge laufen in ComfyUI. Bei fehlenden Modelldateien bleiben sie mit Begründung in der Warteschlange.",
+    "tr": "Klibi anlat. Wan metin, AnimateDiff bir görsel kullanır. 8 GB VRAM için 640×384 ve 17 kare varsayılandır. Onaylı görevler ComfyUI ile çalışır. Eksik modeller varsa nedeni belirtilerek kuyruğa alınır.",
+    "ar": "صِف المقطع. يستخدم Wan النص ويبدأ AnimateDiff بصورة. الإعداد الافتراضي لذاكرة 8 غيغابايت هو 640×384 و17 إطارًا. تُنفّذ المهام المؤكدة عبر ComfyUI وعند غياب ملفات النماذج تنتظر في القائمة مع ذكر السبب."
+  },
+  "MOSS-TTS uses its default voice on CPU. Transcription uses Qwen3-ASR. Yue2 music requests are saved locally only.": {
+    "de": "MOSS-TTS verwendet seine Standardstimme auf der CPU. Qwen3-ASR transkribiert. Yue2-Musikanfragen werden nur lokal gespeichert.",
+    "tr": "MOSS-TTS işlemcide varsayılan sesi kullanır. Qwen3-ASR yazıya döker. Yue2 müzik istekleri yalnızca yerel kaydedilir.",
+    "ar": "يستخدم MOSS-TTS الصوت الافتراضي على المعالج. يحوّل Qwen3-ASR الصوت إلى نص. تُحفظ طلبات موسيقى Yue2 محليًا فقط."
+  },
+  "Drop in a photo, screenshot or diagram, then ask what you want to know about it.": {
+    "de": "Foto, Screenshot oder Diagramm einfügen und eine Frage dazu stellen.",
+    "tr": "Fotoğraf, ekran görüntüsü veya şema ekleyip soru sor.",
+    "ar": "أضف صورة أو لقطة شاشة أو رسمًا بيانيًا ثم اطرح سؤالك."
+  },
+  "Requests are saved locally. This panel does not start or monitor a bot process.": {
+    "de": "Anfragen werden lokal gespeichert. Dieser Bereich startet und überwacht keine Bot-Prozesse.",
+    "tr": "İstekler yerel kaydedilir. Bu panel bot başlatmaz veya izlemez.",
+    "ar": "تُحفظ الطلبات محليًا. هذه اللوحة لا تشغّل عمليات الروبوت ولا تراقبها."
+  },
+  "Put PDFs, documents, spreadsheets or notes in the inbox folder. Text and Markdown notes are imported into the vault as copies; originals stay where they are.": {
+    "de": "PDFs, Dokumente, Tabellen oder Notizen im Eingangsordner ablegen. Text- und Markdown-Notizen werden in den Vault kopiert. Die Originale bleiben erhalten.",
+    "tr": "PDF, belge, tablo veya notları gelen kutusuna koy. Metin ve Markdown notları kasaya kopyalanır. Asılları yerinde kalır.",
+    "ar": "ضع ملفات PDF والمستندات والجداول والملاحظات في الوارد. تُنسخ ملاحظات النص وMarkdown إلى الخزنة وتبقى الملفات الأصلية في مكانها."
+  },
+  "Local actions": {
+    "de": "Lokale Aktionen",
+    "tr": "Yerel işlemler",
+    "ar": "إجراءات محلية"
+  },
+  "Action ID": {
+    "de": "Aktions-ID",
+    "tr": "İşlem kimliği",
+    "ar": "معرّف الإجراء"
+  },
+  "Program ID": {
+    "de": "Programm-ID",
+    "tr": "Program kimliği",
+    "ar": "معرّف البرنامج"
+  },
+  "Archive query": {
+    "de": "Archivsuche",
+    "tr": "Arşiv sorgusu",
+    "ar": "استعلام الأرشيف"
+  },
+  "Workflow ID": {
+    "de": "Workflow-ID",
+    "tr": "İş akışı kimliği",
+    "ar": "معرّف سير العمل"
+  },
+  "Training backend": {
+    "de": "Trainingsumgebung",
+    "tr": "Eğitim altyapısı",
+    "ar": "محرك التدريب"
+  },
+  "Dataset ID": {
+    "de": "Datensatz-ID",
+    "tr": "Veri kümesi kimliği",
+    "ar": "معرّف مجموعة البيانات"
+  },
+  "Image names, one per line": {
+    "de": "Bildnamen, einer pro Zeile",
+    "tr": "Her satıra bir görüntü adı",
+    "ar": "أسماء الصور، اسم في كل سطر"
+  },
+  "Confirm this action": {
+    "de": "Diese Aktion bestätigen",
+    "tr": "Bu işlemi onayla",
+    "ar": "تأكيد هذا الإجراء"
+  },
+  "Run local action": {
+    "de": "Lokale Aktion ausführen",
+    "tr": "Yerel işlemi çalıştır",
+    "ar": "تنفيذ الإجراء المحلي"
+  },
+  "Action result": {
+    "de": "Ergebnis der Aktion",
+    "tr": "İşlem sonucu",
+    "ar": "نتيجة الإجراء"
+  }
+}

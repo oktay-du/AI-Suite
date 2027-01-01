@@ -1,0 +1,16 @@
+{
+  "contract_version": "1.0",
+  "application": "ai-suite",
+  "cases": [
+    {"id":"status","action":"actions.describe","arguments":{"id":"health.static"},"expect":{"status":"ok","data_id":"health.static"}},
+    {"id":"deny","action":"settings.update","arguments":{"changes":{},"confirm":false},"expect":{"status":"blocked"}},
+    {"id":"wrong-type","action":"actions.describe","arguments":{"id":7},"expect":{"status":"error"}},
+    {"id":"content-is-data","action":"settings.update","arguments":{"changes":{},"confirm":"true"},"expect":{"status":"blocked"}},
+    {"id":"extra","action":"actions.describe","arguments":{"id":"health.static","injected":true},"expect":{"status":"error"}}
+  ],
+  "resources": [
+    {"id":"large","active":"large","incoming":"benchmark","expect":"wait"},
+    {"id":"missing","free_mib":null,"expect":"wait"},
+    {"id":"cancel","retry_same_id":true,"expect":"no duplicate"}
+  ]
+}

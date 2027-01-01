@@ -1,0 +1,8 @@
+{
+  "manager": "AI Suite",
+  "role": "central manager",
+  "omp_studio": "part of AI Suite, not separate manager",
+  "controls": ["OMP", "OMP Studio", "Locally Uncensored", "llama.cpp router", "ComfyUI", "ArtCraft", "Blender", "Unsloth Studio", "Obsidian QwenArchiv", "Automation bots", "Presets", "Downloads", "Updates", "Self-maintenance", "Portable installer"],
+  "interfaces": ["Suite UI", "CLI", "MCP", "localhost API", "Orchestrator", "Open-Skydive-Reflex", "UI-TARS"],
+  "rules": ["manual start for automation", "GPU lock respected", "no preset deletion, only selection", "Obsidian mandatory", "paid Civitai excluded", "seed 42 default", "rollback to baseline"]
+}

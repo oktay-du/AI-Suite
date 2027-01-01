@@ -1,0 +1,14 @@
+{
+  "name": "Unsloth Studio",
+  "root": "%USERPROFILE%\\.unsloth\\studio",
+  "version_recorded": "2026.12.14",
+  "python": "3.13.18",
+  "torch": "cu130",
+  "port_inferred": 8888,
+  "api_status": "routes/auth unverified, verify before use",
+  "suite": {"tab": "Programs/Trainer", "actions": ["unsloth_status", "unsloth_open", "unsloth_trainer_options", "unsloth_dataset_prepare", "unsloth_train_plan", "unsloth_export_plan"], "manual_start_only": true, "gpu_lock_blocks_training": true},
+  "orchestrator": {"tasks": ["character_training", "lora_training", "dataset_curation", "model_export"], "preset_variants": ["unsloth_train_low_ram", "unsloth_train_quality", "unsloth_export_gguf", "unsloth_export_safetensors"]},
+  "cli_mcp_api": {"cli": "suite-core.py unsloth-status --json", "mcp_tool": "suite_unsloth_status", "api": "/api/actions/unsloth_status", "planned_until_verified": true},
+  "trainer_options": {"methods": ["LoRA", "QLoRA", "full_finetune_plan_only"], "targets": ["character", "style", "anatomy_support", "prompt_adherence"], "seed": 42, "output": "trained files enter character catalog with age 18-99 unknown until verified"},
+  "bench": {"status": "pending", "metrics": ["load_s", "vram_used_mib", "ram_used_mib", "train_step_s", "export_size_gb", "quality_seed42"]}
+}

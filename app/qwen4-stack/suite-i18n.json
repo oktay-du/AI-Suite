@@ -1,0 +1,234 @@
+{
+  "ai_language": "en",
+  "api_language": "en",
+  "cli_language": "en",
+  "code_language": "en",
+  "default_ui_language": "en",
+  "mcp_language": "en",
+  "policy": "English is the source language for code, comments, identifiers, UI source strings, AI instructions, MCP, CLI and API. German, Turkish, Persian, Arabic and other languages are translations only. Chat replies follow the language of the latest user message. Source documents and books keep their original language.",
+  "schema": 1,
+  "source_language": "en",
+  "strings": {
+    "action_registry": {
+      "de": "Aktionsregistry: UI, CLI, MCP und geplante API",
+      "en": "Action registry: UI, CLI, MCP and planned API",
+      "tr": "Eylem kaydı · Arayüz, CLI, MCP ve planlanan API",
+      "ar": "سجل الإجراءات للواجهة وCLI وMCP وواجهة API المخطط لها"
+    },
+    "capability_matrix": {
+      "de": "Fähigkeits- und Abnahmematrix",
+      "en": "Capability and acceptance matrix",
+      "tr": "Yetenek ve kabul matrisi",
+      "ar": "مصفوفة القدرات والقبول"
+    },
+    "character_selection": {
+      "de": "Charakterauswahl",
+      "en": "Character selection",
+      "tr": "Karakter seçimi",
+      "ar": "اختيار الشخصية"
+    },
+    "character_trainer": {
+      "de": "Charakter-Trainer",
+      "en": "Character trainer",
+      "tr": "Karakter eğiticisi",
+      "ar": "مدرب الشخصية"
+    },
+    "fix_title": {
+      "de": "Fehler markieren und korrigieren",
+      "en": "Mark and correct errors",
+      "tr": "Hataları işaretle ve düzelt",
+      "ar": "تحديد الأخطاء وتصحيحها"
+    },
+    "gpu_lock": {
+      "de": "GPU-Sperre",
+      "en": "GPU lock",
+      "tr": "GPU kilidi",
+      "ar": "قفل GPU"
+    },
+    "program_and_profile_tree": {
+      "de": "Programm- und Profilbaum",
+      "en": "Program and profile tree",
+      "tr": "Program ve profil ağacı",
+      "ar": "شجرة البرامج والملفات الشخصية"
+    },
+    "programs": {
+      "ar": "البرامج",
+      "de": "Programme",
+      "en": "Programs",
+      "fa": "برنامه‌ها",
+      "tr": "Programlar"
+    },
+    "reload_program_tree": {
+      "de": "Programmbaum neu lesen",
+      "en": "Reload program tree",
+      "tr": "Program ağacını yeniden yükle",
+      "ar": "إعادة تحميل شجرة البرامج"
+    },
+    "settings_read_only": {
+      "de": "Suite-Einstellungen (nur lesen)",
+      "en": "Suite settings (read only)",
+      "tr": "Suite ayarları (salt okunur)",
+      "ar": "إعدادات التطبيق (للقراءة فقط)"
+    },
+    "tags_and_characters": {
+      "de": "Tags und Charaktere",
+      "en": "Tags and characters",
+      "tr": "Etiketler ve karakterler",
+      "ar": "الوسوم والشخصيات"
+    },
+    "train_character": {
+      "de": "Charakter trainieren",
+      "en": "Train character",
+      "tr": "Karakteri eğit",
+      "ar": "تدريب الشخصية"
+    }
+  },
+  "translation_languages": [
+    "de",
+    "tr",
+    "fa",
+    "ar"
+  ],
+  "labels": {
+    "Programs": {
+      "en": "Programs",
+      "de": "Programme",
+      "tr": "Programlar",
+      "fa": "برنامه‌ها",
+      "ar": "البرامج"
+    },
+    "Tags": {
+      "en": "Tags",
+      "de": "Tags",
+      "tr": "Etiketler",
+      "fa": "برچسب‌ها",
+      "ar": "الوسوم"
+    },
+    "Stack": {
+      "en": "Stack",
+      "de": "Stack",
+      "tr": "Yığın",
+      "fa": "پشته",
+      "ar": "المكدس"
+    },
+    "Fix": {
+      "en": "Fix",
+      "de": "Korrektur",
+      "tr": "Düzeltme",
+      "fa": "اصلاح",
+      "ar": "إصلاح"
+    },
+    "Save settings": {
+      "en": "Save settings",
+      "de": "Einstellungen speichern",
+      "tr": "Ayarları kaydet",
+      "fa": "ذخیره تنظیمات",
+      "ar": "حفظ الإعدادات"
+    },
+    "Character selection": {
+      "en": "Character selection",
+      "de": "Charakterauswahl",
+      "tr": "Karakter seçimi",
+      "fa": "انتخاب شخصیت",
+      "ar": "اختيار الشخصية"
+    },
+    "Character trainer": {
+      "en": "Character trainer",
+      "de": "Charakter-Trainer",
+      "tr": "Karakter eğitmeni",
+      "fa": "مربی شخصیت",
+      "ar": "مدرب الشخصية"
+    },
+    "Train character": {
+      "en": "Train character",
+      "de": "Charakter trainieren",
+      "tr": "Karakter eğit",
+      "fa": "آموزش شخصیت",
+      "ar": "تدريب الشخصية"
+    },
+    "GPU lock": {
+      "en": "GPU lock",
+      "de": "GPU-Sperre",
+      "tr": "GPU kilidi",
+      "fa": "قفل GPU",
+      "ar": "قفل GPU"
+    },
+    "Program and profile tree": {
+      "en": "Program and profile tree",
+      "de": "Programm- und Profilbaum",
+      "tr": "Program ve profil ağacı",
+      "fa": "درخت برنامه و پروفایل",
+      "ar": "شجرة البرامج والملفات"
+    },
+    "Action registry": {
+      "en": "Action registry",
+      "de": "Aktionsregistry",
+      "tr": "Eylem kaydı",
+      "fa": "ثبت اقدامات",
+      "ar": "سجل الإجراءات"
+    },
+    "Capability and acceptance matrix": {
+      "en": "Capability and acceptance matrix",
+      "de": "Fähigkeits- und Abnahmematrix",
+      "tr": "Yetenek ve kabul matrisi",
+      "fa": "ماتریس قابلیت و پذیرش",
+      "ar": "مصفوفة القدرات والقبول"
+    },
+    "Suite settings": {
+      "en": "Suite settings",
+      "de": "Suite-Einstellungen",
+      "tr": "Suite ayarları",
+      "fa": "تنظیمات Suite",
+      "ar": "إعدادات Suite"
+    },
+    "UI language (translation)": {
+      "en": "UI language (translation)",
+      "de": "UI-Sprache (Übersetzung)",
+      "tr": "Arayüz dili (çeviri)",
+      "fa": "زبان رابط کاربری (ترجمه)",
+      "ar": "لغة الواجهة (ترجمة)"
+    },
+    "Theme": {
+      "en": "Theme",
+      "de": "Thema",
+      "tr": "Tema",
+      "fa": "تم",
+      "ar": "السمة"
+    },
+    "Density": {
+      "en": "Density",
+      "de": "Dichte",
+      "tr": "Yoğunluk",
+      "fa": "تراکم",
+      "ar": "الكثافة"
+    },
+    "Font scale": {
+      "en": "Font scale",
+      "de": "Schriftgröße",
+      "tr": "Yazı ölçeği",
+      "fa": "مقیاس قلم",
+      "ar": "حجم الخط"
+    },
+    "Export presets": {
+      "en": "Export presets",
+      "de": "Presets exportieren",
+      "tr": "Ön ayarları dışa aktar",
+      "fa": "برون‌بری پیش‌تنظیم‌ها",
+      "ar": "تصدير الإعدادات المسبقة"
+    },
+    "Import presets": {
+      "en": "Import presets",
+      "de": "Presets importieren",
+      "tr": "Ön ayarları içe aktar",
+      "fa": "درون‌بری پیش‌تنظیم‌ها",
+      "ar": "استيراد الإعدادات المسبقة"
+    },
+    "Reload program tree": {
+      "en": "Reload program tree",
+      "de": "Programmbaum neu lesen",
+      "tr": "Program ağacını yeniden oku",
+      "fa": "خواندن دوباره درخت برنامه",
+      "ar": "إعادة قراءة شجرة البرامج"
+    }
+  }
+}

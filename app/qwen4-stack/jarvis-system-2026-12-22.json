@@ -1,0 +1,14 @@
+{
+  "name": "Jarvis System",
+  "hub": "AI Suite",
+  "role": "central manager and always-on assistant",
+  "chat": {"small_chat": true, "orchestrates": true, "routes": true, "popup_always_on": true, "visualization": ["status ring", "active jobs", "ETA", "GPU/RAM", "tool recommendation", "memory hits"]},
+  "model": {"device": "iGPU Vulkan1 or CPU", "router": "BotPsy-0.8B", "small_chat": "Qwen3.5-2B-Vision-Heretic", "escalation": "Qwen4-35B-A3B via orchestrator auto", "llama_cpp_address": "http://127.0.0.1:8080/v1", "orchestrator_address": "http://127.0.0.1:8091/v1", "model_name": "auto"},
+  "capabilities": ["status", "ETA", "cancel job", "pause/resume where supported", "open tool", "recommend tool", "run Suite action", "MCP", "CLI", "API", "memory recall", "archive search"],
+  "examples": ["Bildgenerierung laeuft noch, ca. 15 Minuten", "Brich es ab -> cancel current job", "Coding/Workspace -> OMP Studio oeffnen", "Bild -> AI Suite/ComfyUI", "3D -> Blender/ArtCraft TextureCraft MaterialCraft SolidCraft", "Training -> Unsloth"],
+  "tools": {"coding_workspace": "OMP Studio", "chat_modes": ["OMP", "Locally Uncensored"], "image": ["AI Suite", "ComfyUI"], "media": ["ArtCraft"], "3d": ["Blender 5.3 newest", "TextureCraft", "MaterialCraft", "SolidCraft"], "training": ["Unsloth Studio"], "memory": ["mnemopi", "Obsidian QwenArchiv"]},
+  "memory": {"universal": true, "long_term": "Obsidian QwenArchiv", "archive": "C:\\AI\\archiv", "vault": "%USERPROFILE%\\Obsidian\\QwenArchiv", "mandatory": true},
+  "control": {"from_everywhere": true, "via": ["Suite UI", "CLI", "MCP", "localhost API", "llama.cpp address", "orchestrator auto", "Skydive", "UI-TARS"], "gpu_lock_respected": true, "manual_start_automation": true, "never_auto_cancel_without_user": true},
+  "extensible": true,
+  "registration": "new tools register actions, presets, Obsidian note, CLI/MCP/API parity"
+}

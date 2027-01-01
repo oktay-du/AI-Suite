@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "language": "en",
+  "ui_language": "en",
+  "source_language": "en",
+  "ai_language": "en",
+  "mcp_language": "en",
+  "code_language": "en",
+  "api_language": "en",
+  "cli_language": "en",
+  "audit_log": true,
+  "audit_include_content": false,
+  "confirm_gpu_actions": true,
+  "confirm_program_control": true,
+  "warn_open_processes": true,
+  "mode_switch_policy": "manual",
+  "qwen4_idle_seconds": 60,
+  "translation_languages": [
+    "de",
+    "tr",
+    "ar",
+    "fa"
+  ]
+}

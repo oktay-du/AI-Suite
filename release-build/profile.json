@@ -1,0 +1,40 @@
+{
+  "Id": "suite",
+  "Name": "AI Suite",
+  "Version": "1.5.5",
+  "Folder": "C:\\AI",
+  "Entry": "AI-Suite.exe",
+  "Licenses": [
+    "LICENSE",
+    "NOTICE.md",
+    "THIRD_PARTY.md",
+    ".suite-runtime-31411/Scripts/LICENSE.txt"
+  ],
+  "Preserve": [
+    "qwen4-stack/suite-settings.json",
+    "qwen4-stack/suite-devices.local.json",
+    "qwen4-stack/suite-runtime-mode.json",
+    "qwen4-stack/verified-qwen-task-profiles.json",
+    "models",
+    ".venv",
+    "qwen4-stack/artcraft-integration-2026-12-22.json",
+    "qwen4-stack/blender-integration-2026-12-22.json",
+    "qwen4-stack/comfyui-improvements-2026-12-22.json",
+    "qwen4-stack/feed-presets-2026-12-22.json",
+    "qwen4-stack/jarvis-system-2026-12-22.json",
+    "qwen4-stack/preset-registry-2026-12-22.json",
+    "qwen4-stack/suite-manager-2026-12-22.json",
+    "qwen4-stack/suite-runtime-actions-2026-12-22.json",
+    "qwen4-stack/suite-tree-strategy-2026-12-22.json",
+    "qwen4-stack/unsloth-integration-2026-12-22.json",
+    "AI-Suite-AnimateDiff-Starting-Image.json",
+    "qwen4-stack/orchestrator-spec.yml",
+    "qwen4-stack/program-registry.json",
+    "config",
+    "qwen4-stack/classify-loras.py",
+    "qwen4-stack/daily-report.py"
+  ],
+  "AllowMove": false,
+  "Components": null,
+  "BuildRevision": 3
+}

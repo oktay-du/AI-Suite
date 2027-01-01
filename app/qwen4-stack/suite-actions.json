@@ -1,0 +1,2770 @@
+{
+  "actions": [
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed_static_only",
+      "id": "health.static",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/health.static",
+        "cli": "--cli health",
+        "mcp": "health",
+        "ui": "Stack > Health check"
+      },
+      "safety": "static_read",
+      "title": "Static health"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "gpu.lock.read",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/gpu.lock.read",
+        "cli": "--cli lock",
+        "mcp": "gpu_lock",
+        "ui": "Programs"
+      },
+      "safety": "static_read",
+      "title": "Read GPU lock"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "programs.tree",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/programs.tree",
+        "cli": "--cli programs",
+        "mcp": "program_tree",
+        "ui": "Programs"
+      },
+      "safety": "static_read",
+      "title": "Read program tree"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "llama.profiles.read",
+      "input_schema": {
+        "properties": {
+          "profile": {
+            "default": "omp",
+            "enum": [
+              "omp",
+              "lu"
+            ],
+            "type": "string"
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/llama.profiles.read",
+        "cli": "--cli profiles --text omp|lu",
+        "mcp": "llama_profiles",
+        "ui": "Programs > profile"
+      },
+      "safety": "static_read",
+      "title": "Read llama.cpp profile"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "actions.list",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/actions.list",
+        "cli": "--cli actions",
+        "mcp": "list_actions",
+        "ui": "Programs"
+      },
+      "safety": "static_read",
+      "title": "List actions"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "actions.describe",
+      "input_schema": {
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/actions.describe",
+        "cli": "--cli action --text <id>",
+        "mcp": "describe_action",
+        "ui": "planned"
+      },
+      "safety": "static_read",
+      "title": "Describe one action"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "settings.read",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/settings.read",
+        "cli": "--cli settings",
+        "mcp": "settings_read",
+        "ui": "Programs"
+      },
+      "safety": "static_read",
+      "title": "Read Suite settings"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "capabilities.read",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/capabilities.read",
+        "cli": "--cli capabilities",
+        "mcp": "capabilities",
+        "ui": "Programs"
+      },
+      "safety": "static_read",
+      "title": "Read capability and acceptance matrix"
+    },
+    {
+      "confirmation": "explicit_user_action",
+      "gpu_lock": "blocked",
+      "id": "chat.ask",
+      "input_schema": {
+        "properties": {
+          "prompt": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "prompt"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/chat.ask",
+        "cli": "--cli chat --text <prompt>",
+        "mcp": "chat",
+        "ui": "Chat/Stack"
+      },
+      "safety": "gpu_heavy",
+      "title": "Ask orchestrator"
+    },
+    {
+      "confirmation": "explicit_user_action",
+      "gpu_lock": "blocked",
+      "id": "archive.search",
+      "input_schema": {
+        "properties": {
+          "query": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/archive.search",
+        "cli": "--cli search --text <query>",
+        "mcp": "archive_search",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "gpu_heavy",
+      "title": "Hybrid archive search",
+      "status": "local_adapter"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "image.presets.list",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/image.presets.list",
+        "cli": "--cli presets",
+        "mcp": "chain_presets",
+        "ui": "Stack"
+      },
+      "safety": "static_read",
+      "title": "List image chain presets"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed",
+      "id": "image.models.list",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/image.models.list",
+        "cli": "--cli models",
+        "mcp": "list_models",
+        "ui": "Images & Chains"
+      },
+      "safety": "static_read",
+      "title": "List core image bases"
+    },
+    {
+      "confirmation": "explicit_confirmation",
+      "gpu_lock": "blocked",
+      "id": "image.chain.run",
+      "input_schema": {
+        "properties": {
+          "preset": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "preset",
+          "confirm"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/image.chain.run",
+        "cli": "--cli chain --text <preset> --confirm",
+        "mcp": "run_chain",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "gpu_heavy",
+      "title": "Run image chain preset",
+      "status": "local_adapter"
+    },
+    {
+      "confirmation": "explicit_user_action",
+      "gpu_lock": "blocked",
+      "id": "comfy.free",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/comfy.free",
+        "cli": "--cli free",
+        "mcp": "comfy_free",
+        "ui": "Stack/System"
+      },
+      "safety": "gpu_heavy",
+      "title": "Free ComfyUI VRAM"
+    },
+    {
+      "confirmation": "explicit_user_action",
+      "gpu_lock": "blocked_during_quantization",
+      "id": "lora.classify",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/lora.classify",
+        "cli": "--cli classify",
+        "mcp": "classify_loras",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "static_read",
+      "title": "Classify LoRAs",
+      "status": "local_adapter"
+    },
+    {
+      "confirmation": "explicit_user_action",
+      "gpu_lock": "blocked_during_quantization",
+      "id": "report.daily",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/report.daily",
+        "cli": "--cli report",
+        "mcp": "daily_report",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "static_read",
+      "title": "Daily report",
+      "status": "local_adapter"
+    },
+    {
+      "confirmation": "none",
+      "gpu_lock": "allowed_config_only",
+      "id": "tags.build",
+      "input_schema": {
+        "properties": {
+          "characters": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "tags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/tags.build",
+        "cli": "--cli tags --text <prompt> --tags <csv> --characters <csv>",
+        "mcp": "tags_build",
+        "ui": "Tags"
+      },
+      "safety": "static_read",
+      "title": "Build tag chain configuration"
+    },
+    {
+      "confirmation": "explicit_confirmation",
+      "gpu_lock": "blocked",
+      "id": "character.train",
+      "input_schema": {
+        "properties": {
+          "backend": {
+            "enum": [
+              "unsloth",
+              "locally_uncensored"
+            ],
+            "type": "string"
+          },
+          "images": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "name": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "name",
+          "images",
+          "confirm"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/character.train",
+        "cli": "--cli character-train --text <json> --confirm",
+        "mcp": "train_character",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "gpu_heavy",
+      "status": "local_adapter",
+      "title": "Train character LoRA"
+    },
+    {
+      "confirmation": "explicit_confirmation",
+      "gpu_lock": "blocked",
+      "id": "unsloth.api.verify",
+      "input_schema": {
+        "properties": {
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "confirm"
+        ]
+      },
+      "interfaces": {
+        "api": "POST /actions/unsloth.api.verify",
+        "cli": "--cli unsloth-api-verify --confirm",
+        "mcp": "verify_unsloth_api",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "program_control",
+      "status": "local_adapter",
+      "title": "Verify Unsloth API"
+    },
+    {
+      "confirmation": "explicit_confirmation",
+      "gpu_lock": "blocked_for_gpu_programs",
+      "id": "program.start",
+      "input_schema": {
+        "properties": {
+          "program_id": {
+            "type": "string",
+            "enum": [
+              "omp-studio",
+              "locally-uncensored",
+              "comfyui",
+              "unsloth-studio"
+            ]
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "program_id",
+          "confirm"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/program.start",
+        "cli": "--cli program-start --text <program_id> --confirm",
+        "mcp": "program_start",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "program_control",
+      "status": "local_adapter",
+      "title": "Start a registered program"
+    },
+    {
+      "confirmation": "explicit_confirmation",
+      "gpu_lock": "blocked_for_gpu_programs",
+      "id": "program.stop",
+      "input_schema": {
+        "properties": {
+          "program_id": {
+            "type": "string",
+            "enum": [
+              "omp-studio",
+              "locally-uncensored",
+              "comfyui",
+              "unsloth-studio"
+            ]
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "program_id",
+          "confirm"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "interfaces": {
+        "api": "POST /actions/program.stop",
+        "cli": "--cli program-stop --text <program_id> --confirm",
+        "mcp": "program_stop",
+        "ui": "Programs > Local actions"
+      },
+      "safety": "program_control",
+      "status": "local_adapter",
+      "title": "Stop a registered program"
+    },
+    {
+      "id": "translations.read",
+      "title": "Read translation registry",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli translations",
+        "mcp": "translations_read",
+        "api": "POST /actions/translations.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "openapi.read",
+      "title": "Read planned OpenAPI contract",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli openapi",
+        "mcp": "openapi_read",
+        "api": "GET /openapi.json"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed",
+      "status": "api_implemented_not_started"
+    },
+    {
+      "id": "settings.update",
+      "title": "Update Suite settings",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Programs > Settings",
+        "cli": "--cli settings-set --text <json> --confirm",
+        "mcp": "settings_update",
+        "api": "POST /actions/settings.update"
+      },
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "changes",
+          "confirm"
+        ],
+        "properties": {
+          "changes": {
+            "type": "object"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "characters.list",
+      "title": "List trained character files",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli characters",
+        "mcp": "characters_list",
+        "api": "POST /actions/characters.list"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "country": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "image.presets.export",
+      "title": "Export chain presets",
+      "safety": "static_read",
+      "confirmation": "explicit_user_action",
+      "interfaces": {
+        "ui": "Stack",
+        "cli": "--cli presets-export",
+        "mcp": "presets_export",
+        "api": "POST /actions/image.presets.export"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "filename": {
+            "type": "string",
+            "default": "chain-presets.json"
+          },
+          "presets": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "image.presets.import",
+      "title": "Import chain presets",
+      "safety": "static_read",
+      "confirmation": "explicit_user_action",
+      "interfaces": {
+        "ui": "Stack",
+        "cli": "--cli presets-import",
+        "mcp": "presets_import",
+        "api": "POST /actions/image.presets.import"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "filename": {
+            "type": "string",
+            "default": "chain-presets.json"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "tags.catalog",
+      "title": "List tag catalog",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli tags-catalog",
+        "mcp": "tags_catalog",
+        "api": "POST /actions/tags.catalog"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "self_config.plan",
+      "title": "Plan self-configuration from a link",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli self-config --text <url>",
+        "mcp": "self_config_plan",
+        "api": "POST /actions/self_config.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "url"
+        ],
+        "properties": {
+          "url": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "trainer.dataset.check",
+      "title": "Check character trainer dataset",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli trainer-check --text <folder>",
+        "mcp": "trainer_dataset_check",
+        "api": "POST /actions/trainer.dataset.check"
+      },
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "folder"
+        ],
+        "properties": {
+          "folder": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "programs.control.plan",
+      "title": "Plan program control",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli program-plan --text <program:action>",
+        "mcp": "program_control_plan",
+        "api": "POST /actions/programs.control.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "program",
+          "action",
+          "confirm"
+        ],
+        "properties": {
+          "program": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "start",
+              "stop",
+              "restart",
+              "status"
+            ]
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "plan_allowed_execution_blocked"
+    },
+    {
+      "id": "runtime.acceptance.plan",
+      "title": "Runtime acceptance plan",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli runtime-plan",
+        "mcp": "runtime_acceptance_plan",
+        "api": "POST /actions/runtime.acceptance.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "audit.read",
+      "title": "Read content-free audit log",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli audit",
+        "mcp": "audit_read",
+        "api": "POST /actions/audit.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "default": 50
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "maintenance.plan",
+      "title": "Maintenance plan",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli maintenance-plan",
+        "mcp": "maintenance_plan",
+        "api": "POST /actions/maintenance.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "lustify.bench.plan",
+      "title": "Lustify bench plan",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli lustify-plan",
+        "mcp": "lustify_bench_plan",
+        "api": "POST /actions/lustify.bench.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "backup.plan",
+      "title": "Backup and restore plan",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli backup-plan",
+        "mcp": "backup_plan",
+        "api": "POST /actions/backup.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "diagnostics.read",
+      "title": "Read diagnostics inventory",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli diagnostics",
+        "mcp": "diagnostics_read",
+        "api": "POST /actions/diagnostics.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "settings.export",
+      "title": "Export Suite settings",
+      "safety": "static_read",
+      "confirmation": "explicit_user_action",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli settings-export",
+        "mcp": "settings_export",
+        "api": "POST /actions/settings.export"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "filename": {
+            "type": "string",
+            "default": "suite-settings-export.json"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "settings.import",
+      "title": "Import Suite settings",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli settings-import --confirm",
+        "mcp": "settings_import",
+        "api": "POST /actions/settings.import"
+      },
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "confirm"
+        ],
+        "properties": {
+          "filename": {
+            "type": "string",
+            "default": "suite-settings-export.json"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "version.read",
+      "title": "Read Suite version",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli version",
+        "mcp": "version_read",
+        "api": "POST /actions/version.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "system.summary",
+      "title": "Read system summary",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli summary",
+        "mcp": "system_summary",
+        "api": "POST /actions/system.summary"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "changelog.read",
+      "title": "Read Suite changelog",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli changelog",
+        "mcp": "changelog_read",
+        "api": "POST /actions/changelog.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "open.items.read",
+      "title": "Read open items",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli open-items",
+        "mcp": "open_items_read",
+        "api": "POST /actions/open.items.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "acceptance.checklist",
+      "title": "Read acceptance checklist",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli checklist",
+        "mcp": "acceptance_checklist",
+        "api": "POST /actions/acceptance.checklist"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.switch.plan",
+      "title": "Plan AI mode switch",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-plan --text omp|lu|stop",
+        "mcp": "mode_switch_plan",
+        "api": "POST /actions/mode.switch.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "omp",
+              "lu",
+              "stop"
+            ]
+          },
+          "trigger": {
+            "type": "string",
+            "enum": [
+              "manual",
+              "automatic"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.switch",
+      "title": "Switch AI mode",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation_and_process_warning",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-switch --text omp|lu|stop --confirm",
+        "mcp": "mode_switch",
+        "api": "POST /actions/mode.switch"
+      },
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "mode",
+          "confirm"
+        ],
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "omp",
+              "lu",
+              "stop"
+            ]
+          },
+          "trigger": {
+            "type": "string",
+            "enum": [
+              "manual",
+              "automatic"
+            ]
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "blocked"
+    },
+    {
+      "id": "router.check",
+      "title": "Check router models and scheduled tasks",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli router-check --text omp|lu",
+        "mcp": "router_check",
+        "api": "POST /actions/router.check"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "omp",
+              "lu"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "processes.check",
+      "title": "Check open AI processes",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli processes",
+        "mcp": "processes_check",
+        "api": "POST /actions/processes.check"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.auto.recommend",
+      "title": "Recommend automatic AI mode",
+      "safety": "static_read",
+      "confirmation": "none_for_recommendation",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-auto --text <task>",
+        "mcp": "mode_auto_recommend",
+        "api": "POST /actions/mode.auto.recommend"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "task": {
+            "type": "string"
+          },
+          "app": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "scheduled.tasks.check",
+      "title": "Check scheduled AI tasks",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli scheduled-tasks",
+        "mcp": "scheduled_tasks_check",
+        "api": "POST /actions/scheduled.tasks.check"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "notification.plan",
+      "title": "Plan Suite notification popup",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli notification-plan --text <event>",
+        "mcp": "notification_plan",
+        "api": "POST /actions/notification.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "event": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.state.read",
+      "title": "Read AI mode state",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-state",
+        "mcp": "mode_state_read",
+        "api": "POST /actions/mode.state.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.history.read",
+      "title": "Read AI mode switch history",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-history",
+        "mcp": "mode_history_read",
+        "api": "POST /actions/mode.history.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "default": 20
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.health.gate",
+      "title": "Read AI mode health gate",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-health --text omp|lu|stop",
+        "mcp": "mode_health_gate",
+        "api": "POST /actions/mode.health.gate"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "omp",
+              "lu",
+              "stop"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.rollback.plan",
+      "title": "Plan AI mode rollback",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-rollback --text omp:lu",
+        "mcp": "mode_rollback_plan",
+        "api": "POST /actions/mode.rollback.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "previous_mode": {
+            "type": "string"
+          },
+          "failed_mode": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "mode.preflight",
+      "title": "Preflight AI mode switch",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Programs",
+        "cli": "--cli mode-preflight --text omp|lu|stop",
+        "mcp": "mode_preflight",
+        "api": "POST /actions/mode.preflight"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "omp",
+              "lu",
+              "stop"
+            ]
+          },
+          "trigger": {
+            "type": "string",
+            "enum": [
+              "manual",
+              "automatic"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "tags.package.plan",
+      "title": "Plan tag package and modules",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli tags-package --tags gape vag,wet",
+        "mcp": "tags_package_plan",
+        "api": "POST /actions/tags.package.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "tags": {
+            "type": "array"
+          },
+          "characters": {
+            "type": "array"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "selected_modules": {
+            "type": "array"
+          },
+          "deselected_modules": {
+            "type": "array"
+          },
+          "override_conflicts": {
+            "type": "boolean"
+          },
+          "sliders": {
+            "type": "object"
+          },
+          "country": {
+            "type": "string"
+          },
+          "country_mix": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "tags.obsidian.discover",
+      "title": "Discover new tags from Obsidian models",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli tags-discover",
+        "mcp": "tags_obsidian_discover",
+        "api": "POST /actions/tags.obsidian.discover"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "tags.learning.plan",
+      "title": "Plan idle tag-chain learning",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli tags-learning",
+        "mcp": "tags_learning_plan",
+        "api": "POST /actions/tags.learning.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "tags": {
+            "type": "array"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "tags.memory.read",
+      "title": "Read learned tag-chain presets",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli tags-memory",
+        "mcp": "tags_memory_read",
+        "api": "POST /actions/tags.memory.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "tags.interactions",
+      "title": "Read tag/module interaction graph",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli tags-interactions --tags innie,gape vag",
+        "mcp": "tags_interactions",
+        "api": "POST /actions/tags.interactions"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "tags": {
+            "type": "array"
+          },
+          "modules": {
+            "type": "array"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "tags.publisher.notes",
+      "title": "Read publisher interaction notes from Obsidian",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags",
+        "cli": "--cli tags-publisher-notes",
+        "mcp": "tags_publisher_notes",
+        "api": "POST /actions/tags.publisher.notes"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.page.read",
+      "title": "Read Automation page data",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation",
+        "mcp": "automation_page",
+        "api": "POST /actions/automation.page.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.categories.list",
+      "title": "List automation categories and bots",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-categories",
+        "mcp": "automation_categories",
+        "api": "POST /actions/automation.categories.list"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.console.read",
+      "title": "Read automation console",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-console --text <category>",
+        "mcp": "automation_console_read",
+        "api": "POST /actions/automation.console.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer"
+          },
+          "category": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.changelog.read",
+      "title": "Read automation changelog",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-changelog --text <category>",
+        "mcp": "automation_changelog_read",
+        "api": "POST /actions/automation.changelog.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer"
+          },
+          "category": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.notifications.read",
+      "title": "Read automation notifications",
+      "safety": "static_read",
+      "confirmation": "explicit_user_action",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-notifications",
+        "mcp": "automation_notifications_read",
+        "api": "POST /actions/automation.notifications.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer"
+          },
+          "mark_read": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.bots.read",
+      "title": "Read automation bot states",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-bots",
+        "mcp": "automation_bots_read",
+        "api": "POST /actions/automation.bots.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.queue.read",
+      "title": "Read automation queue",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-queue",
+        "mcp": "automation_queue_read",
+        "api": "POST /actions/automation.queue.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.eta.read",
+      "title": "Read automation ETA",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-eta --text <category>",
+        "mcp": "automation_eta",
+        "api": "POST /actions/automation.eta.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.badge.read",
+      "title": "Read automation notification badge",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-badge",
+        "mcp": "automation_badge",
+        "api": "POST /actions/automation.badge.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.policy.read",
+      "title": "Read automation manual-only policy",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-policy",
+        "mcp": "automation_policy",
+        "api": "POST /actions/automation.policy.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.load.read",
+      "title": "Read automation load distribution",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-load",
+        "mcp": "automation_load",
+        "api": "POST /actions/automation.load.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.enqueue",
+      "title": "Queue an automation category",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-enqueue --text <category> --confirm",
+        "mcp": "automation_enqueue",
+        "api": "POST /actions/automation.enqueue"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "integer"
+          },
+          "note": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "category",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_queue_only"
+    },
+    {
+      "id": "automation.category.start",
+      "title": "Start an automation category bot",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-category-start --text <category> --confirm",
+        "mcp": "automation_start_category",
+        "api": "POST /actions/automation.category.start"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "category",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "blocked_for_nvidia_bots"
+    },
+    {
+      "id": "automation.queue.dispatch",
+      "title": "Dispatch queued automation bots",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-dispatch --confirm",
+        "mcp": "automation_queue_dispatch",
+        "api": "POST /actions/automation.queue.dispatch"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "blocked_for_nvidia_bots"
+    },
+    {
+      "id": "automation.category.stop",
+      "title": "Stop an automation category bot",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-category-stop --text <category> --confirm",
+        "mcp": "automation_stop_category",
+        "api": "POST /actions/automation.category.stop"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "category",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.bot.update",
+      "title": "Report automation bot progress",
+      "safety": "program_control",
+      "confirmation": "explicit_user_action",
+      "interfaces": {
+        "ui": "Automation (worker report)",
+        "cli": "--cli automation-bot-update --text <json>",
+        "mcp": "automation_bot_update",
+        "api": "POST /actions/automation.bot.update"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "progress_percent": {
+            "type": "number"
+          },
+          "eta_remaining_minutes": {
+            "type": "number"
+          },
+          "text": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "category"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "automation.start",
+      "title": "Start an automation task by name",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation",
+        "cli": "--cli automation-start --text <task name> --confirm",
+        "mcp": "automation_start",
+        "api": "POST /actions/automation.start"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "task_name": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "task_name",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "blocked_for_nvidia_bots"
+    },
+    {
+      "id": "pipeline.plan.read",
+      "title": "Read unified image pipeline plan",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Stack > Pipeline plan",
+        "cli": "--cli pipeline-plan",
+        "mcp": "pipeline_plan",
+        "api": "POST /actions/pipeline.plan.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "pipeline.bench.plan",
+      "title": "Plan seed-42 pipeline ablation bench",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-bench-plan --text <subject> --tags <csv>",
+        "mcp": "pipeline_bench_plan",
+        "api": "POST /actions/pipeline.bench.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "prompt_spec": {
+            "type": "object"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "config": {
+            "type": "object"
+          },
+          "include_combinations": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "pipeline.combinations.list",
+      "title": "List pipeline ablation combinations",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-combinations",
+        "mcp": "pipeline_combinations",
+        "api": "POST /actions/pipeline.combinations.list"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "config": {
+            "type": "object"
+          },
+          "include_combinations": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "pipeline.prompt.build",
+      "title": "Build ordered pipeline prompt",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Images & Chains",
+        "cli": "--cli pipeline-prompt --text <subject> --tags <csv>",
+        "mcp": "pipeline_prompt_build",
+        "api": "POST /actions/pipeline.prompt.build"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "prompt_spec": {
+            "type": "object"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.stage.plan",
+      "title": "Plan pipeline stages for enabled toggles",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Images & Chains",
+        "cli": "--cli pipeline-stage-plan --text <toggle csv>",
+        "mcp": "pipeline_stage_plan",
+        "api": "POST /actions/pipeline.stage.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "enabled": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "config": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "pipeline.experiment.plan",
+      "title": "Plan pipeline preset experiment",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Automation > Preset Experiments Seed 42",
+        "cli": "--cli pipeline-experiment --text <json>",
+        "mcp": "pipeline_experiment_plan",
+        "api": "POST /actions/pipeline.experiment.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "preset_name": {
+            "type": "string"
+          },
+          "variable": {
+            "type": "string"
+          },
+          "candidate": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "pipeline.feedback.analyze",
+      "title": "Analyze pipeline feedback log",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation > Image Feedback Learning",
+        "cli": "--cli pipeline-feedback-analyze",
+        "mcp": "pipeline_feedback_analyze",
+        "api": "POST /actions/pipeline.feedback.analyze"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "pipeline.score",
+      "title": "Score a pipeline combination",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-score --text <json>",
+        "mcp": "pipeline_score",
+        "api": "POST /actions/pipeline.score"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "scores": {
+            "type": "object"
+          },
+          "user_verdict": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "scores"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.rank",
+      "title": "Rank scored pipeline combinations",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-rank --text <json>",
+        "mcp": "pipeline_rank",
+        "api": "POST /actions/pipeline.rank"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "combinations": {
+            "type": "array"
+          }
+        },
+        "required": [
+          "combinations"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.bench.read",
+      "title": "Read a written pipeline bench",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-bench-read --text <bench id>",
+        "mcp": "pipeline_bench_read",
+        "api": "POST /actions/pipeline.bench.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "bench": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "bench"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "pipeline.install",
+      "title": "Install pipeline node packs",
+      "safety": "program_control",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "planned",
+        "cli": "--cli pipeline-install --confirm",
+        "mcp": "pipeline_install",
+        "api": "POST /actions/pipeline.install"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "blocked"
+    },
+    {
+      "id": "pipeline.run.create",
+      "title": "Create pipeline run manifest",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "planned",
+        "cli": "--cli pipeline-run-create --text <json> --confirm",
+        "mcp": "pipeline_run_create",
+        "api": "POST /actions/pipeline.run.create"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run_id": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "config": {
+            "type": "object"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "run_id",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.stage.record",
+      "title": "Record a pipeline stage image",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "planned",
+        "cli": "--cli pipeline-stage-record --text <json> --confirm",
+        "mcp": "pipeline_stage_record",
+        "api": "POST /actions/pipeline.stage.record"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run": {
+            "type": "string"
+          },
+          "stage_name": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          },
+          "seconds": {
+            "type": "number"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "run",
+          "stage_name",
+          "image",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.feedback.bundle",
+      "title": "Save pipeline feedback learning bundle",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Images & Chains > good/bad feedback",
+        "cli": "--cli pipeline-feedback-bundle --text <json> --confirm",
+        "mcp": "pipeline_feedback_bundle",
+        "api": "POST /actions/pipeline.feedback.bundle"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "run": {
+            "type": "string"
+          },
+          "rating": {
+            "type": "string",
+            "enum": [
+              "good",
+              "bad"
+            ]
+          },
+          "good_text": {
+            "type": "string"
+          },
+          "bad_text": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "run",
+          "rating",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.preset.promote",
+      "title": "Promote pipeline preset with evidence",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "planned",
+        "cli": "--cli pipeline-preset-promote --text <json> --confirm",
+        "mcp": "pipeline_preset_promote",
+        "api": "POST /actions/pipeline.preset.promote"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "config": {
+            "type": "object"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "name",
+          "evidence",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.preset.rollback",
+      "title": "Roll back pipeline preset",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "planned",
+        "cli": "--cli pipeline-preset-rollback --text <name> --confirm",
+        "mcp": "pipeline_preset_rollback",
+        "api": "POST /actions/pipeline.preset.rollback"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "name",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.bench.write",
+      "title": "Write pipeline bench plan to disk",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-bench-write --text <subject> --tags <csv> --confirm",
+        "mcp": "pipeline_bench_write",
+        "api": "POST /actions/pipeline.bench.write"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "prompt_spec": {
+            "type": "object"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "config": {
+            "type": "object"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.bench.mark",
+      "title": "Mark pipeline bench combination result",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-bench-mark --text <json> --confirm",
+        "mcp": "pipeline_bench_mark",
+        "api": "POST /actions/pipeline.bench.mark"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "bench": {
+            "type": "string"
+          },
+          "combination_id": {
+            "type": "string"
+          },
+          "stage_seconds": {
+            "type": "object"
+          },
+          "scores": {
+            "type": "object"
+          },
+          "user_verdict": {
+            "type": "string"
+          },
+          "failed": {
+            "type": "boolean"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          },
+          "learning_bundle": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "bench",
+          "combination_id",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "pipeline.bench.bundle",
+      "title": "Create bench learning bundle",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Automation > Bench / Chains",
+        "cli": "--cli pipeline-bench-bundle --text <bench id> --confirm",
+        "mcp": "pipeline_bench_bundle",
+        "api": "POST /actions/pipeline.bench.bundle"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "bench": {
+            "type": "string"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          }
+        },
+        "required": [
+          "bench",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "image.feedback.record",
+      "title": "Record good/bad image feedback",
+      "safety": "static_read",
+      "confirmation": "explicit_confirmation",
+      "interfaces": {
+        "ui": "Images & Chains > good/bad feedback",
+        "cli": "--cli feedback-record --text good|bad --confirm",
+        "mcp": "image_feedback_record",
+        "api": "POST /actions/image.feedback.record"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "rating": {
+            "type": "string",
+            "enum": [
+              "good",
+              "bad"
+            ]
+          },
+          "good_text": {
+            "type": "string"
+          },
+          "bad_text": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          },
+          "stage_images": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "config": {
+            "type": "object"
+          },
+          "confirm": {
+            "type": "boolean",
+            "const": true
+          },
+          "prompt_story": {
+            "type": "object"
+          },
+          "stage_prompts": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "rating",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "image.feedback.read",
+      "title": "Read image feedback records",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Automation > Image Feedback Learning",
+        "cli": "--cli feedback-read",
+        "mcp": "image_feedback_read",
+        "api": "POST /actions/image.feedback.read"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "prompt.learning.plan",
+      "title": "Plan prompt learning from feedback",
+      "safety": "static_read",
+      "confirmation": "none_for_plan",
+      "interfaces": {
+        "ui": "Automation > Image Feedback Learning",
+        "cli": "--cli prompt-learning",
+        "mcp": "prompt_learning_plan",
+        "api": "POST /actions/prompt.learning.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed"
+    },
+    {
+      "id": "prompt.story.plan",
+      "title": "Build ordered prompt story",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags > Build package",
+        "cli": "--cli prompt-story --text <prompt> --tags <csv>",
+        "mcp": "prompt_story_plan",
+        "api": "POST /actions/prompt.story.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "country_mix": {
+            "type": "string"
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    },
+    {
+      "id": "prompt.stage.plan",
+      "title": "Build per-stage prompt plan",
+      "safety": "static_read",
+      "confirmation": "none",
+      "interfaces": {
+        "ui": "Tags > Build package",
+        "cli": "--cli prompt-stage --text <prompt> --tags <csv>",
+        "mcp": "prompt_stage_plan",
+        "api": "POST /actions/prompt.stage.plan"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "country_mix": {
+            "type": "string"
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "gpu_lock": "allowed_config_only"
+    }
+  ],
+  "confirmation_policy": {
+    "destructive": "explicit confirmation and inventory required; never automatic",
+    "gpu_heavy": "explicit user action; blocked while GPU lock is active",
+    "program_control": "explicit confirmation required; not implemented as automatic action",
+    "static_read": "none"
+  },
+  "purpose": "One shared action registry for AI Suite UI, CLI, MCP and a future HTTP API. The registry describes actions; it never executes them by being read.",
+  "result_envelope": {
+    "properties": {
+      "action": {
+        "type": "string"
+      },
+      "data": {},
+      "error": {
+        "properties": {
+          "message": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          }
+        },
+        "type": [
+          "object",
+          "null"
+        ]
+      },
+      "meta": {
+        "properties": {
+          "gpu_lock_active": {
+            "type": "boolean"
+          },
+          "interface": {
+            "type": "string"
+          },
+          "timestamp": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "ok": {
+        "type": "boolean"
+      },
+      "status": {
+        "enum": [
+          "ok",
+          "blocked",
+          "error"
+        ],
+        "type": "string"
+      }
+    },
+    "required": [
+      "ok",
+      "status",
+      "action",
+      "data",
+      "error",
+      "meta"
+    ],
+    "type": "object"
+  },
+  "schema": 1,
+  "verified_at": "2026-12-22",
+  "language_policy": {
+    "source_language": "en",
+    "code_language": "en",
+    "ai_language": "en",
+    "mcp_language": "en",
+    "cli_language": "en",
+    "api_language": "en",
+    "translation_languages": [
+      "de",
+      "tr",
+      "fa",
+      "ar"
+    ]
+  }
+}
