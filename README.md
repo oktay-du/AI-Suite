@@ -12,6 +12,59 @@ Search your archive, transcribe a recording and generate images from one desktop
 
 [![AI Suite · Windows](docs/images/suite-view-1.png)](https://oktay-du.github.io/AI-Suite/#tour)
 
+## Features · What you can do with Jarvis
+
+<details>
+<summary>Ask Jarvis for a second opinion</summary>
+
+Ask a quick question in Jarvis, or choose a review mode to compare responses before using a draft. Assign a local text model to the task and check the selected service before sharing a document.
+
+</details>
+
+<details>
+<summary>Find a decision in your notes</summary>
+
+Search an indexed Markdown archive, including a configured Obsidian vault. Open a matching note to check a quote or recover the context of an earlier decision. Search needs an index for the folders you choose.
+
+</details>
+
+<details>
+<summary>Transcribe a recording or read a screenshot</summary>
+
+Use Whisper or Parakeet with the corresponding speech model to turn a recording into text. With a compatible vision model, ask for a description of a screenshot or a transcription of its visible text.
+
+</details>
+
+<details>
+<summary>Create images and reuse a preset</summary>
+
+Browse installed image models, save a preset and send a reviewed workflow to ComfyUI. To train an image LoRA, check your dataset and configure a separate training environment such as Unsloth. Starting a training job requires confirmation.
+
+</details>
+
+<details>
+<summary>Inspect services and automate recurring checks</summary>
+
+Review llama.cpp profiles, check the GPU lock and see the daily count of successful or failed actions. A CLI or MCP client can request the same checks. Starting or stopping a supported companion app also requires local control permission and confirmation.
+
+</details>
+
+<details>
+<summary>Use the command line, connect an AI assistant or manage a second PC</summary>
+
+Run the first line in PowerShell from the Windows installation folder to list commands. The second line starts the local MCP server. In your AI client, enter the full executable path as the command and supply each argument separately.
+
+```powershell
+& ".\AI-Suite-CLI.exe" --cli actions.list
+& ".\AI-Suite-CLI.exe" --mcp
+```
+
+Ask your assistant to show today’s action counts from the local audit log with `report.daily`. The assistant uses the app’s local permissions.
+
+The suite aims to let one AI assistant manage several apps across your home network. With [SharedSetup](https://github.com/oktay-du/SharedSetup) Network enabled and the Windows PCs paired, use SharedApps to select the target PC explicitly and request a startup check for `suite`. Only supported management actions work remotely. App-specific MCP tools run locally and required approvals still apply.
+
+</details>
+
 ## Windows
 
 Run the EXE and review the destination and licenses in SharedSetup. The installer includes the desktop, CLI and MCP server. To update, back up your settings, close the app and run the new EXE. Clear **SharedSetup Network** if you do not want its optional per-user startup component.
